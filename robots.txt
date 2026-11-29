@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Ad network verification file kept crawlable for app-ads.txt crawlers
+Allow: /app-ads.txt
+
+Sitemap: https://astrabit-dev.github.io/sitemap.xml

@@ -3,17 +3,325 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astrabit — Mobile Games &amp; Apps</title>
-<meta name="description" content="Astrabit is an independent studio in the Republic of Korea making offline puzzle games for Android: Neon Flask: Color Sort, Ring Unlock: Orbit Twist, Color Gate Jam: Block Puzzle and Volt Weave: Circuit Puzzle.">
+<title>Astrabit — Offline Puzzle Games for Android</title>
+<meta name="description" content="Astrabit is an independent game studio in the Republic of Korea making offline puzzle games for Android — block puzzle, color sort, logic grid and more. No accounts, no sign-in, playable in airplane mode.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
 <meta name="theme-color" content="#070510">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0618'/%3E%3Cpath d='M32 13 50 51h-9.4l-3-6.6h-11.2L23.4 51H14z' fill='%236fe0ff'/%3E%3Cpath d='M27.6 37.6h8.8L32 28z' fill='%230a0618'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Astrabit">
-<meta property="og:title" content="Astrabit — Mobile Games &amp; Apps">
-<meta property="og:description" content="Offline puzzle games for Android. No accounts, no sign-in, playable in airplane mode.">
+<meta property="og:title" content="Astrabit — Offline Puzzle Games for Android">
+<meta property="og:description" content="Offline puzzle games for Android — block puzzle, color sort, logic grid and more. No accounts, no sign-in, playable in airplane mode.">
 <meta property="og:url" content="https://astrabit-dev.github.io/">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Astrabit — Offline Puzzle Games for Android">
+<meta name="twitter:description" content="Offline puzzle games for Android. No accounts, no sign-in, playable in airplane mode.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://astrabit-dev.github.io/#organization",
+      "name": "Astrabit",
+      "url": "https://astrabit-dev.github.io/",
+      "description": "Independent game studio in the Republic of Korea making offline puzzle games for Android.",
+      "email": "codepanda2020@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/developer?id=Astrabit"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://astrabit-dev.github.io/#website",
+      "url": "https://astrabit-dev.github.io/",
+      "name": "Astrabit",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://astrabit-dev.github.io/#games",
+      "name": "Astrabit puzzle games for Android",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#frostdrift"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#fireflygarden"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#boltpop"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#prismtangle"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#voltweave"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#neonflask"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#ringunlock"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#colorgatejam"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#frostdrift",
+      "name": "Frost Drift: Slide Puzzle",
+      "alternateName": "프로스트 드리프트: 미끄럼 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.frostdrift",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.frostdrift",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Swipe to glide across the ice, gather every crystal, then reach the gate. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#fireflygarden",
+      "name": "Firefly Garden: Light Puzzle",
+      "alternateName": "반딧불 정원: 빛 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.fireflygarden",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.fireflygarden",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Tap a lantern to wake it and its neighbours, and light the whole pond. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#boltpop",
+      "name": "Bolt Pop: Screw Jam",
+      "alternateName": "볼트 팝: 스크류 잼",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.boltpop",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.boltpop",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Tap screws into matching boxes and drop each plate away. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#prismtangle",
+      "name": "Prism Tangle: Glow Knot",
+      "alternateName": "프리즘 탱글: 글로우 노트",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.prismtangle",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.prismtangle",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Move the nodes until no neon threads cross and every prism glows. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#voltweave",
+      "name": "Volt Weave: Circuit Puzzle",
+      "alternateName": "볼트 위브: 회로 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.voltweave",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.voltweave",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Turn every wire tile 90 degrees and route the current to every lamp. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#neonflask",
+      "name": "Neon Flask: Color Sort",
+      "alternateName": "네온 플라스크: 컬러 정렬",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.neonflask",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.neonflask",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Pour neon liquid between flasks until every colour stands alone. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#ringunlock",
+      "name": "Ring Unlock: Orbit Twist",
+      "alternateName": "링 언락: 오비트 트위스트",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.ringunlock",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.ringunlock",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Spin the rings, align the latches, and unpick every lock. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#colorgatejam",
+      "name": "Color Gate Jam: Block Puzzle",
+      "alternateName": "컬러 게이트 잼: 블록 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.colorgatejam",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.colorgatejam",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Slide every block through the gate that matches its colour. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    }
+  ]
+}
+</script>
 <style>
   :root {
     color-scheme: dark;
