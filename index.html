@@ -166,6 +166,8 @@
   .card[data-game="volt-weave"] { --glow: rgba(167, 123, 255, .2); --edge: rgba(167, 123, 255, .45); }
   .card[data-game="firefly-garden"] { --glow: rgba(125, 255, 210, .2); --edge: rgba(125, 255, 210, .45); }
   .card[data-game="frost-drift"] { --glow: rgba(120, 200, 255, .22); --edge: rgba(120, 200, 255, .5); }
+  .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
+  .card[data-game="prism-tangle"] { --glow: rgba(255, 158, 203, .2); --edge: rgba(255, 158, 203, .45); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -276,8 +278,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">다섯 편 모두 Google Play에서 내려받을 수 있습니다.</p>
-        <p class="en" lang="en">All five are available on Google Play.</p>
+        <p class="ko" lang="ko">여덟 편 모두 Google Play에서 내려받을 수 있습니다.</p>
+        <p class="en" lang="en">All eight are available on Google Play.</p>
       </div>
 
       <div class="cards">
@@ -372,6 +374,95 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.fireflygarden</p>
+        </article>
+
+        <article class="card" data-game="bolt-pop">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="bp-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff1c2"/><stop offset=".55" stop-color="#ffd76a"/><stop offset="1" stop-color="#ff9a4d"/>
+                </linearGradient>
+              </defs>
+              <circle cx="24" cy="24" r="15" fill="none" stroke="url(#bp-grad)" stroke-width="2.4"/>
+              <path d="M24 12v7M24 29v7M12 24h7M29 24h7" fill="none" stroke="url(#bp-grad)" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="5.5" fill="none" stroke="url(#bp-grad)" stroke-width="2.4"/>
+              <circle cx="38" cy="11" r="3" fill="#ffd76a" opacity=".9"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">볼트 팝: 스크류 잼</span><span class="en" lang="en">Bolt Pop: Screw Jam</span>
+              <span class="en" lang="en">볼트 팝</span>
+              <span class="ko" lang="ko">Bolt Pop: Screw Jam</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">나사를 탭해 색 상자에 담고, 플레이트를 한 층씩 떨어뜨리세요.</p>
+          <p class="tagline en" lang="en">Tap screws into matching boxes and drop each plate away.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">180 스테이지 · 9개 작업실</li>
+            <li class="en" lang="en">180 stages · 9 rooms</li>
+            <li class="ko" lang="ko">매일 새 잼</li>
+            <li class="en" lang="en">Daily jam</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">계정 없음</li>
+            <li class="en" lang="en">No account</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.boltpop" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="bolt-pop/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="bolt-pop/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.boltpop</p>
+        </article>
+
+        <article class="card" data-game="prism-tangle">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="pt-grad" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#ff9ecb"/><stop offset=".5" stop-color="#c9a6ff"/><stop offset="1" stop-color="#7dffd2"/>
+                </linearGradient>
+              </defs>
+              <path d="M11 35c0-11 8-22 17-22 6.4 0 10 4.2 10 9.4 0 5.4-4 9.6-10 9.6-9 0-17-9-17-9"
+                fill="none" stroke="url(#pt-grad)" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="11" cy="35" r="3" fill="#ff9ecb"/>
+              <circle cx="38" cy="14" r="3" fill="#7dffd2"/>
+              <circle cx="25" cy="12" r="2.4" fill="#c9a6ff"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">프리즘 탱글: 글로우 노트</span><span class="en" lang="en">Prism Tangle: Glow Knot</span>
+              <span class="en" lang="en">프리즘 탱글</span>
+              <span class="ko" lang="ko">Prism Tangle: Glow Knot</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">네온 실이 서로 교차하지 않도록 노드를 옮겨 프리즘을 밝히세요.</p>
+          <p class="tagline en" lang="en">Move the nodes until no neon threads cross and every prism glows.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 스테이지 · 9개 월드</li>
+            <li class="en" lang="en">210 stages · 9 worlds</li>
+            <li class="ko" lang="ko">매일 새 매듭</li>
+            <li class="en" lang="en">Daily knot</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">계정 없음</li>
+            <li class="en" lang="en">No account</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.prismtangle" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="prism-tangle/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="prism-tangle/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.prismtangle</p>
         </article>
 
         <article class="card" data-game="volt-weave">
