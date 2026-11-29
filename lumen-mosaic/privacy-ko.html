@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>루멘 모자이크: 픽처 로직 — 개인정보처리방침</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #070a14; color: #e9efff; font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 27px; line-height: 1.3; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 34px 0 8px; color: #7fd8ff; }
+  p, li { color: #c6d4ee; }
+  .meta { color: #8a9cc2; font-size: 14px; margin-bottom: 26px; }
+  code { background: #16203a; padding: 1px 6px; border-radius: 6px; font-size: 14px; }
+  a { color: #7fd8ff; }
+  footer { margin-top: 40px; color: #8a9cc2; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침 — 루멘 모자이크: 픽처 로직</h1>
+  <p class="meta">패키지 <code>com.astrabit.lumenmosaic</code> · 개발자 Astrabit · 최종 수정 2026년 11월 30일</p>
+
+  <p>루멘 모자이크: 픽처 로직은 Astrabit이 배포하는 1인용 퍼즐 게임입니다. 이 페이지는 앱이 무엇을 저장하고, 무엇을 수집하지 않으며, 광고가 어떻게 동작하는지 정확히 설명합니다.</p>
+
+  <h2>1. 기기에만 남는 것</h2>
+  <p>진행 상황은 앱 안, WebView의 <code>localStorage</code>에 키 <code>lumenmosaic.save.v1</code> 하나로만 저장됩니다. 완성한 스테이지, 별, 실수 횟수, 코인, 도움 도구, 해금한 팔레트, 출석 연속 일수, 일일 퀘스트, 업적, 소리·음악·진동·언어 설정이 포함됩니다.</p>
+  <p>계정도 로그인도 없습니다. 게임에서 한 일은 저희나 다른 누구에게도 전송되지 않으며 저희는 볼 수 없습니다. 앱을 삭제하면 저장 파일도 사라집니다. Android 매니페스트에 <code>android:allowBackup="false"</code>가 설정되어 있어 클라우드 백업으로도 복사되지 않습니다.</p>
+
+  <h2>2. 완전 오프라인 게임</h2>
+  <p>게임은 앱 안에 들어 있습니다. Android WebView는 <code>blockNetworkLoads=true</code>로 설정되어 <code>file:///android_asset/…</code>만 불러오며, 스크립트·글꼴·그림을 인터넷에서 가져오지 않습니다. 180개 스테이지와 오늘의 모자이크 30개, 모든 그림은 오프라인에서 생성되어 번들에 포함됩니다.</p>
+
+  <h2>3. 광고</h2>
+  <p>광고는 Google AdMob(Google Mobile Ads SDK)이 게재합니다. 광고를 고르고 측정하기 위해 Google은 기기 광고 식별자, IP 주소, 거친 기기 정보를 처리할 수 있습니다. 저희는 이름·이메일·전화번호를 받지 않으며, 광고 데이터를 게임 진행과 결합하지 않습니다.</p>
+  <p>광고를 요청하기 전에 Google UMP(User Messaging Platform) SDK로 동의를 받습니다. 앱의 <em>설정 → 광고 개인정보 설정</em>에서 언제든 선택을 확인하거나 바꿀 수 있습니다. 동의를 거부한 경우에는 비맞춤형 광고만 요청됩니다.</p>
+  <p>광고가 격자를 가리지 않습니다. 스테이지 화면에서는 배너가 숨겨지고, 전면 광고는 스테이지를 완성한 뒤 75초에 한 번까지만 나옵니다. 보상형 영상은 직접 선택했을 때만 재생되며, 광고 완료 콜백 뒤에만 도구 하나를 지급합니다.</p>
+
+  <h2>4. 권한</h2>
+  <ul>
+    <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>AD_ID</code> — 광고 SDK만 사용합니다.</li>
+    <li><code>VIBRATE</code> — 칸을 칠할 때 짧은 진동. 설정에서 끌 수 있습니다.</li>
+  </ul>
+  <p>연락처, 사진, 파일, 위치, 마이크, 카메라 권한은 요청하지 않습니다.</p>
+
+  <h2>5. 아동</h2>
+  <p>이 게임은 만 13세 미만 아동을 대상으로 하지 않으며 아동의 개인정보를 알면서 수집하지 않습니다. 채팅, 사용자 제작 콘텐츠, 소셜 기능이 없습니다.</p>
+
+  <h2>6. 이용자의 선택</h2>
+  <p><em>설정 → 진행 초기화</em>에서 기기의 진행을 언제든 초기화할 수 있고, 소리·음악·진동을 각각 끌 수 있습니다. 저희 쪽에는 개인정보가 저장되지 않으므로 내보내거나 삭제할 대상이 없습니다.</p>
+
+  <h2>7. 변경</h2>
+  <p>방침이 바뀌면 새 날짜와 함께 이 주소에 게시합니다. 중요한 변경은 앱 출시 노트에도 적습니다.</p>
+
+  <h2>8. 문의</h2>
+  <p>방침이나 앱에 관한 문의: <a href="mailto:codepanda2020@gmail.com">codepanda2020@gmail.com</a> — Astrabit, 대한민국.</p>
+
+  <footer>루멘 모자이크: 픽처 로직 · com.astrabit.lumenmosaic · © 2026 Astrabit</footer>
+</main>
+</body>
+</html>
