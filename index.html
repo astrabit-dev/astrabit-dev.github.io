@@ -65,59 +65,123 @@
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#frostdrift"
+            "@id": "https://astrabit-dev.github.io/#tilebloom"
           }
         },
         {
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#fireflygarden"
+            "@id": "https://astrabit-dev.github.io/#lumenmosaic"
           }
         },
         {
           "@type": "ListItem",
           "position": 3,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#boltpop"
+            "@id": "https://astrabit-dev.github.io/#frostdrift"
           }
         },
         {
           "@type": "ListItem",
           "position": 4,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#prismtangle"
+            "@id": "https://astrabit-dev.github.io/#fireflygarden"
           }
         },
         {
           "@type": "ListItem",
           "position": 5,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#voltweave"
+            "@id": "https://astrabit-dev.github.io/#boltpop"
           }
         },
         {
           "@type": "ListItem",
           "position": 6,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#neonflask"
+            "@id": "https://astrabit-dev.github.io/#prismtangle"
           }
         },
         {
           "@type": "ListItem",
           "position": 7,
           "item": {
-            "@id": "https://astrabit-dev.github.io/#ringunlock"
+            "@id": "https://astrabit-dev.github.io/#voltweave"
           }
         },
         {
           "@type": "ListItem",
           "position": 8,
           "item": {
+            "@id": "https://astrabit-dev.github.io/#neonflask"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#ringunlock"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
             "@id": "https://astrabit-dev.github.io/#colorgatejam"
           }
         }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#tilebloom",
+      "name": "Tile Bloom: Triple Match",
+      "alternateName": "타일 블룸: 트리플 매치",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.tilebloom",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.tilebloom",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Stack flower tiles, match three of a kind, and clear every garden. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#lumenmosaic",
+      "name": "Lumen Mosaic: Picture Logic",
+      "alternateName": "루멘 모자이크: 픽처 로직",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.lumenmosaic",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.lumenmosaic",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Read the clue numbers, fill the squares, and reveal the hidden picture. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
     },
     {
       "@type": "SoftwareApplication",
@@ -476,6 +540,7 @@
   .card[data-game="frost-drift"] { --glow: rgba(120, 200, 255, .22); --edge: rgba(120, 200, 255, .5); }
   .card[data-game="lumen-mosaic"] { --glow: rgba(167, 139, 250, .22); --edge: rgba(127, 216, 255, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
+  .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
   .card[data-game="prism-tangle"] { --glow: rgba(255, 158, 203, .2); --edge: rgba(255, 158, 203, .45); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
@@ -587,11 +652,56 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">아홉 편 모두 Google Play에서 내려받을 수 있습니다.</p>
-        <p class="en" lang="en">All nine are available on Google Play.</p>
+        <p class="ko" lang="ko">열 편 모두 Google Play에서 내려받을 수 있습니다.</p>
+        <p class="en" lang="en">All ten are available on Google Play.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="tile-bloom">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="tb-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffd6ec"/><stop offset=".5" stop-color="#ff9ecb"/><stop offset="1" stop-color="#9bffcf"/>
+                </linearGradient>
+              </defs>
+              <rect x="7" y="27" width="12" height="12" rx="3" fill="url(#tb-grad)" opacity=".95"/>
+              <rect x="17.5" y="17.5" width="12" height="12" rx="3" fill="#16203a" stroke="url(#tb-grad)" stroke-width="1.8"/>
+              <rect x="28" y="8" width="12" height="12" rx="3" fill="url(#tb-grad)" opacity=".8"/>
+              <circle cx="13" cy="13" r="3" fill="#ffd6ec"/>
+              <path d="M35.5 26.5a4.6 4.6 0 1 1-9.2 0 4.6 4.6 0 0 1 9.2 0z" fill="none" stroke="#9bffcf" stroke-width="1.8"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">타일 블룸: 트리플 매치</span><span class="en" lang="en">Tile Bloom: Triple Match</span>
+              <span class="en" lang="en">타일 블룸</span>
+              <span class="ko" lang="ko">Tile Bloom: Triple Match</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">꽃 타일을 걷어 보관함에 담고, 같은 무늬 세 개를 맞춰 정원을 비우세요.</p>
+          <p class="tagline en" lang="en">Stack flower tiles, match three of a kind, and clear every garden.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">보드 210개 · 6개 정원</li>
+            <li class="en" lang="en">210 boards · 6 gardens</li>
+            <li class="ko" lang="ko">데일리 블룸 30</li>
+            <li class="en" lang="en">30 daily blooms</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">계정 없음</li>
+            <li class="en" lang="en">No account</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.tilebloom" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="tile-bloom/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="tile-bloom/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.tilebloom</p>
+        </article>
 
         <article class="card" data-game="lumen-mosaic">
           <div class="card-head">
