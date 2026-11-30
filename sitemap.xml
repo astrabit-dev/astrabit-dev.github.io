@@ -115,4 +115,14 @@
     <lastmod>2026-12-01</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/lantern-bridge/privacy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/lantern-bridge/privacy-ko.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>
