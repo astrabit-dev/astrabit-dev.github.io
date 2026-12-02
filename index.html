@@ -637,6 +637,7 @@
   .card[data-game="lumen-mosaic"] { --glow: rgba(167, 139, 250, .22); --edge: rgba(127, 216, 255, .5); }
   .card[data-game="lantern-bridge"] { --glow: rgba(255, 196, 122, .22); --edge: rgba(255, 196, 122, .5); }
   .card[data-game="crate-compass"] { --glow: rgba(126, 232, 208, .20); --edge: rgba(126, 232, 208, .5); }
+  .card[data-game="vesper-lights"] { --glow: rgba(255, 208, 122, .20); --edge: rgba(255, 208, 122, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
   .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
   .card[data-game="prism-tangle"] { --glow: rgba(255, 158, 203, .2); --edge: rgba(255, 158, 203, .45); }
@@ -752,11 +753,55 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">열네 편 모두 Google Play에서 내려받을 수 있습니다.</p>
-        <p class="en" lang="en">All fourteen are available on Google Play.</p>
+        <p class="ko" lang="ko">열다섯 편 모두 Google Play에서 내려받을 수 있습니다.</p>
+        <p class="en" lang="en">All fifteen are available on Google Play.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="vesper-lights">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <radialGradient id="vl-grad" cx=".35" cy=".3" r=".85">
+                  <stop offset="0" stop-color="#fff4d8"/><stop offset=".55" stop-color="#ffd07a"/><stop offset="1" stop-color="#ffab4a"/>
+                </radialGradient>
+              </defs>
+              <rect x="5" y="5" width="17" height="17" rx="5" fill="#16203a"/>
+              <rect x="26" y="5" width="17" height="17" rx="5" fill="url(#vl-grad)"/>
+              <rect x="5" y="26" width="17" height="17" rx="5" fill="url(#vl-grad)"/>
+              <rect x="26" y="26" width="17" height="17" rx="5" fill="#16203a"/>
+              <path d="M31 13.5h7M34.5 10v7" stroke="#7a4a10" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+              <path d="M10 34.5h7M13.5 31v7" stroke="#7a4a10" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">베스퍼 라이츠: 라이트 아웃</span><span class="en" lang="en">Vesper Lights: Lights Out</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">창문을 눌러 불을 끄는 퍼즐. 모든 보드에 증명된 최소 횟수.</p>
+          <p class="tagline en" lang="en">Flip every lit window dark — every par proven by machine.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">180 보드 · 9개 구역</li>
+            <li class="en" lang="en">180 boards · 9 districts</li>
+            <li class="ko" lang="ko">기준 횟수 검증</li>
+            <li class="en" lang="en">Proven par</li>
+            <li class="ko" lang="ko">매일 새 보드</li>
+            <li class="en" lang="en">Daily board</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.vesperlights" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="vesper-lights/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="vesper-lights/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.vesperlights</p>
+        </article>
 
         <article class="card" data-game="crate-compass">
           <div class="card-head">

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vesper Lights: Lights Out — offline flip puzzle for Android</title>
+<meta name="description" content="Vesper Lights is an offline lights-out puzzle for Android: 180 boards, every one solvable in a proven minimum of taps. No account, no timer, no signal needed.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/vesper-lights/">
+<meta name="theme-color" content="#05070f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vesper Lights: Lights Out">
+<meta property="og:description" content="Switch every window off. 180 offline flip-grid boards, each with a proven par.">
+<meta property="og:url" content="https://astrabit-dev.github.io/vesper-lights/">
+<meta property="og:image" content="https://astrabit-dev.github.io/vesper-lights/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/vesper-lights/#game",
+      "name": "Vesper Lights: Lights Out",
+      "url": "https://astrabit-dev.github.io/vesper-lights/",
+      "description": "A calm lights-out flip puzzle for Android. Tap a window to flip it and its neighbours, and switch every light off. 180 boards across nine districts, each solvable in a machine-verified minimum number of taps. Plays offline.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Logic", "Brain teaser"],
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "ko"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://astrabit-dev.github.io/vesper-lights/shot-1.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/vesper-lights/shot-1.jpg",
+        "https://astrabit-dev.github.io/vesper-lights/shot-2.jpg",
+        "https://astrabit-dev.github.io/vesper-lights/shot-3.jpg"
+      ],
+      "sameAs": "https://play.google.com/store/apps/details?id=com.astrabit.vesperlights"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Vesper Lights", "item": "https://astrabit-dev.github.io/vesper-lights/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Vesper Lights work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The whole game ships inside the app and the WebView is blocked from the network, so it plays in airplane mode with no account and no sign-in." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many boards are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 boards across nine districts, from a 3x3 porch to a 6x6 skyline, plus a daily board that changes at midnight." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does par mean?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Par is the true minimum number of taps for that board. Each board is a linear system over GF(2), and the minimum is solved and stored before the game ships, so three stars means you found the shortest line." }
+        },
+        {
+          "@type": "Question",
+          "name": "When do ads appear?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Never during play. The first interstitial can only appear after the third clear of a session, then every third clear, 90 seconds apart and at most three times per session. Rewarded videos are opt-in and grant the booster only after the ad completes." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #05070f; color: #eef3ff; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", sans-serif; }
+  .glow { position: fixed; inset: 0; pointer-events: none; background:
+    radial-gradient(50% 34% at 12% 0%, rgba(255,184,92,.14), transparent 70%),
+    radial-gradient(46% 34% at 92% 4%, rgba(126,230,196,.10), transparent 70%); }
+  main { position: relative; max-width: 900px; margin: 0 auto; padding: 44px 20px 90px; }
+  .crumb { font-size: 13px; color: #8b9ab8; margin-bottom: 18px; }
+  .crumb a { color: #7ee6c4; text-decoration: none; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 10px; letter-spacing: -.01em; }
+  h1 span { color: #ffd07a; }
+  .lede { font-size: 18px; color: #cfdbef; max-width: 620px; margin: 0 0 22px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
+  .badges span { font-size: 12.5px; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,208,122,.32); color: #ffd9a0; background: rgba(255,208,122,.08); }
+  .cta { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 14px; text-decoration: none; font-weight: 700; color: #1a1004; background: linear-gradient(160deg, #fff1cf, #ffd07a 52%, #ffb85c); box-shadow: 0 12px 30px rgba(255,168,84,.28); }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 34px 0; }
+  .shots img { width: 100%; border-radius: 18px; border: 1px solid rgba(150,180,230,.18); display: block; }
+  h2 { font-size: 22px; margin: 40px 0 10px; }
+  ul { color: #dfe7f6; padding-left: 20px; }
+  li { margin: 6px 0; }
+  .qa { border-top: 1px solid rgba(150,180,230,.14); padding: 16px 0; }
+  .qa h3 { font-size: 16.5px; margin: 0 0 6px; color: #ffd07a; }
+  .qa p { margin: 0; color: #cfdbef; }
+  footer { margin-top: 44px; color: #8b9ab8; font-size: 13px; border-top: 1px solid rgba(150,180,230,.14); padding-top: 18px; }
+  footer a { color: #7ee6c4; }
+  @media (max-width: 620px) { h1 { font-size: 30px; } .shots { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+  <p class="crumb"><a href="/">Astrabit</a> / Vesper Lights</p>
+  <h1>Vesper <span>Lights</span></h1>
+  <p class="lede">A calm lights-out flip puzzle for Android. Tap a window and it flips together with its neighbours; keep going until the whole street is dark. 180 boards, each one solvable in a machine-verified minimum number of taps.</p>
+  <div class="badges">
+    <span>180 boards · 9 districts</span>
+    <span>Every par proven</span>
+    <span>Plays offline</span>
+    <span>No account</span>
+    <span>Daily board</span>
+  </div>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.vesperlights">Get it on Google Play</a>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="Vesper Lights gameplay: a 6x6 grid of lit and dark windows with a par of six taps" loading="lazy" width="540" height="960">
+    <img src="shot-2.jpg" alt="The booster bar: Guide, Sweep and Finish, with the tap counter and par" loading="lazy" width="540" height="960">
+    <img src="shot-3.jpg" alt="Nine districts of twenty boards each, with stars on cleared boards" loading="lazy" width="540" height="960">
+  </div>
+
+  <h2>What you do</h2>
+  <ul>
+    <li><strong>Tap a window.</strong> It flips, and so do its neighbours — a plus shape in the first districts, only the corners later, or the full ring of eight.</li>
+    <li><strong>Read the ticks.</strong> Every pane carries small marks that show exactly which neighbours a tap will touch, so the rule never has to be guessed.</li>
+    <li><strong>Clear the grid.</strong> Three stars means you matched par: the shortest possible line, proven by solving the board as a linear system before it shipped.</li>
+    <li><strong>Come back tomorrow.</strong> A daily board changes at midnight, and the streak card keeps count.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <div class="qa">
+    <h3>Does it work offline?</h3>
+    <p>Yes. The game ships inside the app and the WebView is blocked from the network, so it plays in airplane mode with no account and no sign-in.</p>
+  </div>
+  <div class="qa">
+    <h3>How many boards are there?</h3>
+    <p>180 across nine districts, from a 3×3 porch to a 6×6 skyline, plus a daily board.</p>
+  </div>
+  <div class="qa">
+    <h3>What does par mean?</h3>
+    <p>Par is the true minimum number of taps. Each board is a linear system over GF(2); the minimum is solved and stored before shipping, so the number on the win card is not an estimate.</p>
+  </div>
+  <div class="qa">
+    <h3>When do ads appear?</h3>
+    <p>Never during play. The first interstitial can only appear after the third clear of a session, then every third clear, 90 seconds apart, at most three times per session. Rewarded videos are opt-in.</p>
+  </div>
+
+  <h2>More from Astrabit</h2>
+  <ul>
+    <li><a href="/crate-compass/privacy.html">Crate Compass: Box Push Puzzle</a> — push every crate onto its rune</li>
+    <li><a href="/lantern-bridge/privacy.html">Lantern Logic: Futoshiki</a> — inequality grids by lantern light</li>
+    <li><a href="/lumen-mosaic/privacy.html">Lumen Mosaic: Picture Logic</a> — nonogram pictures from numbers</li>
+  </ul>
+
+  <footer>
+    Vesper Lights: Lights Out · <code>com.astrabit.vesperlights</code> · © 2026 Astrabit ·
+    <a href="privacy.html">Privacy policy</a> · <a href="privacy-ko.html" lang="ko">개인정보처리방침</a>
+  </footer>
+</main>
+</body>
+</html>
