@@ -151,6 +151,27 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#colorgatejam"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#cratecompass"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#vesperlights"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#tracepulse"
+          }
         }
       ]
     },
@@ -478,6 +499,65 @@
       "publisher": {
         "@id": "https://astrabit-dev.github.io/#organization"
       }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#cratecompass",
+      "name": "Crate Compass: Box Push Puzzle",
+      "alternateName": "크레이트 컴퍼스: 상자 밀기 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.cratecompass",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.cratecompass",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Push every crate onto its rune — a calm sokoban-style box puzzle with 180 boards across 9 chapters. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#tracepulse",
+      "name": "Trace Pulse: One Line Puzzle",
+      "alternateName": "트레이스 펄스: 한붓그리기 퍼즐",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Draw one unbroken line across every tile. 210 verified boards with ordered waypoints, arrow tiles and warp portals. Fully offline, no account needed. In review for release on Google Play.",
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#vesperlights",
+      "name": "Vesper Lights: Lights Out",
+      "alternateName": "베스퍼 라이츠: 라이트 아웃",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Tap a lit window to flip it and its neighbours until the whole grid is dark. 180 boards across 9 districts plus a daily board, each with a machine-verified minimum tap count. Fully offline, no account needed. In review for release on Google Play.",
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
     }
   ]
 }
@@ -643,6 +723,7 @@
   .card[data-game="prism-tangle"] { --glow: rgba(255, 158, 203, .2); --edge: rgba(255, 158, 203, .45); }
   .card[data-game="arrow-dash"] { --glow: rgba(255, 122, 217, .22); --edge: rgba(255, 122, 217, .5); }
   .card[data-game="glow-flow"] { --glow: rgba(111, 224, 255, .22); --edge: rgba(111, 224, 255, .5); }
+  .card[data-game="trace-pulse"] { --glow: rgba(143, 240, 255, .2); --edge: rgba(143, 240, 255, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -671,6 +752,8 @@
   }
   .play:hover { text-decoration: none; filter: brightness(1.06); transform: translateY(-1px); }
   .play svg { width: 13px; height: 13px; flex: none; }
+  .play.is-soon { background: none; border: 1px solid var(--line-strong); color: var(--dim); font-weight: 500; }
+  .play.is-soon:hover { filter: none; transform: none; }
   .privacy-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12.5px; }
   .privacy-links a { color: var(--dim); }
   .privacy-links a:hover { color: var(--cyan); }
@@ -753,8 +836,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">열다섯 편 모두 Google Play에서 내려받을 수 있습니다.</p>
-        <p class="en" lang="en">All fifteen are available on Google Play.</p>
+        <p class="ko" lang="ko">열네 편은 지금 Google Play에서 내려받을 수 있고, 새 게임 두 편이 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fourteen are on Google Play today; two more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1395,11 +1478,54 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="color-gate-jam/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="color-gate-jam/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="color-gate-jam/privacy.html" lang="en">Privacy Policy</a>
             </div>
           </div>
           <p class="pkg">com.astrabit.colorgatejam</p>
+        </article>
+
+        <article class="card" data-game="trace-pulse">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="tp-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#8ff0ff"/><stop offset=".55" stop-color="#7f9bff"/><stop offset="1" stop-color="#b07bff"/>
+                </linearGradient>
+              </defs>
+              <path d="M11 36c0-8 5-11 10-13s9-5 9-11" fill="none" stroke="url(#tp-grad)" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M27 36c0-6-4-8-8-10s-6-5-6-9" fill="none" stroke="url(#tp-grad)" stroke-width="2.6" stroke-linecap="round" opacity=".55"/>
+              <circle cx="11" cy="36" r="3.4" fill="#8ff0ff"/>
+              <circle cx="27" cy="36" r="3.4" fill="#8ff0ff"/>
+              <circle cx="30" cy="12" r="3" fill="#b07bff"/>
+              <circle cx="13" cy="17" r="3" fill="#b07bff" opacity=".55"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">트레이스 펄스: 한붓그리기 퍼즐</span><span class="en" lang="en">Trace Pulse: One Line Puzzle</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">한 번에 이어 그어 모든 타일을 채우는 한붓그리기 퍼즐.</p>
+          <p class="tagline en" lang="en">Draw one unbroken line and cover every tile in a single stroke.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 보드 · 매일 새 보드</li>
+            <li class="en" lang="en">210 boards · daily board</li>
+            <li class="ko" lang="ko">순서·화살표·포탈 기믹</li>
+            <li class="en" lang="en">Order, arrow and portal tiles</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <span class="play is-soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
+            <div class="privacy-links">
+              <a href="trace-pulse/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="trace-pulse/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.tracepulse</p>
         </article>
 
       </div>

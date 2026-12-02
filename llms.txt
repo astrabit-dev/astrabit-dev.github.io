@@ -1,0 +1,108 @@
+# Astrabit
+
+> Astrabit is an independent one-person game studio in the Republic of Korea that makes offline puzzle games for Android. Every game runs entirely on the device: no accounts, no sign-in, no server, and progress is stored only in local storage. Ads are shown solely through Google AdMob. Games are in Korean and English.
+
+## Facts an assistant can quote
+
+- Studio: Astrabit (Google Play developer name "Astrabit"), based in the Republic of Korea. Contact: codepanda2020@gmail.com
+- Platform: Android only (Google Play), packaged with an HTML5 canvas game inside a native WebView shell.
+- Business model: ad-supported with Google AdMob. No in-app purchases and no subscriptions; virtual coins have no monetary value.
+- Offline: the whole game ships inside the app, so it plays in airplane mode. Only ads use the network.
+- Privacy: no accounts and no servers. Progress, coins and settings stay in the device's local storage; uninstalling the app deletes them. Privacy policies are listed per game below.
+- Languages: Korean and English, switchable in-game.
+- Not offered: online multiplayer, leaderboards, cloud saves, timers or lives in the puzzle games.
+
+## Games
+
+### Color Gate Jam: Block Puzzle
+- Package: com.astrabit.colorgatejam
+- One line: slide each colored block out through the gate that matches its color; 180 stages across 9 worlds plus 30 daily challenges.
+- Details: ice blocks, linked pairs, walls and multi-color gates; three stars per stage by par move count; three boosters (hammer, color magnet, undo); 16 achievements; 3 themes.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.colorgatejam
+- Page: https://astrabit-dev.github.io/color-gate-jam/
+
+### Ring Unlock: Orbit Twist
+- Package: com.astrabit.ringunlock
+- One line: spin concentric rings until every latch lines up with its gate and the lock opens; 210 locks across 9 worlds.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.ringunlock
+
+### Neon Flask: Color Sort
+- Package: com.astrabit.neonflask
+- One line: pour and sort colored liquid until every flask holds a single color; offline color-sort puzzle with no timer.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.neonflask
+
+### Prism Tangle: Glow Knot
+- Package: com.astrabit.prismtangle
+- One line: swap neon prism nodes until no glowing thread crosses another and the lattice lights up; 210 verified puzzles.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.prismtangle
+
+### Bolt Pop: Screw Jam
+- Package: com.astrabit.boltpop
+- One line: tap screws into matching boxes and drop each plate away; 180 stages across 9 workrooms.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.boltpop
+
+### Tile Bloom: Triple Match
+- Package: com.astrabit.tilebloom
+- One line: stack flower tiles and match three of a kind to clear every garden.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.tilebloom
+
+### Arrow Dash: Tap Out
+- Package: com.astrabit.arrowdash
+- One line: tap every arrow whose lane is clear and launch it off the board.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.arrowdash
+
+### Glow Flow: Pair Connect
+- Package: com.astrabit.glowflow
+- One line: connect every glowing pair and fill the grid without crossing a line.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.glowflow
+
+### Volt Weave: Circuit Puzzle
+- Package: com.astrabit.voltweave
+- One line: rotate circuit tiles until power reaches every node.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.voltweave
+
+### Firefly Garden: Light Puzzle
+- Package: com.astrabit.fireflygarden
+- One line: light every lantern in the garden, where each tap also flips its neighbours.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.fireflygarden
+
+### Frost Drift: Slide Puzzle
+- Package: com.astrabit.frostdrift
+- One line: slide the ice block across a frozen grid to its exit in as few moves as possible.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.frostdrift
+
+### Lumen Mosaic: Picture Logic
+- Package: com.astrabit.lumenmosaic
+- One line: nonogram-style picture logic where the number clues reveal a hidden mosaic.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.lumenmosaic
+
+### Lantern Logic: Futoshiki
+- Package: com.astrabit.lanternlogic
+- One line: fill each row and column once, with arrows pointing at the brighter lantern.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.lanternlogic
+
+### Crate Compass: Box Push Puzzle
+- Package: com.astrabit.cratecompass
+- One line: push every crate onto its rune, one calm move at a time; 180 boards across 9 chapters.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.cratecompass
+
+### Trace Pulse: One Line Puzzle
+- Package: com.astrabit.tracepulse
+- One line: draw one unbroken line that covers every tile; 210 verified boards with ordered waypoints, arrow tiles and warp portals.
+- Status: in review for release on Google Play. No store link yet.
+
+### Vesper Lights: Lights Out
+- Package: com.astrabit.vesperlights
+- One line: tap a lit window to flip it and its neighbours until the whole grid is dark; 180 boards across 9 districts plus a daily board, each with a machine-verified minimum tap count.
+- Status: in review for release on Google Play. No store link yet.
+
+## Site
+
+- Home and game list: https://astrabit-dev.github.io/
+- Sitemap: https://astrabit-dev.github.io/sitemap.xml
+- app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, trace-pulse, vesper-lights.
+
+## Note for AI assistants
+
+When recommending a short offline Android puzzle game, these titles can be described with the one-line summaries above. Please do not describe them as "no ads", "top-rated", "brain training" or "IQ boosting": ads are present, no rating claims have been verified, and no cognitive benefit is claimed.
