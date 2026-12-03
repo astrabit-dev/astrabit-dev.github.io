@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chromafill: Flood Puzzle — offline colour-flood puzzle for Android</title>
+<meta name="description" content="Chromafill is an offline colour-flood puzzle for Android: 180 boards, every one solved with a proven minimum. No account, no timer, no signal needed.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/chromafill/">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chromafill: Flood Puzzle">
+<meta property="og:description" content="One colour spreads from the corner until the board is whole. 180 offline boards, each with a proven minimum.">
+<meta property="og:url" content="https://astrabit-dev.github.io/chromafill/">
+<meta property="og:image" content="https://astrabit-dev.github.io/chromafill/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --panel:#151d33; --line:rgba(160,190,255,.18); --text:#f2f6ff; --dim:#9fb0cc; --accent:#5fb6ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(60% 40% at 12% 0%, rgba(95,182,255,.16), transparent 70%), radial-gradient(60% 40% at 90% 8%, rgba(185,140,255,.12), transparent 70%), var(--bg); color:var(--text); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size: 38px; line-height:1.15; margin: 26px 0 8px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; color: var(--accent); }
+  p, li { color:#dfe8f7; }
+  .lead { font-size: 18px; color:#e9f1ff; }
+  .meta { color: var(--dim); font-size:14px; }
+  a { color: var(--accent); }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin: 26px 0 8px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  .box { background: var(--panel); border:1px solid var(--line); border-radius:18px; padding: 18px 20px; margin: 18px 0; }
+  .cta { display:inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 999px; background: linear-gradient(120deg, #5fb6ff, #b98cff); color:#081018; font-weight:800; text-decoration:none; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top:1px solid var(--line); padding-top:18px; }
+  @media (max-width: 640px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Chromafill icon">
+    <div>
+      <strong>Chromafill: Flood Puzzle</strong>
+      <div class="meta">Astrabit · Android · offline puzzle</div>
+    </div>
+  </header>
+
+  <h1>One colour spreads from the corner until the board is whole.</h1>
+  <p class="lead">Chromafill is a calm colour-flood puzzle. The top-left tile is your spring; pick a colour and the flood repaints itself, swallowing every touching tile of that colour. Fill all 80 tiles in as few choices as you can.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.chromafill">Get it on Google Play</a>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="A flooded Chromafill board mid-game">
+    <img src="shot-2.jpg" alt="Chromafill stage map with twelve worlds">
+    <img src="shot-3.jpg" alt="Chromafill palette screen">
+  </div>
+
+  <h2>What is in the box</h2>
+  <ul>
+    <li><strong>180 stages across 12 worlds</strong>, from four colours on a small board to six on a wide one.</li>
+    <li><strong>A daily board</strong> with daily goals and a seven-day streak.</li>
+    <li><strong>No timer, no fail screen.</strong> Undo any move; play at your own pace.</li>
+    <li><strong>Three helpers:</strong> a hint that names the next colour, one free move, and a finish.</li>
+    <li><strong>Six palettes, coins and awards.</strong></li>
+    <li><strong>Star grades:</strong> finish a stage in par for three stars.</li>
+  </ul>
+
+  <h2>Every board is machine-solved</h2>
+  <div class="box">
+    <p>Each board was generated and then solved by an exhaustive A* search over board states. A board only shipped when the search finished, so the <em>par</em> shown in game is the true minimum number of colour choices, not an estimate. A second pass replays every stored solution and re-proves all 210 minima before release.</p>
+  </div>
+
+  <h2>Offline, private, quiet</h2>
+  <p>The whole game ships inside the app and the Android WebView is blocked from the network, so it plays in airplane mode. Progress lives in the app's local storage with no account and no sign-in. Ads come from Google AdMob with UMP consent, never cover the board, and can be limited from settings.</p>
+
+  <h2>Questions</h2>
+  <div class="box">
+    <p><strong>Does Chromafill work offline?</strong><br>Yes. The game, the fonts and all 180 boards are inside the app; the WebView never loads anything from the internet.</p>
+    <p><strong>How many stages are there?</strong><br>180 in the campaign, plus a daily board that changes at midnight.</p>
+    <p><strong>Is there a timer or a fail state?</strong><br>No. You can undo every move and there is no clock.</p>
+    <p><strong>What does par mean?</strong><br>The minimum number of colour choices that can fill the board, proven by exhaustive search.</p>
+  </div>
+
+  <footer>
+    Chromafill: Flood Puzzle · <code>com.astrabit.chromafill</code> · © 2026 Astrabit ·
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a>
+  </footer>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/chromafill/#game",
+      "name": "Chromafill: Flood Puzzle",
+      "url": "https://astrabit-dev.github.io/chromafill/",
+      "description": "A calm colour-flood puzzle for Android. Pick a colour and the corner flood spreads across the board; fill all 80 tiles in as few moves as possible. 180 stages, every par proven by exhaustive search, plays offline.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Brain teaser", "Casual"],
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "ko"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://astrabit-dev.github.io/chromafill/shot-1.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/chromafill/shot-1.jpg",
+        "https://astrabit-dev.github.io/chromafill/shot-2.jpg",
+        "https://astrabit-dev.github.io/chromafill/shot-3.jpg"
+      ],
+      "sameAs": "https://play.google.com/store/apps/details?id=com.astrabit.chromafill"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Chromafill", "item": "https://astrabit-dev.github.io/chromafill/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Chromafill work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game, the fonts and all 180 boards are inside the app; the WebView never loads anything from the internet." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many stages are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 in the campaign, plus a daily board that changes at midnight." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does par mean?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The minimum number of colour choices that can fill the board, proven by exhaustive search." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
