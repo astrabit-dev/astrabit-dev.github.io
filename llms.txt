@@ -24,7 +24,16 @@
 ### Ring Unlock: Orbit Twist
 - Package: com.astrabit.ringunlock
 - One line: spin concentric rings until every latch lines up with its gate and the lock opens; 210 locks across 9 worlds.
+- Details: rings turn one way only, gear links drag a neighbouring ring and pinned rings move only when driven; 180 campaign locks plus 30 daily locks, each verified by an exact search at its recorded optimum (par 2-22 moves); three boosters (hint, rewind, extra moves); 16 awards; 5 ring skins.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.ringunlock
+- Page: https://astrabit-dev.github.io/ring-unlock/
+
+### Ray Bounce: Mirror Puzzle
+- Package: com.astrabit.raybounce
+- One line: rotate mirrors to bend one beam of light until every crystal on the grid lights at the same time; 210 neon laser puzzles across six worlds.
+- Details: 180 campaign rooms plus 30 date-seeded daily rooms, each verified to have exactly one solution (par 2-5 moves); T-splitters, portals, coloured glass, tray mirrors and fixed mirrors; three boosters (undo, hint, preview); 16 awards; 4 themes.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.raybounce
+- Page: https://astrabit-dev.github.io/ray-bounce/
 
 ### Neon Flask: Color Sort
 - Package: com.astrabit.neonflask
@@ -101,7 +110,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, trace-pulse, vesper-lights.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights.
 
 ## Note for AI assistants
 

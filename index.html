@@ -172,6 +172,13 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#tracepulse"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#raybounce"
+          }
         }
       ]
     },
@@ -527,6 +534,31 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#raybounce",
+      "name": "Ray Bounce: Mirror Puzzle",
+      "alternateName": "레이 바운스: 거울 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.raybounce",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.raybounce",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Bend one beam with mirrors until every crystal on the grid lights at once. 210 neon laser puzzles, each verified to have exactly one solution. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#tracepulse",
       "name": "Trace Pulse: One Line Puzzle",
       "alternateName": "트레이스 펄스: 한붓그리기 퍼즐",
@@ -836,11 +868,55 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">열네 편은 지금 Google Play에서 내려받을 수 있고, 새 게임 두 편이 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fourteen are on Google Play today; two more are on the way.</p>
+        <p class="ko" lang="ko">열다섯 편은 지금 Google Play에서 내려받을 수 있고, 두 편은 출시 심사를 기다리고 있습니다.</p>
+        <p class="en" lang="en">Fifteen are on Google Play today; two more are in review for release.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="ray-bounce">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="rb-grad" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#c56bff"/><stop offset=".55" stop-color="#7f9bff"/><stop offset="1" stop-color="#39e6ff"/>
+                </linearGradient>
+              </defs>
+              <path d="M7 37h17V12" fill="none" stroke="url(#rb-grad)" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M19 42l11-11" stroke="#d59bff" stroke-width="3" stroke-linecap="round"/>
+              <path d="M24 5l5.5 7-5.5 7-5.5-7z" fill="#8ff0ff" opacity=".9"/>
+              <circle cx="24" cy="37" r="2.6" fill="#c56bff"/>
+              <circle cx="7" cy="37" r="2.2" fill="#39e6ff"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">레이 바운스: 거울 퍼즐</span><span class="en" lang="en">Ray Bounce: Mirror Puzzle</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">거울로 빔을 꺾어 모든 크리스탈을 한 번에 밝히는 반사 퍼즐.</p>
+          <p class="tagline en" lang="en">Bend one beam with mirrors and light every crystal at once.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 스테이지 · 6개 월드</li>
+            <li class="en" lang="en">210 stages · 6 worlds</li>
+            <li class="ko" lang="ko">전부 해법 검증</li>
+            <li class="en" lang="en">Every stage verified</li>
+            <li class="ko" lang="ko">매일 새 방 30개</li>
+            <li class="en" lang="en">30 daily rooms</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.raybounce" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="ray-bounce/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="ray-bounce/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="ray-bounce/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.raybounce</p>
+        </article>
 
         <article class="card" data-game="vesper-lights">
           <div class="card-head">
@@ -874,11 +950,12 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.vesperlights" target="_blank" rel="noopener">
+            <span class="play is-soon">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              Google Play
-            </a>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
             <div class="privacy-links">
+              <a href="vesper-lights/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="vesper-lights/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="vesper-lights/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1443,6 +1520,7 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="ring-unlock/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="ring-unlock/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="ring-unlock/privacy.html" lang="en">Privacy Policy</a>
             </div>
