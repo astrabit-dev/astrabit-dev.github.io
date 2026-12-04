@@ -46,6 +46,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/flipbit/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/flipbit/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/flipbit/privacy-ko.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/chromafill/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>

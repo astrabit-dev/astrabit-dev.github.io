@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flipbit: Binary Puzzle — offline binary logic puzzle for Android</title>
+<meta name="description" content="Flipbit is an offline binary puzzle for Android: fill every row and column with 0 and 1 by three old rules. 180 boards, each with exactly one answer, counted by machine.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/flipbit/">
+<meta name="theme-color" content="#070b12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Flipbit: Binary Puzzle">
+<meta property="og:description" content="Two symbols, three old rules, one answer per board. 180 offline boards, every one machine-counted.">
+<meta property="og:url" content="https://astrabit-dev.github.io/flipbit/">
+<meta property="og:image" content="https://astrabit-dev.github.io/flipbit/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg:#070b12; --panel:#101a2b; --line:rgba(150,180,225,.16); --text:#f4f8ff; --dim:#9aa9c4; --accent:#ffc95c; --sky:#7ec8ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(60% 40% at 12% 0%, rgba(255,201,92,.12), transparent 70%), radial-gradient(60% 40% at 90% 8%, rgba(126,200,255,.12), transparent 70%), var(--bg); color:var(--text); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size: 38px; line-height:1.15; margin: 26px 0 8px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; color: var(--accent); }
+  p, li { color:#dfe8f7; }
+  .lead { font-size: 18px; color:#e9f1ff; }
+  .meta { color: var(--dim); font-size:14px; }
+  a { color: var(--sky); }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin: 26px 0 8px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  .box { background: var(--panel); border:1px solid var(--line); border-radius:18px; padding: 18px 20px; margin: 18px 0; }
+  .cta { display:inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 999px; background: linear-gradient(120deg, #ffc95c, #ffe3a6); color:#1a1206; font-weight:800; text-decoration:none; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top:1px solid var(--line); padding-top:18px; }
+  @media (max-width: 640px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Flipbit icon">
+    <div>
+      <strong>Flipbit: Binary Puzzle</strong>
+      <div class="meta">Astrabit · Android · offline logic puzzle</div>
+    </div>
+  </header>
+
+  <h1>Two symbols, three old rules, one answer per board.</h1>
+  <p class="lead">Flipbit is a binary puzzle. A grid, a few given symbols, and three rules: no three equal symbols in a line, as many 0s as 1s in every row and column, and no two identical lines. Place the filled bit or the hollow bit until every cell is decided.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.flipbit">Get it on Google Play</a>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="A Flipbit 10×10 board mid-solve">
+    <img src="shot-2.jpg" alt="Flipbit stage sets across twelve sets">
+    <img src="shot-3.jpg" alt="Flipbit palette screen">
+  </div>
+
+  <h2>What is in the box</h2>
+  <ul>
+    <li><strong>180 boards across 12 sets</strong>, from a 4×4 doorstep to a 10×10 deep field, plus 30 daily boards.</li>
+    <li><strong>Exactly one answer per board</strong>, counted exhaustively by the solver before release.</li>
+    <li><strong>No timer, no fail screen.</strong> Undo any tap; the board never punishes a guess.</li>
+    <li><strong>Three helpers:</strong> reveal one cell from the answer, check every rule, or finish.</li>
+    <li><strong>Six palettes, coins and awards.</strong></li>
+    <li><strong>Star grades:</strong> three stars when you solve without a hint or a check.</li>
+  </ul>
+
+  <h2>Every board is machine-counted</h2>
+  <div class="box">
+    <p>A board is a set of clues; a completion is a legal grid. The generator fills a legal grid, then removes clues one at a time while an exhaustive count still finds <em>exactly one</em> completion. Both the Python solver and the shipped JavaScript recount all 210 boards before a build ships, so the answer the game gives you as a hint is the only answer there is.</p>
+  </div>
+
+  <h2>Offline, private, quiet</h2>
+  <p>The whole game ships inside the app and the Android WebView is blocked from the network, so it plays in airplane mode. Progress lives in the app's local storage with no account and no sign-in. Ads come from Google AdMob with UMP consent, never cover the board, and can be limited from settings.</p>
+
+  <h2>Questions</h2>
+  <div class="box">
+    <p><strong>Does Flipbit work offline?</strong><br>Yes. The game, the fonts and all 180 boards are inside the app; the WebView never loads anything from the internet.</p>
+    <p><strong>How many boards are there?</strong><br>180 in the campaign across 12 sets, plus a daily board that changes at midnight.</p>
+    <p><strong>What are the rules?</strong><br>No three equal symbols in a row or column; every row and column holds half 0s and half 1s; no two rows or columns are identical.</p>
+    <p><strong>Is there a timer or a fail state?</strong><br>No. You can undo every tap and there is no clock.</p>
+  </div>
+
+  <footer>
+    Flipbit: Binary Puzzle · <code>com.astrabit.flipbit</code> · © 2026 Astrabit ·
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a>
+  </footer>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/flipbit/#game",
+      "name": "Flipbit: Binary Puzzle",
+      "url": "https://astrabit-dev.github.io/flipbit/",
+      "description": "A binary logic puzzle for Android: fill every row and column with 0 and 1 so no line repeats a symbol three times and every line holds half 0s and half 1s. 180 boards, each with exactly one answer, plays offline.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Logic", "Brain teaser"],
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "ko"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://astrabit-dev.github.io/flipbit/shot-1.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/flipbit/shot-1.jpg",
+        "https://astrabit-dev.github.io/flipbit/shot-2.jpg",
+        "https://astrabit-dev.github.io/flipbit/shot-3.jpg"
+      ],
+      "sameAs": "https://play.google.com/store/apps/details?id=com.astrabit.flipbit"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Flipbit", "item": "https://astrabit-dev.github.io/flipbit/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Flipbit work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game, the fonts and all 180 boards are inside the app; the WebView never loads anything from the internet." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many boards are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 in the campaign across 12 sets, plus a daily board that changes at midnight." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the rules of Flipbit?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No three equal symbols in a row or column, every row and column holds half 0s and half 1s, and no two rows or columns are identical." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
