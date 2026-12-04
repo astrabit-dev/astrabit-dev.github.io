@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>네온 플라스크: 컬러 소트 — 섞인 액체를 부어 한 색으로 정리하는 오프라인 색깔 퍼즐 | Astrabit</title>
+<meta name="description" content="플라스크에 섞인 액체를 붓고 옮겨 한 가지 색으로 정리하는 컬러 소트 퍼즐, 네온 플라스크. 캠페인 180개와 오늘의 실험 30개, 210개 스테이지. 계정도 타이머도 없이 Android에서, 오프라인으로.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/neon-flask/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/neon-flask/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/neon-flask/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/neon-flask/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#0d0616">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0616'/%3E%3Cpath d='M27 12h10v13l9 22a5 5 0 0 1-4.6 7H22.6A5 5 0 0 1 18 47l9-22z' fill='none' stroke='%23c56bff' stroke-width='3.4' stroke-linejoin='round'/%3E%3Cpath d='M23 40h18l4 9a3 3 0 0 1-2.8 4H21.8A3 3 0 0 1 19 49z' fill='%23ff8ad4'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="네온 플라스크: 컬러 소트 — 섞인 액체를 부어 한 색으로 정리하는 색깔 퍼즐">
+<meta property="og:description" content="섞인 액체를 붓고 옮겨 한 색으로. 210개 스테이지, 오프라인, 계정 없음.">
+<meta property="og:url" content="https://astrabit-dev.github.io/neon-flask/">
+<meta property="og:image" content="https://astrabit-dev.github.io/neon-flask/shot-2.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Neon Flask: Color Sort">
+<meta name="twitter:description" content="Pour neon liquids between flasks until every flask holds one colour. 210 stages, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/neon-flask/shot-2.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/neon-flask/#game",
+      "name": "Neon Flask: Color Sort",
+      "alternateName": "네온 플라스크: 컬러 소트",
+      "url": "https://astrabit-dev.github.io/neon-flask/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.neonflask",
+      "description": "A colour-sort (water-sort) puzzle for Android. Tap a flask, pour the top colour into another, and keep going until every flask holds one clean colour and the rest are empty. 210 stages — 180 campaign stages across nine worlds plus 30 daily experiments — with mystery layers, locked flasks and ice caps. Stars follow the par move count. Plays offline, no account, no timer.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Logic"],
+      "operatingSystem": "Android",
+      "inLanguage": ["ko", "en"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW", "availability": "https://schema.org/InStock" },
+      "image": "https://astrabit-dev.github.io/neon-flask/shot-2.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/neon-flask/shot-1.jpg",
+        "https://astrabit-dev.github.io/neon-flask/shot-2.jpg",
+        "https://astrabit-dev.github.io/neon-flask/shot-3.jpg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Neon Flask: Color Sort", "item": "https://astrabit-dev.github.io/neon-flask/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "무엇을 하는 퍼즐인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "워터 소트 계열의 컬러 소트 퍼즐입니다. 플라스크에 섞인 액체를 같은 색끼리 붓고 옮겨, 모든 플라스크가 한 색으로 가득 차거나 비면 클리어합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷 없이 플레이할 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 진행은 기기에만 저장되고, 네트워크를 쓰는 것은 광고뿐입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "스테이지는 몇 개이고, 다 풀 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "캠페인 180개(9개 월드 × 20)와 오늘의 실험 30개, 모두 210개입니다. 각 스테이지는 기록된 최적해를 검증 단계에서 다시 재생해, 최적 이동 수와 클리어 가능 여부를 확인했습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "타이머나 목숨이 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "없습니다. 시간 제한 없이 붓고, 별점으로만 평가합니다. 최적 이동 수에 맞추면 별 3개입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "결제가 필요한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 언어를 지원하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0d0616;
+    --text: #f2ecff;
+    --muted: #b3a6cf;
+    --dim: #8b7fac;
+    --line: rgba(170, 130, 255, .17);
+    --line-strong: rgba(170, 130, 255, .32);
+    --cyan: #c56bff;
+    --violet: #ff8ad4;
+    --amber: #ffd166;
+    --green: #6bffb8;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 560px at 82% -8%, #2a1340 0%, transparent 62%),
+                radial-gradient(800px 420px at 6% 12%, rgba(255, 138, 212, .10) 0%, transparent 60%),
+                linear-gradient(180deg, var(--bg) 0%, #08040f 100%);
+    color: var(--text);
+    font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard",
+          "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+    padding: 0 20px 72px;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  [data-lang="ko"] .en { display: none !important; }
+  [data-lang="en"] .ko { display: none !important; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .site-head { padding: 22px 0 0; }
+  .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+  .brand svg { width: 30px; height: 30px; }
+  .brand span { font-weight: 600; letter-spacing: .01em; }
+  .brand small { display: block; color: var(--dim); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; }
+  .lang-toggle {
+    display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px;
+    background: rgba(255, 255, 255, .04); cursor: pointer; padding: 3px; gap: 2px;
+    font: inherit; font-size: 12.5px; font-weight: 600; color: var(--muted);
+  }
+  .lang-toggle span { padding: 4px 11px; border-radius: 999px; }
+  [data-lang="ko"] .lang-toggle .t-ko,
+  [data-lang="en"] .lang-toggle .t-en { background: rgba(170, 130, 255, .18); color: var(--text); }
+  .hero { padding: 54px 0 8px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px;
+    border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px;
+    font-size: 12.5px; letter-spacing: .04em; color: var(--muted); text-transform: uppercase;
+  }
+  .pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.18; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lead, .lede { font-size: 18px; color: var(--muted); max-width: 700px; margin: 0 0 10px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+    border: 1px solid var(--line-strong); color: var(--text); font-weight: 600; font-size: 15px;
+  }
+  .btn:hover { text-decoration: none; border-color: var(--cyan); color: var(--cyan); }
+  .btn-primary { background: linear-gradient(120deg, #ffffff, #f0e4ff); color: #12061f; border-color: transparent; }
+  .btn-primary:hover { color: #12061f; filter: brightness(1.06); }
+  .btn svg { width: 15px; height: 15px; flex: none; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 34px 0 0; }
+  .shots img { width: 100%; border-radius: 16px; border: 1px solid var(--line); display: block; }
+  section { padding-top: 52px; }
+  h2 { font-size: 23px; margin: 0 0 8px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  .sub { color: var(--dim); font-size: 15px; margin: 0 0 20px; }
+  .steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .step { border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .028); padding: 18px 20px; }
+  .step b { display: inline-block; color: var(--cyan); font-size: 12.5px; letter-spacing: .1em; margin-bottom: 6px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 0; padding: 0; list-style: none; }
+  .facts li { border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; background: rgba(255, 255, 255, .022); }
+  .facts strong { display: block; font-size: 15px; margin-bottom: 2px; }
+  .facts span { color: var(--dim); font-size: 14px; }
+  .panel { border: 1px solid var(--line); border-radius: 20px; background: rgba(255, 255, 255, .028); padding: 24px 24px 10px; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  details p { margin: 8px 0 0; color: var(--muted); font-size: 15.5px; }
+  .cta-band { border: 1px solid var(--line-strong); border-radius: 22px; padding: 28px 24px; background: rgba(170, 130, 255, .06); }
+  .cta-band h2 { margin-bottom: 6px; }
+  .mini { color: var(--dim); font-size: 13.5px; }
+  .related { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .related a { border: 1px solid var(--line-strong); border-radius: 999px; padding: 8px 14px; font-size: 14px; color: var(--muted); }
+  .related a:hover { color: var(--cyan); text-decoration: none; }
+  footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 22px; color: var(--dim); font-size: 13.5px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+  footer a { color: var(--dim); }
+  footer a:hover { color: var(--cyan); }
+  @media (max-width: 620px) { .shots { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Astrabit">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0a0618" stroke="#2b2150"/>
+        <path d="M32 13 50 51h-9.4l-3-6.6H26.4L23.4 51H14z" fill="#6fe0ff"/>
+        <path d="M27.6 37.6h8.8L32 28z" fill="#0a0618"/>
+      </svg>
+      <span>Astrabit<small>Mobile Games &amp; Apps</small></span>
+    </a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="pill"><i aria-hidden="true"></i>Android<span aria-hidden="true">·</span>Google Play</p>
+    <h1>
+      <span class="ko" lang="ko">네온 플라스크: 컬러 소트</span><span class="en" lang="en">Neon Flask: Color Sort</span>
+    </h1>
+    <p class="lead ko" lang="ko">플라스크에 섞여 있는 액체를 붓고 옮겨, 플라스크마다 한 가지 색으로 정리하는 컬러 소트 퍼즐입니다. 캠페인 180개(9개 월드 × 20)와 오늘의 실험 30개, 모두 210개. 계정도 타이머도 없이, 오프라인에서.</p>
+    <p class="lead en" lang="en">Pour and sort neon liquid until every flask holds a single colour. 210 stages — 180 campaign stages across nine worlds plus 30 date-seeded daily challenges. No account, no timer, and it plays offline.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=<<" PKG >>&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Dneon-flask" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+        <span class="ko" lang="ko">Google Play에서 보기</span><span class="en" lang="en">Get it on Google Play</span>
+      </a>
+      <a class="btn" href="/#games"><span class="ko" lang="ko">다른 게임 보기</span><span class="en" lang="en">See the other games</span></a>
+    </div>
+
+    <div class="shots">
+      <img src="shot-1.jpg" alt="네온 플라스크 홈 화면: 다음 실험 스테이지 3과 기록 0수·2별, 7일 연속 출석 보상, 오늘의 실험, 일일 퀘스트" loading="lazy" width="540" height="960">
+      <img src="shot-2.jpg" alt="네온 플라스크 스테이지 26: 색이 섞인 플라스크 5개와 되돌리기·플라스크 +1·힌트 부스터" loading="lazy" width="540" height="960">
+      <img src="shot-3.jpg" alt="네온 플라스크 클리어 화면: 완벽한 배합, 별 3개, 이동 15/15와 보상" loading="lazy" width="540" height="960">
+    </div>
+  </div>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">규칙은 세 문장입니다</span><span class="en" lang="en">The rules fit in three sentences</span></h2>
+      <p class="sub"><span class="ko" lang="ko">집고, 붓고, 한 색으로. 배울 것은 그것뿐입니다.</span><span class="en" lang="en">Lift, pour, finish a colour. That is the whole rule set.</span></p>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <p class="ko" lang="ko">플라스크를 눌러 집고 다른 플라스크를 눌러 붓습니다. 위에서 같은 색으로 이어진 덩어리만 옮겨집니다.</p>
+          <p class="en" lang="en">Tap a flask to lift it and another to pour. Only the block of one colour sitting on top moves.</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <p class="ko" lang="ko">대상이 비어 있으면 덩어리 전체가, 위층이 같은 색이면 남은 칸만큼만 들어갑니다. 다른 색이거나 가득 차 있으면 부어지지 않습니다.</p>
+          <p class="en" lang="en">An empty flask takes the whole block; a flask whose top colour matches takes as much as fits. A different colour or a full flask refuses the pour.</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <p class="ko" lang="ko">플라스크가 한 색으로 가득 차면 완성입니다. 모든 플라스크가 비거나 완성되면 클리어, 최적 이동 수에 맞추면 별 3개입니다.</p>
+          <p class="en" lang="en">A flask filled with one colour is done. Clear the stage when every flask is finished or empty; match the par move count for three stars.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">들어 있는 것</span><span class="en" lang="en">What is in the game</span></h2>
+      <p class="sub"><span class="ko" lang="ko">수치는 게임에 실제로 들어 있는 값입니다.</span><span class="en" lang="en">These are the actual numbers shipped in the game.</span></p>
+      <ul class="facts">
+        <li>
+          <strong class="ko" lang="ko">스테이지 210개</strong><strong class="en" lang="en">210 stages</strong>
+          <span class="ko" lang="ko">캠페인 180개(9개 월드 × 20) + 날짜로 정해지는 오늘의 실험 30개</span><span class="en" lang="en">180 campaign stages (9 worlds × 20) plus 30 date-seeded daily experiments</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">플라스크 4~5칸</strong><strong class="en" lang="en">4-5 flask capacity</strong>
+          <span class="ko" lang="ko">한 플라스크에 들어가는 칸 수만큼 같은 색을 모아야 합니다. 후반 일부는 5칸</span><span class="en" lang="en">Each flask holds four cells, some later stages five, so a colour must be gathered to the brim</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">기믹 3종</strong><strong class="en" lang="en">Three gimmicks</strong>
+          <span class="ko" lang="ko">미스터리 층(위층을 부어야 드러남), 잠긴 플라스크(지정 색을 완성해야 열림), 얼음 뚜껑(첫 붓기 또는 첫 완성에 녹음)</span><span class="en" lang="en">Mystery layers hidden until you pour the layer above, locked flasks that open when the marked colour is finished, and ice caps that thaw on the first pour or first finished flask</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">부스터 3종</strong><strong class="en" lang="en">Three boosters</strong>
+          <span class="ko" lang="ko">되돌리기, 플라스크 +1, 힌트. 코인 또는 보상형 광고로 보충</span><span class="en" lang="en">Undo, an extra flask and Hint — refilled with coins or an opt-in rewarded video</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">업적 16종 · 스킨 6종</strong><strong class="en" lang="en">16 awards · 6 skins</strong>
+          <span class="ko" lang="ko">일일 퀘스트 3종, 7일 연속 출석, 랩 시안부터 보이드까지 스킨</span><span class="en" lang="en">Three daily quests, a seven-day attendance reward, and skins from Lab Cyan to Void</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">별 3개 기준</strong><strong class="en" lang="en">Three-star par</strong>
+          <span class="ko" lang="ko">최적 이동 수 이하면 3개, 1.35배 이하면 2개. 별은 총 540개</span><span class="en" lang="en">Par or under gives three stars, up to 135% of par gives two, and there are 540 stars in all</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">완전 오프라인</strong><strong class="en" lang="en">Fully offline</strong>
+          <span class="ko" lang="ko">게임 전체가 앱 안에 있고, 진행은 기기에만 저장됩니다. 계정도 서버도 없습니다</span><span class="en" lang="en">The whole game ships inside the app, progress stays on your device, and there is no account or server</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="who">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">이럴 때 맞습니다</span><span class="en" lang="en">When it fits</span></h2>
+      <div class="panel">
+        <p class="ko" lang="ko">색을 정리하는 규칙이 단순한데 판은 여러 번 보게 되는 퍼즐을 좋아하는 분, 한 판을 1~2분에 끝내고 다음 실험으로 넘어가고 싶은 분, 시간에 쫓기지 않는 조용한 게임을 찾는 분에게 맞습니다. 반대로 시간을 재는 압박이나 실시간 대전, 랭킹을 원한다면 이 게임에는 그런 것이 없습니다.</p>
+        <p class="en" lang="en">It suits players who like a rule that takes seconds to learn and a board that asks for a second look, who want a stage to finish in a minute or two, and who prefer a calm game with nothing shouting at them. If you want a countdown, live matches or leaderboards, none of those are here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">자주 묻는 질문</span><span class="en" lang="en">Frequently asked questions</span></h2>
+      <div class="panel">
+        <details>
+          <summary><span class="ko" lang="ko">무엇을 하는 퍼즐인가요?</span><span class="en" lang="en">What kind of puzzle is it?</span></summary>
+          <p class="ko" lang="ko">워터 소트 계열의 컬러 소트 퍼즐입니다. 플라스크에 섞인 액체를 같은 색끼리 붓고 옮겨, 모든 플라스크가 한 색으로 가득 차거나 비면 클리어합니다.</p>
+          <p class="en" lang="en">A colour-sort puzzle in the water-sort family. Pour and move the liquid between flasks until every flask is filled with one colour or empty.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">인터넷 없이 플레이할 수 있나요?</span><span class="en" lang="en">Can I play it without internet?</span></summary>
+          <p class="ko" lang="ko">네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 진행은 기기에만 저장되고, 네트워크를 쓰는 것은 광고뿐입니다.</p>
+          <p class="en" lang="en">Yes. The whole game ships inside the app and the WebView blocks network loads, so it plays in airplane mode. Progress stays on your device; only ads use the network.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">스테이지는 몇 개이고, 다 풀 수 있나요?</span><span class="en" lang="en">How many stages are there?</span></summary>
+          <p class="ko" lang="ko">캠페인 180개(9개 월드 × 20)와 오늘의 실험 30개, 모두 210개입니다. 각 스테이지는 기록된 최적해를 검증 단계에서 다시 재생해, 최적 이동 수와 클리어 가능 여부를 확인했습니다.</p>
+          <p class="en" lang="en">210: 180 campaign stages (9 worlds × 20) plus 30 daily experiments. Each stage's recorded optimal solution is replayed during verification to confirm the par move count and that the board can be cleared.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">타이머나 목숨이 있나요?</span><span class="en" lang="en">Is there a timer or lives?</span></summary>
+          <p class="ko" lang="ko">없습니다. 시간 제한 없이 붓고, 별점으로만 평가합니다. 최적 이동 수에 맞추면 별 3개입니다.</p>
+          <p class="en" lang="en">No. Pour as slowly as you like; stages are scored with stars, and matching par gives three.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">결제가 필요한가요?</span><span class="en" lang="en">Does it cost anything?</span></summary>
+          <p class="ko" lang="ko">플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다.</p>
+          <p class="en" lang="en">Nothing to buy to play. The game is supported by Google AdMob ads, boosters come from coins or an opt-in rewarded video, and there are no subscriptions or in-app purchases.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">어떤 언어를 지원하나요?</span><span class="en" lang="en">Which languages are supported?</span></summary>
+          <p class="ko" lang="ko">한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다.</p>
+          <p class="en" lang="en">Korean and English, switched with one tap in the settings.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2><span class="ko" lang="ko">한 플라스크, 한 색</span><span class="en" lang="en">One flask, one colour</span></h2>
+        <p class="sub"><span class="ko" lang="ko">설치 후 바로 1단계부터. 첫 붓기는 몇 초면 익힙니다.</span><span class="en" lang="en">Install and start at stage 1 — the first pour takes seconds to learn.</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=<<" PKG >>&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Dneon-flask" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+            <span class="ko" lang="ko">Google Play에서 내려받기</span><span class="en" lang="en">Download on Google Play</span>
+          </a>
+          <a class="btn" href="privacy.html"><span class="ko" lang="ko">개인정보처리방침</span><span class="en" lang="en">Privacy policy</span></a>
+        </div>
+        <p class="mini" style="margin-top:16px"><span class="ko" lang="ko">패키지 com.astrabit.neonflask · Android · 한국어/영어</span><span class="en" lang="en">Package com.astrabit.neonflask · Android · Korean/English</span></p>
+      </div>
+
+      <h2 style="margin-top:44px"><span class="ko" lang="ko">다른 퍼즐 게임</span><span class="en" lang="en">More puzzle games</span></h2>
+      <p class="sub"><span class="ko" lang="ko">Astrabit의 다른 오프라인 퍼즐도 같은 방식으로 동작합니다 — 계정 없이, 비행기 모드에서도.</span><span class="en" lang="en">Astrabit's other offline puzzles work the same way — no account, and fine in airplane mode.</span></p>
+      <div class="related">
+        <a href="/#games"><span class="ko" lang="ko">전체 게임 목록</span><span class="en" lang="en">All games</span></a>
+        <a href="/ring-unlock/"><span class="ko" lang="ko">링 언락: 오비트 트위스트</span><span class="en" lang="en">Ring Unlock: Orbit Twist</span></a>
+        <a href="/color-gate-jam/"><span class="ko" lang="ko">컬러 게이트 잼: 블록 퍼즐</span><span class="en" lang="en">Color Gate Jam: Block Puzzle</span></a>
+        <a href="/pulse-bridge/"><span class="ko" lang="ko">펄스 브리지: 아일랜드 로직</span><span class="en" lang="en">Pulse Bridge: Island Logic</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Astrabit · <span class="ko" lang="ko">대한민국</span><span class="en" lang="en">Republic of Korea</span></span>
+    <nav>
+      <a href="/"><span class="ko" lang="ko">홈</span><span class="en" lang="en">Home</span></a>
+      <a href="privacy-ko.html" class="ko" lang="ko">개인정보처리방침</a>
+      <a href="privacy.html" class="en" lang="en">Privacy policy</a>
+      <a href="mailto:codepanda2020@gmail.com"><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span></a>
+      <a href="https://play.google.com/store/apps/developer?id=Astrabit" target="_blank" rel="noopener">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

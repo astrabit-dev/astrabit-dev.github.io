@@ -6,6 +6,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/neon-flask/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/glow-flow/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/pulse-bridge/</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>

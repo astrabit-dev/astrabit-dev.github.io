@@ -39,6 +39,7 @@
 - Package: com.astrabit.neonflask
 - One line: pour and sort colored liquid until every flask holds a single color; offline color-sort puzzle with no timer.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.neonflask
+- Page: https://astrabit-dev.github.io/neon-flask/
 
 ### Prism Tangle: Glow Knot
 - Package: com.astrabit.prismtangle
@@ -63,7 +64,9 @@
 ### Glow Flow: Pair Connect
 - Package: com.astrabit.glowflow
 - One line: connect every glowing pair and fill the grid without crossing a line.
+- Details: 210 boards from 5x5 to 9x9, with bridges where two lines share a cell, portals that jump a line across the board, and obstacles; every board is cut from a full-coverage path and re-solved by an independent solver.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.glowflow
+- Page: https://astrabit-dev.github.io/glow-flow/
 
 ### Volt Weave: Circuit Puzzle
 - Package: com.astrabit.voltweave
