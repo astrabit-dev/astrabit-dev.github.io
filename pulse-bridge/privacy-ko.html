@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>펄스 브리지: 섬 연결 퍼즐 — 개인정보처리방침</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #040b16; color: #eaf7ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", Roboto, sans-serif; line-height: 1.8; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  h2 { font-size: 17px; margin-top: 32px; color: #33e6ff; }
+  p, li { color: #d7e8f6; font-size: 15px; }
+  .muted { color: #82a6c4; font-size: 13px; }
+  a { color: #33e6ff; }
+  code { background: #0b1c2c; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+  footer { margin-top: 44px; border-top: 1px solid #17354f; padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>펄스 브리지: 섬 연결 퍼즐 — 개인정보처리방침</h1>
+  <p class="muted">Android 애플리케이션 <code>com.astrabit.pulsebridge</code>에 적용됩니다. 최종 수정일: 2026년 12월 4일.</p>
+
+  <h2>수집하는 정보</h2>
+  <p>없습니다. 펄스 브리지는 계정도, 로그인도, 클라우드 동기화도, 개발자가 운영하는 분석·오류 수집 도구도 사용하지 않습니다. 스테이지 진행도, 별, 코인, 테마, 연속 기록, 설정은 사용자의 기기 안 로컬 저장소에만 기록되며 외부로 전송되지 않습니다. 앱을 삭제하면 함께 삭제되며, 개발자는 이 데이터를 읽거나 복구할 수 없습니다.</p>
+
+  <h2>게임은 오프라인으로 동작합니다</h2>
+  <p>모든 보드, 폰트, 소리, 이미지는 앱 패키지 안에 포함되어 있습니다. 게임 화면은 앱 내부의 로컬 파일만 불러오며 네트워크 로드를 차단하도록 설정되어 있습니다. 게임 스크립트에는 fetch나 XMLHttpRequest 호출, 외부 스타일시트, 원격 폰트, CDN이 없습니다. 네트워크를 사용하는 부분은 광고뿐입니다.</p>
+
+  <h2>광고</h2>
+  <p>앱은 Google AdMob 광고를 표시합니다. 메뉴 화면의 배너, 보드를 클리어한 뒤 일정 쿨다운을 두고 표시되는 전면 광고, 사용자가 직접 선택해 보는 보상형 광고가 있습니다. Google과 그 파트너는 광고 게재·빈도 제한·측정을 위해 기기 식별자(광고 ID 포함), IP 기반의 대략적인 위치, 광고 상호작용 데이터를 처리할 수 있으며, 이는 Google의 정책을 따릅니다. 개발자는 Google로부터 개인정보를 받지 않으며, 개별 사용자를 알 수 없는 집계 수익 보고서만 확인합니다.</p>
+  <p>광고 요청 전에 앱은 Google UMP(User Messaging Platform) SDK로 법령이 요구하는 지역(유럽경제지역, 영국, 스위스 등)에서 동의 양식을 표시합니다. 동의 여부는 앱의 <em>설정 → 개인정보 옵션</em>에서 언제든 변경하거나 철회할 수 있습니다. 동의를 거부하면 Google은 비개인화 광고만 게재합니다. 동의 상태는 기기에 저장됩니다.</p>
+  <p>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>. 광고 설정: <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>. Google 파트너의 데이터 처리: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+
+  <h2>권한과 사용 이유</h2>
+  <ul>
+    <li><strong>인터넷·네트워크 상태</strong> — 광고를 요청하고 표시하기 위해 필요합니다. 게임 자체에는 필요하지 않습니다.</li>
+    <li><strong>광고 ID</strong> — Google Mobile Ads SDK가 광고 게재와 빈도 제한에 사용하며, Play Console 데이터 보안 신고에 그대로 기재되어 있습니다.</li>
+    <li><strong>진동</strong> — 다리를 놓거나 섬을 완성할 때의 선택적 햅틱 피드백이며, 설정에서 진동을 켠 동안에만 동작합니다.</li>
+  </ul>
+  <p>위치, 카메라, 마이크, 연락처, 일정, 사진, 파일, 문자, 통화 상태에 대한 접근은 요청하지 않습니다. 저장소 권한도 선언하지 않으며, 앱의 비공개 디렉터리 밖에는 아무것도 쓰지 않습니다.</p>
+
+  <h2>로컬 저장과 사용자의 통제</h2>
+  <p>진행도는 WebView 로컬 저장소의 <code>pulsebridge.v1</code> 키에 보관됩니다. 앱 안의 <em>설정 → 진행 초기화</em>, Android 설정의 앱 저장공간 삭제, 앱 삭제 중 어떤 방법으로든 언제든 지울 수 있습니다. 서버에 사본이 없으므로 삭제 요청이나 데이터 내보내기 절차가 따로 필요하지 않습니다.</p>
+
+  <h2>아동</h2>
+  <p>본 앱은 일반 이용자를 위한 퍼즐 게임이며 만 13세 미만 아동을 대상으로 하지 않습니다. 아동을 포함한 누구에게서도 개인정보를 의도적으로 수집하지 않습니다. 광고는 Google AdMob과 동의 절차를 통해 구성되며, 앱은 미성년자 대상 태그를 설정하지 않습니다.</p>
+
+  <h2>제3자 제공 및 판매</h2>
+  <p>개인정보를 판매·대여·공유하지 않습니다. 광고를 위한 Google AdMob만 Google의 약관과 개인정보처리방침에 따라 관여합니다. 분석 처리자, 어트리뷰션 네트워크, 소셜 플러그인은 연동되어 있지 않습니다.</p>
+
+  <h2>보안</h2>
+  <p>앱은 HTTPS로만 통신하고 평문 트래픽을 거부하며, WebView가 앱에 포함된 로컬 파일 밖으로 이동하지 못하게 막고, Android 백업과 기기 간 이전을 꺼서 로컬 진행도가 백업으로 유출되지 않게 합니다. JavaScript 브리지는 광고·진동·개인정보·뒤로가기 호출만 노출하며 파일이나 계정에 접근할 수 없습니다.</p>
+
+  <h2>방침 변경</h2>
+  <p>향후 버전에서 수집 항목이나 사용하는 SDK가 바뀌면, 해당 버전을 게시하기 전에 이 페이지를 먼저 갱신하고 상단의 수정일을 바꿉니다. 중요한 변경은 Play 스토어 릴리스 노트에도 함께 안내합니다.</p>
+
+  <h2>문의</h2>
+  <p>이 방침이나 앱의 데이터 처리에 대한 문의: <a href="mailto:codepanda2020@gmail.com">codepanda2020@gmail.com</a>. 개발자: Astrabit. 패키지: <code>com.astrabit.pulsebridge</code>.</p>
+
+  <footer class="muted">펄스 브리지: 섬 연결 퍼즐 · com.astrabit.pulsebridge · Astrabit · codepanda2020@gmail.com</footer>
+</main>
+</body>
+</html>
