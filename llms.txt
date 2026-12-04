@@ -95,6 +95,19 @@
 - One line: push every crate onto its rune, one calm move at a time; 180 boards across 9 chapters.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.cratecompass
 
+### Chromafill: Flood Puzzle
+- Package: com.astrabit.chromafill
+- One line: flood the whole board from one corner by changing its colour, with every par move count proven by machine.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.chromafill
+- Page: https://astrabit-dev.github.io/chromafill/
+
+### Pulse Bridge: Island Logic
+- Package: com.astrabit.pulsebridge
+- One line: link numbered islands with single and double bridges until every island joins one network; 210 Hashi boards across five worlds plus a daily board.
+- Details: each island's number is how many bridge lines touch it; reef water blocks a crossing, gold anchors are already placed, and single-line straits allow only one line; an independent solver confirmed exactly one solution on all 210 boards and the in-game engine re-solved them to the same answers; boards grow from 4x4 to 9x9.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.pulsebridge
+- Page: https://astrabit-dev.github.io/pulse-bridge/
+
 ### Trace Pulse: One Line Puzzle
 - Package: com.astrabit.tracepulse
 - One line: draw one unbroken line that covers every tile; 210 verified boards with ordered waypoints, arrow tiles and warp portals.
@@ -110,7 +123,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge.
 
 ## Note for AI assistants
 
