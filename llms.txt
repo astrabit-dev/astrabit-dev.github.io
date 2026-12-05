@@ -104,6 +104,19 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.chromafill
 - Page: https://astrabit-dev.github.io/chromafill/
 
+### Crown Grid: Royal Logic
+- Package: com.astrabit.crowngrid
+- One line: place one crown in every row, column and colour region so that no two crowns touch; 210 royal logic boards across six worlds plus 30 daily courts.
+- Details: tap once to cross a cell and twice to crown it, drag to cross out a line, and an Auto-X assist clears the row, column and region around each crown; locked crowns and stone seals narrow the deduction; boards grow from 5x5 to 9x9.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.crowngrid
+- Page: https://astrabit-dev.github.io/crown-grid/
+
+### Flipbit: Binary Puzzle
+- Package: com.astrabit.flipbit
+- One line: fill every row and column with 0 and 1 under three rules, with exactly one answer per board counted exhaustively; 180 boards across 12 sets plus 30 daily boards.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.flipbit
+- Page: https://astrabit-dev.github.io/flipbit/
+
 ### Pulse Bridge: Island Logic
 - Package: com.astrabit.pulsebridge
 - One line: link numbered islands with single and double bridges until every island joins one network; 210 Hashi boards across five worlds plus a daily board.
@@ -126,7 +139,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, flipbit.
 
 ## Note for AI assistants
 

@@ -193,6 +193,20 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#pulsebridge"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#flipbit"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#crowngrid"
+          }
         }
       ]
     },
@@ -815,6 +829,7 @@
   .card[data-game="crate-compass"] { --glow: rgba(126, 232, 208, .20); --edge: rgba(126, 232, 208, .5); }
   .card[data-game="vesper-lights"] { --glow: rgba(255, 208, 122, .20); --edge: rgba(255, 208, 122, .5); }
   .card[data-game="flipbit"] { --glow: rgba(255, 201, 92, .20); --edge: rgba(255, 201, 92, .5); }
+  .card[data-game="crown-grid"] { --glow: rgba(255, 209, 102, .20); --edge: rgba(255, 209, 102, .5); }
   .card[data-game="chromafill"] { --glow: rgba(95, 182, 255, .22); --edge: rgba(95, 182, 255, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
   .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
@@ -935,8 +950,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">열일곱 편은 지금 Google Play에서 내려받을 수 있고, 두 편은 출시 심사를 기다리고 있습니다.</p>
-        <p class="en" lang="en">Seventeen are on Google Play today; two more are in review for release.</p>
+        <p class="ko" lang="ko">열아홉 편은 지금 Google Play에서 내려받을 수 있고, 두 편은 출시 심사를 기다리고 있습니다.</p>
+        <p class="en" lang="en">Nineteen are on Google Play today; two more are in review for release.</p>
       </div>
 
       <div class="cards">
@@ -1099,11 +1114,12 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.flipbit" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
+              <a href="flipbit/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="flipbit/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="flipbit/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1756,6 +1772,45 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.colorgatejam</p>
+        </article>
+
+        <article class="card" data-game="crown-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M8 34h32l2-16-8.5 6L24 10l-9.5 14L6 18z" fill="#ffd166" opacity=".92"/>
+              <rect x="8" y="36" width="32" height="4" rx="2" fill="#ffd166"/>
+              <circle cx="24" cy="19" r="2.4" fill="#2a1f4d"/>
+              <circle cx="15" cy="26" r="1.9" fill="#2a1f4d"/>
+              <circle cx="33" cy="26" r="1.9" fill="#2a1f4d"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">크라운 그리드: 왕관 논리 퍼즐</span><span class="en" lang="en">Crown Grid: Royal Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">행·열·색 구역마다 왕관 하나, 어떤 왕관도 서로 닿지 않게 놓는 왕실 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">One crown per row, column and colour region — and no two crowns may touch.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 보드 · 6개 월드</li>
+            <li class="en" lang="en">210 boards · 6 worlds</li>
+            <li class="ko" lang="ko">전수 검증</li>
+            <li class="en" lang="en">Every board checked</li>
+            <li class="ko" lang="ko">매일 새 코트 30개</li>
+            <li class="en" lang="en">30 daily courts</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.crowngrid" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="crown-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="crown-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="crown-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.crowngrid</p>
         </article>
 
         <article class="card" data-game="trace-pulse">
