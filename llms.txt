@@ -14,6 +14,13 @@
 
 ## Games
 
+### Tentwise: Tents Logic Puzzle
+- Package: com.astrabit.tentwise
+- One line: pitch one tent beside every pine, using row and column numbers, on a quiet campground grid.
+- Details: 180 campgrounds across 12 sets (5x5 to 8x8) plus 30 daily boards; every board has exactly one answer and is solvable with the plain rules alone; three boosters (hint, check, finish), six palettes, 17 awards, seven-day streak, daily goals; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.tentwise
+- Page: https://astrabit-dev.github.io/tentwise/
+
 ### Color Gate Jam: Block Puzzle
 - Package: com.astrabit.colorgatejam
 - One line: slide each colored block out through the gate that matches its color; 180 stages across 9 worlds plus 30 daily challenges.

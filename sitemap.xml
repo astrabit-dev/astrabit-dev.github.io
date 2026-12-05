@@ -290,4 +290,19 @@
     <lastmod>2026-12-03</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/tentwise/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/tentwise/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/tentwise/privacy-ko.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>

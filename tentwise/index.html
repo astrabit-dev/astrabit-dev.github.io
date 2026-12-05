@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentwise: Tents Logic Puzzle — offline camping puzzle for Android</title>
+<meta name="description" content="Tentwise is an offline tents &amp; trees logic puzzle for Android: pitch one tent beside every pine, guided by row and column numbers. 180 campgrounds, each with exactly one answer, counted and solved by machine.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/tentwise/">
+<meta name="theme-color" content="#08120e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tentwise: Tents Logic Puzzle">
+<meta property="og:description" content="One tent beside every tree. 180 calm campgrounds, one proven answer each, and it plays offline.">
+<meta property="og:url" content="https://astrabit-dev.github.io/tentwise/">
+<meta property="og:image" content="https://astrabit-dev.github.io/tentwise/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg:#08120e; --panel:#102018; --line:rgba(150,220,185,.16); --text:#f3fbf5; --dim:#9db3a4; --accent:#ffc46b; --leaf:#8de0ad; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(60% 40% at 12% 0%, rgba(255,196,107,.12), transparent 70%), radial-gradient(60% 40% at 90% 8%, rgba(141,224,173,.12), transparent 70%), var(--bg); color:var(--text); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size: 38px; line-height:1.15; margin: 26px 0 8px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; color: var(--accent); }
+  p, li { color:#dfe8f7; }
+  .lead { font-size: 18px; color:#e9f1ff; }
+  .meta { color: var(--dim); font-size:14px; }
+  a { color: var(--leaf); }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin: 26px 0 8px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  .box { background: var(--panel); border:1px solid var(--line); border-radius:18px; padding: 18px 20px; margin: 18px 0; }
+  .cta { display:inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 999px; background: linear-gradient(120deg, #ffc46b, #ffe3a6); color:#1a1206; font-weight:800; text-decoration:none; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top:1px solid var(--line); padding-top:18px; }
+  @media (max-width: 640px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="Tentwise icon">
+  <div>
+    <strong>Tentwise</strong><br>
+    <span class="meta">Tents &amp; trees logic puzzle · Android · offline</span>
+  </div>
+</header>
+
+<h1>One tent beside every tree.</h1>
+<p class="lead">Tentwise is a calm camping logic puzzle. The pines are already on the map; you pitch one tent in a cell beside each tree, up, down, left or right. Tents never touch each other, not even at a corner, and the numbers outside the grid say how many tents belong in each row and column.</p>
+
+<div class="shots">
+  <img src="shot-1.jpg" alt="An 8×8 Tentwise campground in play">
+  <img src="shot-2.jpg" alt="Marking grass and pitching tents on a 6×6 board">
+  <img src="shot-3.jpg" alt="A solved campground with three stars">
+</div>
+
+<h2>Why it feels good</h2>
+<ul>
+  <li>One rule set and a whole map to read: no timer, no fail screen, undo any tap.</li>
+  <li>180 campgrounds in 12 sets, from a 5×5 clearing to an 8×8 deep forest.</li>
+  <li>Every board has exactly one answer, proven by machine before release.</li>
+  <li>Every board is solved by the plain rules alone, so no guess is ever needed.</li>
+  <li>Pitch a tent or mark grass, then tap again to clear a cell.</li>
+  <li>A fresh daily board, daily goals and a seven-day streak.</li>
+  <li>Three helpers when you are stuck: pitch one tent, check the rules, or finish.</li>
+  <li>Six palettes, coins and awards to collect.</li>
+</ul>
+
+<h2>How to play</h2>
+<div class="box">
+  <ol>
+    <li>Tap a free cell to pitch a tent, or choose grass and tap to mark it.</li>
+    <li>A tree needs exactly one tent beside it, and tents never touch — not even at a corner.</li>
+    <li>Match the numbers: each row and column takes exactly that many tents.</li>
+  </ol>
+</div>
+
+<h2>Built to be finished</h2>
+<p>All 210 boards (180 stages and 30 daily boards) were counted exhaustively with a solver before release. Each one is stored only when it has exactly one completion, and the rules-only solver reaches that same answer on every board — which is why the game never asks you to guess. Progress stays on your device, the game runs fully offline, and there is no account and no sign-in. Ads are served by Google AdMob and can be limited from the settings screen.</p>
+<p class="meta">In-game languages: English and Korean.</p>
+
+<p><a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.tentwise" target="_blank" rel="noopener">Get it on Google Play</a></p>
+
+<footer>
+  <p><a href="privacy.html" lang="en">Privacy Policy</a> · <a href="privacy-ko.html" lang="ko">개인정보처리방침</a></p>
+  <p>Astrabit · Republic of Korea · codepanda2020@gmail.com</p>
+</footer>
+</main>
+</body>
+</html>
