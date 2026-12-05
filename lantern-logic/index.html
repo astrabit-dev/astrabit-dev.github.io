@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Logic: Futoshiki — offline number logic puzzle for Android</title>
+<meta name="description" content="Lantern Logic is a futoshiki puzzle for Android: fill every row and column with 1..N while the lantern arrows point at the higher number. 180 boards plus 30 daily, each with one unique solution.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/lantern-logic/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/lantern-logic/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/lantern-logic/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/lantern-logic/">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lantern Logic: Futoshiki">
+<meta property="og:description" content="Fill the lattice with 1..N while every lantern arrow points at the higher number. 180 boards plus a daily one, each solved without guessing.">
+<meta property="og:url" content="https://astrabit-dev.github.io/lantern-logic/">
+<meta property="og:image" content="https://astrabit-dev.github.io/lantern-logic/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --panel:#151d33; --line:rgba(160,190,255,.18); --text:#f2f6ff; --dim:#9fb0cc; --accent:#ffc47a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(60% 40% at 12% 0%, rgba(255,196,122,.15), transparent 70%), radial-gradient(60% 40% at 90% 8%, rgba(140,170,255,.12), transparent 70%), var(--bg); color:var(--text); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size: 38px; line-height:1.15; margin: 26px 0 8px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; color: var(--accent); }
+  p, li { color:#dfe8f7; }
+  .lead { font-size: 18px; color:#e9f1ff; }
+  .meta { color: var(--dim); font-size:14px; }
+  a { color: var(--accent); }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin: 26px 0 8px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  .box { background: var(--panel); border:1px solid var(--line); border-radius:18px; padding: 18px 20px; margin: 18px 0; }
+  .cta { display:inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 999px; background: linear-gradient(120deg, #ffc47a, #ff9ecb); color:#081018; font-weight:800; text-decoration:none; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top:1px solid var(--line); padding-top:18px; }
+  .ko { border-left:3px solid var(--accent); padding-left:16px; }
+  @media (max-width: 640px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Lantern Logic icon">
+    <div>
+      <strong>Lantern Logic: Futoshiki</strong>
+      <div class="meta">Astrabit · Android · offline number logic</div>
+    </div>
+  </header>
+
+  <h1>Fill the lattice while every lantern arrow points at the higher number.</h1>
+  <p class="lead">Lantern Logic is futoshiki on a lit lattice. Put 1 to N in every row and column exactly once, and keep every arrow pointing from a smaller number to a larger one. Each board has one answer and can be reached by deduction alone — no guessing, no lives, no clock.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.lanternlogic&referrer=utm_source%3Dastrabit-dev.github.io%26utm_medium%3Dlanding%26utm_campaign%3Dlantern-logic">Get it on Google Play</a>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="Lantern Logic home screen with lantern-lit puzzle sets">
+    <img src="shot-2.jpg" alt="Lantern Logic futoshiki board with arrows between the cells">
+    <img src="shot-3.jpg" alt="Lantern Logic clear card with stars and time">
+  </div>
+
+  <h2>What is in the game</h2>
+  <ul>
+    <li><strong>210 boards:</strong> 180 campaign boards in 9 chapters of 20 plus 30 daily puzzles, one per day for everyone.</li>
+    <li><strong>Three sizes:</strong> 4×4 (40 boards), 5×5 (60) and 6×6 (80), from Dawn Quay to Sky Light. The board grows and the arrows do the talking.</li>
+    <li><strong>Two taps to play:</strong> tap a cell, then tap a number on the pad. Erase, and the arrow comparison is all the help the grid gives.</li>
+    <li><strong>Three boosters:</strong> Lighthouse (reveals one locked correct number), Check (flags wrong numbers in red for four seconds) and Floodlight (completes the emptiest row). Paid with coins or an opt-in rewarded video.</li>
+    <li><strong>Goals and polish:</strong> 17 awards, 3 daily missions from a pool of 7, a 7-day check-in, 6 lantern colours, and a focus bonus for five correct entries in a row.</li>
+    <li><strong>English and Korean</strong>, one-thumb play, and the whole game runs in airplane mode.</li>
+  </ul>
+
+  <h2>One answer, and no guessing</h2>
+  <div class="box">
+    <p>Every board is built from a random Latin square, then has numbers removed one at a time — and a removal is kept only if an exact counter still finds exactly one solution <em>and</em> a propagation engine (unit, hidden single, naked pair and arrow bounds) can finish every cell. All 210 boards were checked end to end: the stored answer satisfies the Latin square, the arrows and the given numbers, the solution count is one under two different algorithms, and the shipped <code>rules.js</code> agrees with the Python model on all 210.</p>
+    <p>Overall the 210 boards carry 1,440 given numbers, an average of 21.8 arrows and 27.9 cells that logic alone decides.</p>
+  </div>
+
+  <h2>Offline, private, quiet</h2>
+  <p>The whole game ships inside the app, progress is kept in a single local key on the device, and there is no account, no server and no sign-in. Ads come from Google AdMob with a consent step first, never cover the puzzle, and can be changed in settings.</p>
+
+  <h2 class="ko" lang="ko" id="ko">한국어 요약</h2>
+  <div class="ko" lang="ko">
+    <p><strong>랜턴 로직: 부등호 퍼즐</strong> — N×N 격자의 각 줄과 칸에 1부터 N까지를 한 번씩 넣고, 이웃한 칸 사이의 화살표가 더 큰 수를 가리키게 만드는 후토시키 퍼즐입니다. 정규 180개(9장 × 20)와 오늘의 퍼즐 30개, 모두 210개 보드.</p>
+    <p>판은 4×4 40개, 5×5 60개, 6×6 80개로 커집니다. 칸을 탭하고 숫자 패드를 누르는 두 번의 조작이 전부이고, 부스터는 등대·검사·투광등 세 가지이며 코인이나 보상형 광고로 보충합니다. 업적 17종, 일일 미션 3종, 7일 출석, 등불 색상 6종.</p>
+    <p>모든 보드는 정답이 정확히 하나이고 추측 없이 풀린다는 것을 두 가지 알고리즘과 전파 엔진으로 확인했으며, 게임에 실제로 들어가는 규칙 파일로 210개를 다시 검증했습니다. 게임 전체가 앱 안에 있어 비행기 모드에서도 돌아가고, 계정도 로그인도 없습니다.</p>
+  </div>
+
+  <h2>Questions</h2>
+  <div class="box">
+    <p><strong>What is futoshiki?</strong><br>A number logic puzzle on an N×N grid. Each row and column holds 1..N once, and an arrow between two neighbours points at the higher number.</p>
+    <p><strong>Does Lantern Logic work offline?</strong><br>Yes. Every board, the fonts and the audio are inside the app; the game never loads a page from the internet.</p>
+    <p><strong>Can a board need guessing?</strong><br>No. A number is only removed from a board while one solution remains and simple propagation still finishes the grid.</p>
+    <p><strong>How many puzzles are there?</strong><br>180 campaign puzzles in 9 chapters of 20, plus a daily puzzle chosen by the day number.</p>
+    <p><strong>Is there a timer?</strong><br>No. There is no clock on the board; you can leave a puzzle and come back to it.</p>
+  </div>
+
+  <footer>
+    Lantern Logic: Futoshiki · <code>com.astrabit.lanternlogic</code> · © 2026 Astrabit ·
+    <a href="../lantern-bridge/privacy.html">Privacy Policy</a> · <a href="../lantern-bridge/privacy-ko.html">개인정보처리방침</a> ·
+    <a href="../">All games</a>
+  </footer>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/lantern-logic/#game",
+      "name": "Lantern Logic: Futoshiki",
+      "url": "https://astrabit-dev.github.io/lantern-logic/",
+      "description": "A futoshiki number logic puzzle for Android: fill every row and column with 1..N while lantern arrows point at the higher number. 180 boards in 9 chapters plus 30 daily puzzles, each with one solution reachable by deduction alone.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Logic", "Casual"],
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "ko"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://astrabit-dev.github.io/lantern-logic/shot-1.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/lantern-logic/shot-1.jpg",
+        "https://astrabit-dev.github.io/lantern-logic/shot-2.jpg",
+        "https://astrabit-dev.github.io/lantern-logic/shot-3.jpg"
+      ],
+      "sameAs": "https://play.google.com/store/apps/details?id=com.astrabit.lanternlogic"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Lantern Logic", "item": "https://astrabit-dev.github.io/lantern-logic/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is futoshiki?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A number logic puzzle on an N×N grid. Each row and column holds 1..N once, and an arrow between two neighbours points at the higher number." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lantern Logic work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every board, the fonts and the audio are inside the app; the game never loads a page from the internet." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a board need guessing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. A number is only removed from a board while one solution remains and simple propagation still finishes the grid." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many puzzles are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 campaign puzzles in 9 chapters of 20, plus a daily puzzle chosen by the day number." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a timer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. There is no clock on the board; you can leave a puzzle and come back to it." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

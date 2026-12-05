@@ -91,12 +91,16 @@
 ### Lantern Logic: Futoshiki
 - Package: com.astrabit.lanternlogic
 - One line: fill each row and column once, with arrows pointing at the brighter lantern.
+- Details: 180 campaign puzzles in 9 chapters plus 30 daily puzzles on 4x4, 5x5 and 6x6 boards; every board has exactly one answer and is checked to finish by deduction alone (propagation), with the shipped rules file re-verified on all 210.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.lanternlogic
+- Page: https://astrabit-dev.github.io/lantern-logic/
 
 ### Crate Compass: Box Push Puzzle
 - Package: com.astrabit.cratecompass
 - One line: push every crate onto its rune, one calm move at a time; 180 boards across 9 chapters.
+- Details: sokoban boards from 6x6 to 10x9 with 2 to 6 crates, unlimited undo and restart, and 30 daily boards; all 210 boards replay clean in the Python model and in the shipped rules file, and 154 of the 180 chapter boards have a proven minimum push count.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.cratecompass
+- Page: https://astrabit-dev.github.io/crate-compass/
 
 ### Chromafill: Flood Puzzle
 - Package: com.astrabit.chromafill
