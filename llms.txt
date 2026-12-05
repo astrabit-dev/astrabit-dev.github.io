@@ -117,12 +117,12 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.flipbit
 - Page: https://astrabit-dev.github.io/flipbit/
 
-### Boltloose: Unscrew Puzzle
-- Package: com.astrabit.boltloose
-- One line: turn screws out of stacked steel plates into a five-slot tray, pop four of a colour and drop each plate as its last screw leaves; 180 benches across 12 workshops plus 30 daily benches, every one with a screw order replayed by machine.
-- Details: a screw under a higher plate only turns once that plate is gone, so the bench decides the order; the tray holds five screws and four of one colour pop together; Hint rings the next screw, Tidy empties the tray and Finish clears the rest; the whole game runs offline.
-- Play: https://play.google.com/store/apps/details?id=com.astrabit.boltloose
-- Page: https://astrabit-dev.github.io/boltloose/
+### Tessera: Block Fit Puzzle
+- Package: com.astrabit.tessera
+- One line: drag every block into a frame cut into diamonds, rings, crosses and windows, with no gaps and no overlaps; 180 frames across 12 collections plus 30 daily frames, every one tiled exactly by machine.
+- Details: a block snaps only when all of its cells land on empty frame cells; lift any placed block with a tap, undo any placement; Hint, Ghost and Finish help when stuck; the whole game runs offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.tessera
+- Page: https://astrabit-dev.github.io/tessera/
 
 ### Pulse Bridge: Island Logic
 - Package: com.astrabit.pulsebridge
@@ -146,7 +146,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, flipbit, boltloose.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, flipbit, tessera.
 
 ## Note for AI assistants
 

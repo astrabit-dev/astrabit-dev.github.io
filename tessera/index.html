@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessera: Block Fit Puzzle — offline block puzzle for Android</title>
+<meta name="description" content="Tessera is an offline block puzzle for Android: drag every block into the frame, no gaps and no overlaps. 180 frames across 12 collections, each one tiled exactly and checked by machine.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/tessera/">
+<meta name="theme-color" content="#070b12">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tessera: Block Fit Puzzle">
+<meta property="og:description" content="Drag every block into the frame. 180 frames, each one tiled exactly, plays offline.">
+<meta property="og:url" content="https://astrabit-dev.github.io/tessera/">
+<meta property="og:image" content="https://astrabit-dev.github.io/tessera/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg:#070b12; --panel:#101a2b; --line:rgba(150,180,225,.16); --text:#f4f8ff; --dim:#9aa9c4; --accent:#ffc95c; --sky:#7ec8ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(60% 40% at 12% 0%, rgba(255,201,92,.12), transparent 70%), radial-gradient(60% 40% at 90% 8%, rgba(126,200,255,.12), transparent 70%), var(--bg); color:var(--text); font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { display:flex; align-items:center; gap:14px; }
+  header img { width:64px; height:64px; border-radius:16px; }
+  h1 { font-size: 38px; line-height:1.15; margin: 26px 0 8px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; color: var(--accent); }
+  p, li { color:#dfe8f7; }
+  .lead { font-size: 18px; color:#e9f1ff; }
+  .meta { color: var(--dim); font-size:14px; }
+  a { color: var(--sky); }
+  .shots { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin: 26px 0 8px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  .box { background: var(--panel); border:1px solid var(--line); border-radius:18px; padding: 18px 20px; margin: 18px 0; }
+  .cta { display:inline-block; margin-top: 10px; padding: 12px 22px; border-radius: 999px; background: linear-gradient(120deg, #ffc95c, #ffe3a6); color:#1a1206; font-weight:800; text-decoration:none; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; color: var(--dim); font-size: 13px; border-top:1px solid var(--line); padding-top:18px; }
+  @media (max-width: 640px) { h1 { font-size: 30px; } .shots { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Tessera icon">
+    <div>
+      <strong>Tessera: Block Fit Puzzle</strong>
+      <div class="meta">Astrabit · Android · offline block puzzle</div>
+    </div>
+  </header>
+
+  <h1>Every block belongs somewhere. Find the place.</h1>
+  <p class="lead">Tessera is a block-fitting puzzle. Each stage hands you a frame with a shape cut into it and a tray of blocks. Drag a block from the tray into the frame: it snaps when it fits and stays in your hand when it does not. Fill every cell with no gaps and no overlaps.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrabit.tessera">Get it on Google Play</a>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="A Tessera frame partly filled with blocks">
+    <img src="shot-2.jpg" alt="Tessera stage list across twelve collections">
+    <img src="shot-3.jpg" alt="Tessera frame theme screen">
+  </div>
+
+  <h2>What is in the box</h2>
+  <ul>
+    <li><strong>180 frames across 12 collections</strong>, from a six-by-six window to a ten-by-ten vault, plus 30 daily frames.</li>
+    <li><strong>Shapes cut into the frame:</strong> diamonds, rings, crosses and windows, so reading the space is the puzzle.</li>
+    <li><strong>Every frame is tiled exactly</strong> when it is generated; that tiling is replayed before release and found again by an independent search.</li>
+    <li><strong>No timer, no lives.</strong> Lift any placed block with a tap, undo any placement.</li>
+    <li><strong>Three helpers:</strong> Hint shows where one block fits, Ghost shows the finished frame, Finish fills the rest.</li>
+    <li><strong>Daily frame, three daily goals, a seven-day streak, six frame themes and 17 awards.</strong></li>
+  </ul>
+
+  <h2>Why every frame can be filled</h2>
+  <div class="box">
+    <p>A board is a set of frame cells plus a list of blocks. The generator tiles the frame block by block, so the pieces it hands you are exactly the pieces that fill it; the stored tiling is then replayed and a separate exact-cover search must find a tiling of its own. Both run over all 210 boards before a build ships, so a stage is never a dead end.</p>
+  </div>
+
+  <h2>Offline, private, quiet</h2>
+  <p>The whole game ships inside the app and the Android WebView is blocked from the network, so it plays in airplane mode. Progress lives in the app's local storage with no account and no sign-in. Ads come from Google AdMob with UMP consent and can be limited from settings.</p>
+
+  <h2>Questions</h2>
+  <div class="box">
+    <p><strong>Does Tessera work offline?</strong><br>Yes. The game, the fonts and all 210 boards are inside the app; the WebView never loads anything from the internet.</p>
+    <p><strong>How many frames are there?</strong><br>180 in the campaign across 12 collections, plus a daily frame that changes at midnight.</p>
+    <p><strong>What are the rules?</strong><br>Drag a block from the tray into the frame. It snaps only if every cell of the block lands on an empty frame cell. Fill the whole frame to finish.</p>
+    <p><strong>Is there a timer or a fail state?</strong><br>No timer and no lives. A block that does not fit simply returns to your hand.</p>
+  </div>
+
+  <footer>
+    Tessera: Block Fit Puzzle · <code>com.astrabit.tessera</code> · © 2026 Astrabit ·
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a>
+  </footer>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/tessera/#game",
+      "name": "Tessera: Block Fit Puzzle",
+      "url": "https://astrabit-dev.github.io/tessera/",
+      "description": "A block-fitting puzzle for Android: drag every block into the frame with no gaps and no overlaps. 180 frames, each one tiled exactly, plays offline.",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Casual", "Brain teaser"],
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "ko"],
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://astrabit-dev.github.io/tessera/shot-1.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/tessera/shot-1.jpg",
+        "https://astrabit-dev.github.io/tessera/shot-2.jpg",
+        "https://astrabit-dev.github.io/tessera/shot-3.jpg"
+      ],
+      "sameAs": "https://play.google.com/store/apps/details?id=com.astrabit.tessera"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Tessera", "item": "https://astrabit-dev.github.io/tessera/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Tessera work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game, the fonts and all 210 boards are inside the app; the WebView never loads anything from the internet." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many frames are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 in the campaign across 12 collections, plus a daily frame that changes at midnight." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the rules of Tessera?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Drag a block from the tray into the frame; it snaps only if every cell lands on an empty frame cell. Fill the whole frame to finish the stage." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
