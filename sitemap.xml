@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/vesper-lights/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -292,7 +292,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/tentwise/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -304,5 +304,60 @@
     <loc>https://astrabit-dev.github.io/tentwise/privacy-ko.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/quadra/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/quadra/privacy.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/quadra/privacy-ko.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/arrow-dash/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/tile-bloom/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sumi-rooms/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sumi-rooms/privacy.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sumi-rooms/privacy-ko.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/cubby/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/cubby/privacy.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/cubby/privacy-ko.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쿼드라: 면적 분할 퍼즐 — 숫자에 맞춰 격자를 나누는 시카쿠 논리 퍼즐 | Astrabit</title>
+<meta name="description" content="숫자 크리스탈이 있는 격자를 숫자 넓이의 직사각형 영역으로 나누는 시카쿠(면적 분할) 퍼즐, 쿼드라. 캠페인 180개와 데일리 30개, 6개 월드. 210개 전부 유일해 검증. 오프라인, 계정 없이.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/quadra/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/quadra/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/quadra/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/quadra/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#04101a">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="쿼드라: 면적 분할 퍼즐 — 숫자와 같은 넓이의 사각형으로 보드를 나누세요. 210개 보드, 오프라인.">
+<meta property="og:description" content="숫자와 같은 넓이의 사각형으로 보드를 나누세요. 210개 보드, 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/quadra/">
+<meta property="og:image" content="https://astrabit-dev.github.io/quadra/shot-3.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quadra: Area Logic">
+<meta name="twitter:description" content="Cut a numbered grid into rectangles whose area matches each number. 210 shikaku boards, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/quadra/shot-3.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/quadra/#game",
+      "name": "Quadra: Area Logic",
+      "alternateName": "쿼드라: 면적 분할 퍼즐",
+      "url": "https://astrabit-dev.github.io/quadra/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.quadra",
+      "description": "A shikaku (area-division) puzzle for Android. Every number crystal claims one rectangle whose area equals that number, purple diamonds accept only squares, rocks stay outside every area, and the board is clear when every cell is covered. 210 boards — 180 campaign stages across six worlds from 5×5 to 9×9 plus 30 daily boards — each with a unique solution verified by two independent solvers. Plays offline, no account, no timer.",
+      "applicationCategory": "GameApplication",
+      "genre": [
+        "Puzzle",
+        "Logic"
+      ],
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Astrabit",
+        "url": "https://astrabit-dev.github.io/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": "https://astrabit-dev.github.io/quadra/shot-3.jpg",
+      "screenshot": [
+        "https://astrabit-dev.github.io/quadra/shot-3.jpg",
+        "https://astrabit-dev.github.io/quadra/shot-1.jpg",
+        "https://astrabit-dev.github.io/quadra/shot-2.jpg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Astrabit",
+          "item": "https://astrabit-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Quadra: Area Logic",
+          "item": "https://astrabit-dev.github.io/quadra/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "시카쿠가 뭔가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일본에서 온 면적 분할 퍼즐입니다. 격자의 숫자마다 넓이가 같은 직사각형 영역을 하나씩 만들고, 보드의 모든 칸을 그 영역으로 덮으면 완성됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷 없이 플레이할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 네트워크를 쓰는 것은 광고뿐입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "보드는 몇 개이고, 해가 정말 하나인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "캠페인 180개와 데일리 30개, 모두 210개입니다. 각 보드는 독립 파이썬 솔버와 게임 엔진으로 두 번씩 풀어 해가 정확히 하나임을 확인했습니다(210/210)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "타이머나 목숨이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "없습니다. 시간 제한 없이 나누고, 별점으로만 평가합니다. 막히면 되돌리기와 힌트가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "결제가 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 언어를 지원하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #04101a;
+    --text: #f2ecff;
+    --muted: #b3a6cf;
+    --dim: #8b7fac;
+    --line: rgba(170, 130, 255, .17);
+    --line-strong: rgba(170, 130, 255, .32);
+    --cyan: #52f2ff;
+    --violet: #ff7ab8;
+    --amber: #ffd166;
+    --green: #6bffb8;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 560px at 82% -8%, #0d2b3d 0%, transparent 62%),
+                radial-gradient(800px 420px at 6% 12%, rgba(255, 138, 212, .10) 0%, transparent 60%),
+                linear-gradient(180deg, var(--bg) 0%, #020910 100%);
+    color: var(--text);
+    font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard",
+          "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+    padding: 0 20px 72px;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  [data-lang="ko"] .en { display: none !important; }
+  [data-lang="en"] .ko { display: none !important; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .site-head { padding: 22px 0 0; }
+  .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+  .brand svg { width: 30px; height: 30px; }
+  .brand span { font-weight: 600; letter-spacing: .01em; }
+  .brand small { display: block; color: var(--dim); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; }
+  .lang-toggle {
+    display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px;
+    background: rgba(255, 255, 255, .04); cursor: pointer; padding: 3px; gap: 2px;
+    font: inherit; font-size: 12.5px; font-weight: 600; color: var(--muted);
+  }
+  .lang-toggle span { padding: 4px 11px; border-radius: 999px; }
+  [data-lang="ko"] .lang-toggle .t-ko,
+  [data-lang="en"] .lang-toggle .t-en { background: rgba(170, 130, 255, .18); color: var(--text); }
+  .hero { padding: 54px 0 8px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px;
+    border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px;
+    font-size: 12.5px; letter-spacing: .04em; color: var(--muted); text-transform: uppercase;
+  }
+  .pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.18; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lead, .lede { font-size: 18px; color: var(--muted); max-width: 700px; margin: 0 0 10px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+    border: 1px solid var(--line-strong); color: var(--text); font-weight: 600; font-size: 15px;
+  }
+  .btn:hover { text-decoration: none; border-color: var(--cyan); color: var(--cyan); }
+  .btn-primary { background: linear-gradient(120deg, #ffffff, #f0e4ff); color: #12061f; border-color: transparent; }
+  .btn-primary:hover { color: #12061f; filter: brightness(1.06); }
+  .btn svg { width: 15px; height: 15px; flex: none; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 34px 0 0; }
+  .shots img { width: 100%; border-radius: 16px; border: 1px solid var(--line); display: block; }
+  section { padding-top: 52px; }
+  h2 { font-size: 23px; margin: 0 0 8px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  .sub { color: var(--dim); font-size: 15px; margin: 0 0 20px; }
+  .steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .step { border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .028); padding: 18px 20px; }
+  .step b { display: inline-block; color: var(--cyan); font-size: 12.5px; letter-spacing: .1em; margin-bottom: 6px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 0; padding: 0; list-style: none; }
+  .facts li { border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; background: rgba(255, 255, 255, .022); }
+  .facts strong { display: block; font-size: 15px; margin-bottom: 2px; }
+  .facts span { color: var(--dim); font-size: 14px; }
+  .panel { border: 1px solid var(--line); border-radius: 20px; background: rgba(255, 255, 255, .028); padding: 24px 24px 10px; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  details p { margin: 8px 0 0; color: var(--muted); font-size: 15.5px; }
+  .cta-band { border: 1px solid var(--line-strong); border-radius: 22px; padding: 28px 24px; background: rgba(170, 130, 255, .06); }
+  .cta-band h2 { margin-bottom: 6px; }
+  .mini { color: var(--dim); font-size: 13.5px; }
+  .related { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .related a { border: 1px solid var(--line-strong); border-radius: 999px; padding: 8px 14px; font-size: 14px; color: var(--muted); }
+  .related a:hover { color: var(--cyan); text-decoration: none; }
+  footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 22px; color: var(--dim); font-size: 13.5px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+  footer a { color: var(--dim); }
+  footer a:hover { color: var(--cyan); }
+  @media (max-width: 620px) { .shots { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Astrabit">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0a0618" stroke="#2b2150"/>
+        <path d="M32 13 50 51h-9.4l-3-6.6H26.4L23.4 51H14z" fill="#6fe0ff"/>
+        <path d="M27.6 37.6h8.8L32 28z" fill="#0a0618"/>
+      </svg>
+      <span>Astrabit<small>Mobile Games &amp; Apps</small></span>
+    </a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="pill"><i aria-hidden="true"></i>Android<span aria-hidden="true">·</span>Google Play</p>
+    <h1>
+      <span class="ko" lang="ko">쿼드라: 면적 분할 퍼즐</span><span class="en" lang="en">Quadra: Area Logic</span>
+    </h1>
+    <p class="lead ko" lang="ko">격자의 숫자 크리스탈을 보고, 보드 전체를 숫자에 맞는 직사각형 영역으로 나누는 시카쿠 퍼즐입니다. 5×5에서 9×9까지 6개 월드, 캠페인 180개와 데일리 30개, 모두 210개. 계정도 타이머도 없이, 오프라인에서.</p>
+    <p class="lead en" lang="en">A shikaku puzzle: read the number crystals, then cut the whole board into rectangles whose area matches each number. Six worlds from 5×5 to 9×9, 180 campaign stages and 30 daily boards — 210 in all. No account, no timer, and it plays offline.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.astrabit.quadra&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Dquadra" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+        <span class="ko" lang="ko">Google Play에서 보기</span><span class="en" lang="en">Get it on Google Play</span>
+      </a>
+      <a class="btn" href="/#games"><span class="ko" lang="ko">다른 게임 보기</span><span class="en" lang="en">See the other games</span></a>
+    </div>
+
+    <div class="shots">
+      <img src="shot-3.jpg" alt="쿼드라 월드 5 프리즘 모자이크 플레이 화면: 9×9 보드에 숫자 크리스탈과 직사각형 영역, 7×1=7 배지, 보라 다이아몬드는 정사각형만" loading="lazy" width="1080" height="1920">
+      <img src="shot-1.jpg" alt="쿼드라 홈 화면: 별 27/540, 클리어 13/180, 4일 연속, 데일리 모자이크와 7일 출석 보상" loading="lazy" width="1080" height="1920">
+      <img src="shot-2.jpg" alt="쿼드라 월드 2 스톤 워드 스테이지 목록: 6×6 보드, 회색 암석은 어떤 영역에도 들어가지 않음" loading="lazy" width="1080" height="1920">
+    </div>
+  </div>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">규칙은 네 문장입니다</span><span class="en" lang="en">The rules fit in four sentences</span></h2>
+      <p class="sub"><span class="ko" lang="ko">한 판에 필요한 것은 이것뿐입니다.</span><span class="en" lang="en">This is everything one board asks of you.</span></p>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <p class="ko" lang="ko">드래그로 한 영역을 잘라 냅니다. 영역은 직사각형이고 격자 밖으로 나갈 수 없습니다.</p>
+          <p class="en" lang="en">Drag to cut out one area. It is always a rectangle and never leaves the grid.</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <p class="ko" lang="ko">한 영역에는 숫자 크리스탈이 정확히 하나 들어가고, 가로 × 세로가 크리스탈의 숫자와 같아야 합니다.</p>
+          <p class="en" lang="en">An area holds exactly one number crystal, and its width × height must equal that number.</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <p class="ko" lang="ko">보라 다이아몬드 크리스탈은 정사각형만 받습니다. 이미 놓인 영역과 겹칠 수도 없습니다.</p>
+          <p class="en" lang="en">A purple diamond crystal only accepts a square. No area may overlap one already placed.</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <p class="ko" lang="ko">장애물이 아닌 모든 칸이 영역에 들어가야 클리어합니다. 빈칸이 하나라도 남으면 끝나지 않습니다.</p>
+          <p class="en" lang="en">Clear only when every non-rock cell is inside an area — one empty cell keeps the board open.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">들어 있는 것</span><span class="en" lang="en">What is in the game</span></h2>
+      <p class="sub"><span class="ko" lang="ko">수치는 게임에 실제로 들어 있는 값입니다.</span><span class="en" lang="en">These are the actual numbers shipped in the game.</span></p>
+      <ul class="facts">
+        <li>
+          <strong class="ko" lang="ko">보드 210개</strong><strong class="en" lang="en">210 boards</strong>
+          <span class="ko" lang="ko">캠페인 180개(6개 월드 × 30) + 날짜로 정해지는 데일리 30개</span><span class="en" lang="en">180 campaign stages (6 worlds × 30) plus 30 date-seeded daily boards</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">격자 5×5 → 9×9</strong><strong class="en" lang="en">Grids from 5×5 to 9×9</strong>
+          <span class="ko" lang="ko">슬라이스 코트에서 아스트라빗 코어까지, 조각 수와 제약이 함께 늘어납니다</span><span class="en" lang="en">From Slice Court to Astrabit Core, growing the cut count and the constraints together</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">기믹 3종</strong><strong class="en" lang="en">Three gimmicks</strong>
+          <span class="ko" lang="ko">암석 칸(어떤 영역도 덮지 않음), 고정 앵커, 정사각형 전용 크리스탈</span><span class="en" lang="en">Rock cells no area may cover, fixed anchors already on the board, and square-only crystals</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">유일해 210/210</strong><strong class="en" lang="en">Unique solution, 210 of 210</strong>
+          <span class="ko" lang="ko">독립 파이썬 솔버와 게임 엔진이 각각 다시 풀어 해가 하나뿐임을 확인</span><span class="en" lang="en">An independent Python solver and the game engine each re-solved every board and confirmed a single solution</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">부스터 3종</strong><strong class="en" lang="en">Three boosters</strong>
+          <span class="ko" lang="ko">힌트(정답 영역 하나), 되돌리기, 지우개(직접 나눈 영역만)</span><span class="en" lang="en">Hint places one correct area, Undo steps back, Erase clears only the areas you cut</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">업적 16종 · 테마 4종</strong><strong class="en" lang="en">16 awards · 4 themes</strong>
+          <span class="ko" lang="ko">7일 출석 보상, 일일 퀘스트 3종, 콤보와 러시 모드</span><span class="en" lang="en">A seven-day attendance ladder, three daily quests, and combo into rush mode</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">완전 오프라인</strong><strong class="en" lang="en">Fully offline</strong>
+          <span class="ko" lang="ko">게임 전체가 앱 안에 있고 진행은 기기에만 저장됩니다. 서버도 계정도 없습니다</span><span class="en" lang="en">The whole game ships inside the app and progress stays on your device — no server, no account</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="who">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">이럴 때 맞습니다</span><span class="en" lang="en">When it fits</span></h2>
+      <div class="panel">
+        <p class="ko" lang="ko">숫자 논리 퍼즐(스도쿠·노노그램)을 좋아하는 분, 한 판을 몇 분 집중해서 끝내는 맛을 아는 분, 시간에 쫓기지 않는 퍼즐을 찾는 분에게 맞습니다. 반대로 시간을 재는 압박이나 실시간 대전, 랭킹을 원한다면 이 게임에는 그런 것이 없습니다.</p>
+        <p class="en" lang="en">It suits players who like number logic such as sudoku or nonograms, who enjoy a board that takes a few focused minutes, and who want nothing counting down. If you want a timer, live matches or leaderboards, none of those are here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">자주 묻는 질문</span><span class="en" lang="en">Frequently asked questions</span></h2>
+      <div class="panel">
+        <details>
+          <summary><span class="ko" lang="ko">시카쿠가 뭔가요?</span><span class="en" lang="en">What is shikaku?</span></summary>
+          <p class="ko" lang="ko">일본에서 온 면적 분할 퍼즐입니다. 격자의 숫자마다 넓이가 같은 직사각형 영역을 하나씩 만들고, 보드의 모든 칸을 그 영역으로 덮으면 완성됩니다.</p>
+          <p class="en" lang="en">A Japanese area-division puzzle. Every number on the grid gets one rectangle whose area equals that number, and the board is finished when those rectangles cover every cell.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">인터넷 없이 플레이할 수 있나요?</span><span class="en" lang="en">Can I play it without internet?</span></summary>
+          <p class="ko" lang="ko">네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 네트워크를 쓰는 것은 광고뿐입니다.</p>
+          <p class="en" lang="en">Yes. The whole game ships inside the app and the WebView blocks network loads, so it plays in airplane mode. Only ads use the network.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">보드는 몇 개이고, 해가 정말 하나인가요?</span><span class="en" lang="en">How many boards are there, and is the solution really unique?</span></summary>
+          <p class="ko" lang="ko">캠페인 180개와 데일리 30개, 모두 210개입니다. 각 보드는 독립 파이썬 솔버와 게임 엔진으로 두 번씩 풀어 해가 정확히 하나임을 확인했습니다(210/210).</p>
+          <p class="en" lang="en">210: 180 campaign stages plus 30 daily boards. Each was solved twice — once by an independent Python solver and once by the game engine — and both found exactly one solution (210 of 210).</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">타이머나 목숨이 있나요?</span><span class="en" lang="en">Is there a timer or lives?</span></summary>
+          <p class="ko" lang="ko">없습니다. 시간 제한 없이 나누고, 별점으로만 평가합니다. 막히면 되돌리기와 힌트가 있습니다.</p>
+          <p class="en" lang="en">No. Cut at your own pace; boards are scored with stars, and Undo and Hint are there when a board fights back.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">결제가 필요한가요?</span><span class="en" lang="en">Does it cost anything?</span></summary>
+          <p class="ko" lang="ko">플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다.</p>
+          <p class="en" lang="en">Nothing to buy to play. The game is supported by Google AdMob ads, boosters come from coins or an opt-in rewarded video, and there are no subscriptions or in-app purchases.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">어떤 언어를 지원하나요?</span><span class="en" lang="en">Which languages are supported?</span></summary>
+          <p class="ko" lang="ko">한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다.</p>
+          <p class="en" lang="en">Korean and English, switched with one tap in the settings.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2><span class="ko" lang="ko">지금 1단계부터</span><span class="en" lang="en">Start at stage 1</span></h2>
+        <p class="sub"><span class="ko" lang="ko">설치 후 바로 첫 보드. 계정도 로그인도 필요 없습니다.</span><span class="en" lang="en">Install and open the first board — no account, no sign-in.</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.astrabit.quadra&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Dquadra" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+            <span class="ko" lang="ko">Google Play에서 내려받기</span><span class="en" lang="en">Download on Google Play</span>
+          </a>
+          <a class="btn" href="privacy-ko.html"><span class="ko" lang="ko">개인정보처리방침</span><span class="en" lang="en">Privacy policy</span></a>
+        </div>
+        <p class="mini" style="margin-top:16px"><span class="ko" lang="ko">패키지 com.astrabit.quadra · Android · 한국어/영어</span><span class="en" lang="en">Package com.astrabit.quadra · Android · Korean/English</span></p>
+      </div>
+
+      <h2 style="margin-top:44px"><span class="ko" lang="ko">다른 퍼즐 게임</span><span class="en" lang="en">More puzzle games</span></h2>
+      <p class="sub"><span class="ko" lang="ko">Astrabit의 다른 오프라인 퍼즐도 같은 방식으로 동작합니다 — 계정 없이, 비행기 모드에서도.</span><span class="en" lang="en">Astrabit's other offline puzzles work the same way — no account, and fine in airplane mode.</span></p>
+      <div class="related">
+        <a href="/#games"><span class="ko" lang="ko">전체 게임 목록</span><span class="en" lang="en">All games</span></a>
+        <a href="/lantern-logic/"><span class="ko" lang="ko">랜턴 로직: 부등호 퍼즐</span><span class="en" lang="en">Lantern Logic: Futoshiki</span></a>
+        <a href="/crown-grid/"><span class="ko" lang="ko">크라운 그리드: 왕관 논리 퍼즐</span><span class="en" lang="en">Crown Grid: Royal Logic</span></a>
+        <a href="/pulse-bridge/"><span class="ko" lang="ko">펄스 브리지: 아일랜드 로직</span><span class="en" lang="en">Pulse Bridge: Island Logic</span></a>
+        <a href="/glow-flow/"><span class="ko" lang="ko">글로우 플로우: 페어 커넥트</span><span class="en" lang="en">Glow Flow: Pair Connect</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Astrabit · <span class="ko" lang="ko">대한민국</span><span class="en" lang="en">Republic of Korea</span></span>
+    <nav>
+      <a href="/"><span class="ko" lang="ko">홈</span><span class="en" lang="en">Home</span></a>
+      <a href="privacy-ko.html" class="ko" lang="ko">개인정보처리방침</a>
+      <a href="privacy.html" class="en" lang="en">Privacy policy</a>
+      <a href="mailto:codepanda2020@gmail.com"><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span></a>
+      <a href="https://play.google.com/store/apps/developer?id=Astrabit" target="_blank" rel="noopener">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

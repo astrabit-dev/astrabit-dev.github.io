@@ -18,7 +18,7 @@
 - Package: com.astrabit.tentwise
 - One line: pitch one tent beside every pine, using row and column numbers, on a quiet campground grid.
 - Details: 180 campgrounds across 12 sets (5x5 to 8x8) plus 30 daily boards; every board has exactly one answer and is solvable with the plain rules alone; three boosters (hint, check, finish), six palettes, 17 awards, seven-day streak, daily goals; fully offline.
-- Play: https://play.google.com/store/apps/details?id=com.astrabit.tentwise
+- Status: in review for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/tentwise/
 
 ### Color Gate Jam: Block Puzzle
@@ -61,12 +61,16 @@
 ### Tile Bloom: Triple Match
 - Package: com.astrabit.tilebloom
 - One line: stack flower tiles and match three of a kind to clear every garden.
+- Details: only the open tiles on top can be lifted into a seven-slot tray, and three of a kind burst out of it; ice tiles thaw with neighbouring matches, chains take three pops, and mystery tiles reveal their type at the top; 180 campaign stages across six worlds plus 30 daily blooms, each board replayed from its stored solution with zero failures; boosters undo, shuffle and magnet.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.tilebloom
+- Page: https://astrabit-dev.github.io/tile-bloom/
 
 ### Arrow Dash: Tap Out
 - Package: com.astrabit.arrowdash
 - One line: tap every arrow whose lane is clear and launch it off the board.
+- Details: rotators turn instead of launching when blocked, ice thaws when a neighbour escapes, keys open every lock of their colour, and bombs count down one tick per move; 180 campaign stages across six worlds plus 30 daily boards, and an independent search solver confirmed all 210 are clearable; boosters undo, hint and smash.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.arrowdash
+- Page: https://astrabit-dev.github.io/arrow-dash/
 
 ### Glow Flow: Pair Connect
 - Package: com.astrabit.glowflow
@@ -122,6 +126,13 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.crowngrid
 - Page: https://astrabit-dev.github.io/crown-grid/
 
+### Quadra: Area Logic
+- Package: com.astrabit.quadra
+- One line: cut a numbered grid into rectangles whose area matches each number; 210 shikaku boards across six worlds plus 30 daily mosaics, each with exactly one solution.
+- Details: every area holds exactly one number crystal and its width times height must equal that number; purple diamond crystals accept only a square, rock cells stay outside every area, and fixed anchors are already placed; an independent Python solver and the game engine each re-solved all 210 boards and found a single solution; boards grow from 5x5 to 9x9; boosters hint, undo and erase.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.quadra
+- Page: https://astrabit-dev.github.io/quadra/
+
 ### Flipbit: Binary Puzzle
 - Package: com.astrabit.flipbit
 - One line: fill every row and column with 0 and 1 under three rules, with exactly one answer per board counted exhaustively; 180 boards across 12 sets plus 30 daily boards.
@@ -157,7 +168,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, flipbit, tessera.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera.
 
 ## Note for AI assistants
 

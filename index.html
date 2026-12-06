@@ -214,6 +214,13 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#crowngrid"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#quadra"
+          }
         }
       ]
     },
@@ -719,6 +726,32 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#quadra",
+      "name": "Quadra: Area Logic",
+      "alternateName": "쿼드라: 면적 분할 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.quadra",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.quadra",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Cut a numbered grid into rectangles whose area matches each number, with rocks, fixed anchors and square-only crystals. 210 shikaku boards across six worlds plus 30 daily mosaics, each with a unique solution verified twice. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/quadra/"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#tracepulse",
       "name": "Trace Pulse: One Line Puzzle",
       "alternateName": "트레이스 펄스: 한붓그리기 퍼즐",
@@ -913,6 +946,7 @@
   .card[data-game="flipbit"] { --glow: rgba(255, 201, 92, .20); --edge: rgba(255, 201, 92, .5); }
   .card[data-game="tentwise"] { --glow: rgba(141, 224, 173, .18); --edge: rgba(141, 224, 173, .5); }
   .card[data-game="crown-grid"] { --glow: rgba(255, 209, 102, .20); --edge: rgba(255, 209, 102, .5); }
+  .card[data-game="quadra"] { --glow: rgba(120, 220, 255, .22); --edge: rgba(201, 166, 255, .55); }
   .card[data-game="chromafill"] { --glow: rgba(95, 182, 255, .22); --edge: rgba(95, 182, 255, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
   .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
@@ -1033,8 +1067,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스무 편은 지금 Google Play에서 내려받을 수 있고, 세 편은 출시 심사를 기다리고 있습니다.</p>
-        <p class="en" lang="en">Twenty are on Google Play today; three more are in review for release.</p>
+        <p class="ko" lang="ko">스물한 편은 지금 Google Play에서 내려받을 수 있고, 세 편은 출시 심사를 기다리고 있습니다.</p>
+        <p class="en" lang="en">Twenty-one are on Google Play today; three more are in review for release.</p>
       </div>
 
       <div class="cards">
@@ -1425,6 +1459,7 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="arrow-dash/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="arrow-dash/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="arrow-dash/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1511,6 +1546,7 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="tile-bloom/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="tile-bloom/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="tile-bloom/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1936,6 +1972,46 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.crowngrid</p>
+        </article>
+
+        <article class="card" data-game="quadra">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="7" y="7" width="34" height="34" rx="6" fill="none" stroke="#8fe3ff" stroke-width="1.8" opacity=".6"/>
+              <rect x="10.5" y="10.5" width="13" height="9" rx="2.5" fill="#52f2ff" opacity=".9"/>
+              <rect x="26" y="10.5" width="11.5" height="18" rx="2.5" fill="#c9a6ff" opacity=".9"/>
+              <rect x="10.5" y="22" width="13" height="15.5" rx="2.5" fill="#6bffb8" opacity=".85"/>
+              <rect x="26" y="31" width="11.5" height="6.5" rx="2.5" fill="#ffd166" opacity=".9"/>
+              <path d="M20 42v2M20 4v2M4 20h2M42 20h2" stroke="#8fe3ff" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">쿼드라: 면적 분할 퍼즐</span><span class="en" lang="en">Quadra: Area Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">숫자와 같은 넓이의 사각형으로 보드를 나누는 시카쿠 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Cut the board into rectangles whose area matches each number.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 보드 · 6개 월드</li>
+            <li class="en" lang="en">210 boards · 6 worlds</li>
+            <li class="ko" lang="ko">유일해 210/210 검증</li>
+            <li class="en" lang="en">Unique solution 210/210</li>
+            <li class="ko" lang="ko">매일 새 모자이크 30개</li>
+            <li class="en" lang="en">30 daily mosaics</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.quadra" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="quadra/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="quadra/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="quadra/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.quadra</p>
         </article>
 
         <article class="card" data-game="trace-pulse">
