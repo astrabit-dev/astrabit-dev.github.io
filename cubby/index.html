@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cubby: Suguru Logic — a number-region puzzle printed like a zine</title>
+<meta name="description" content="Cubby is an offline Suguru logic puzzle for Android: every compartment holds 1 to N once, touching cells never repeat. 180 sheets plus a daily paper, one proven answer each.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/cubby/">
+<meta name="theme-color" content="#ECEEE7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cubby: Suguru Logic">
+<meta property="og:description" content="A compartment holds 1 to N once. Touching cells never repeat. 180 printed sheets, one proven answer each, and it plays offline.">
+<meta property="og:url" content="https://astrabit-dev.github.io/cubby/">
+<meta property="og:image" content="https://astrabit-dev.github.io/cubby/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --paper:#ECEEE7; --plate:#FBFAF5; --ink:#14181A; --ink2:#49534F; --rule:#B7BEB4; --pink:#FF4E6A; --pink-ink:#A62033; --teal:#0F6B64; }
+  * { box-sizing: border-box; }
+  body { margin:0; color:var(--ink); font:16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background:var(--paper); background-image: radial-gradient(rgba(20,24,26,.05) .6px, transparent .6px); background-size:5px 5px; }
+  main { max-width: 940px; margin: 0 auto; padding: 34px 20px 80px; }
+  .mast { display:flex; align-items:center; justify-content:space-between; border-bottom:2px solid var(--ink); padding-bottom:12px; }
+  .word { font-size:26px; font-weight:800; letter-spacing:.2em; }
+  .issue { font-size:11px; font-weight:700; letter-spacing:.16em; color:var(--ink2); }
+  header.hero { display:flex; gap:22px; align-items:center; margin:30px 0 6px; }
+  header.hero img { width:74px; height:74px; border:2px solid var(--ink); }
+  .eyebrow { font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink2); font-weight:700; }
+  h1 { font-size:38px; line-height:1.1; margin:22px 0 10px; letter-spacing:-.01em; }
+  h1 small { display:block; font-size:15px; font-weight:700; letter-spacing:.12em; color:var(--pink-ink); margin-bottom:10px; text-transform:uppercase; }
+  h2 { font-size:20px; margin:36px 0 10px; }
+  h2::after { content:""; display:block; width:46px; height:3px; background:var(--pink); margin-top:8px; }
+  p, li { color:#2C3431; }
+  .lead { font-size:18px; color:var(--ink); }
+  .meta { color:var(--ink2); font-size:13.5px; }
+  a { color:var(--pink-ink); }
+  .rule { border:2px solid var(--ink); background:var(--plate); padding:16px 18px; margin:26px 0; box-shadow:5px 5px 0 rgba(255,78,106,.45); }
+  .rule b { display:block; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink2); margin-bottom:6px; }
+  .facts { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin:26px 0; }
+  .facts div { border:1.5px solid var(--ink); background:var(--plate); padding:12px; }
+  .facts b { display:block; font-size:24px; }
+  .facts span { font-size:12px; color:var(--ink2); }
+  .shots { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin:24px 0 8px; }
+  .shots img { width:100%; border:2px solid var(--ink); display:block; }
+  .cta { display:inline-block; margin-top:14px; padding:14px 22px; background:var(--ink); color:var(--plate); font-weight:700; text-decoration:none; letter-spacing:.12em; font-size:12px; }
+  .note { border-left:4px solid var(--pink); padding:2px 0 2px 14px; color:var(--ink2); font-size:14px; }
+  ul { padding-left:20px; }
+  footer { border-top:1.5px solid var(--rule); margin-top:40px; padding-top:16px; font-size:13px; color:var(--ink2); }
+  @media (max-width: 680px) { .shots { grid-template-columns: repeat(2, 1fr); } .facts { grid-template-columns: 1fr; } h1 { font-size:30px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="mast"><span class="word">CUBBY</span><span class="issue">SUGURU LOGIC · ANDROID</span></div>
+
+  <header class="hero">
+    <img src="icon.png" alt="Cubby app icon">
+    <div>
+      <div class="eyebrow">Offline number-region puzzle</div>
+      <div style="font-size:13px;color:#49534F">com.astrabit.cubby · 1.0.0</div>
+    </div>
+  </header>
+
+  <h1><small>Two inks, 180 sheets</small>Every compartment holds 1 to N. Touching cells never repeat.</h1>
+  <p class="lead">Cubby is a Suguru puzzle laid out like a print-shop proof sheet: a compartment of N cells takes the digits 1…N exactly once, and any two cells that touch — corners included — must differ. One rule set, one answer per sheet, no timer, nothing to sign into.</p>
+
+  <div class="rule">
+    <b>The rules</b>
+    <p style="margin:0">1. A compartment of N cells holds 1…N, each digit once.<br>
+    2. Cells that touch — corners count — never repeat a digit.<br>
+    3. Tap a cell, then tap a number. Every sheet has exactly one answer.</p>
+  </div>
+
+  <div class="facts">
+    <div><b>180</b><span>printed sheets, 5×5 to 8×8, in 12 chapters</span></div>
+    <div><b>1</b><span>answer per sheet, proven by exhaustive search</span></div>
+    <div><b>0</b><span>network requests while you play</span></div>
+  </div>
+
+  <h2>What is inside</h2>
+  <ul>
+    <li>180 campaign sheets across 12 chapters, plus a fresh daily paper chosen by date.</li>
+    <li>Three tools: reveal one cell, proof the sheet for conflicts, fill a compartment.</li>
+    <li>Six inks (themes), including a dark press for night play, all contrast-checked.</li>
+    <li>Press pass, daily goals, 17 awards, sound, vibration and reduced-motion settings.</li>
+    <li>English and Korean, and nothing else: no account, no sign-in, no server.</li>
+  </ul>
+
+  <h2>Screens</h2>
+  <div class="shots">
+    <img src="shot-1.jpg" alt="A sheet in play">
+    <img src="shot-2.jpg" alt="Proof passed">
+    <img src="shot-3.jpg" alt="The index">
+  </div>
+
+  <h2>Offline by design</h2>
+  <p>Cubby runs from files inside the app bundle with networking switched off for the game screen. Progress lives in this device's storage. Ads are the only thing that uses the network, and they are served by Google AdMob under its own consent flow.</p>
+
+  <h2>Availability</h2>
+  <p class="note">Cubby is finished and built, and its Google Play listing has not been published yet. This page is the privacy, terms and information address that the app uses; the store link will appear here when the listing goes live.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, bugs or a puzzle you think has a second answer: <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>.</p>
+
+  <footer>
+    Astrabit · <a href="privacy.html">Privacy policy</a> · <a href="privacy-ko.html">개인정보처리방침</a> · <a href="terms.html">Terms</a> · <a href="terms-ko.html">이용약관</a>
+  </footer>
+</main>
+</body>
+</html>
