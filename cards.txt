@@ -18,6 +18,8 @@ frost-drift
 frost-drift
 glow-flow
 glow-flow
+halo-loop
+halo-loop
 lantern-bridge
 lantern-bridge
 lumen-mosaic
