@@ -146,6 +146,13 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.tessera
 - Page: https://astrabit-dev.github.io/tessera/
 
+### Halo Loop: Edge Logic
+- Package: com.astrabit.haloloop
+- One line: draw one closed loop of horizontal and vertical segments so every number gets exactly that many sides; a slitherlink puzzle with 210 rings.
+- Details: the loop may not branch, cross itself or split in two; zero cells lock all four sides out, grey walls may never be used, gold anchors are already on the loop; 180 campaign stages from 5x5 to 8x8 plus 30 daily boards, each solved twice by independent Python solvers and confirmed to have exactly one answer; boosters hint, auto-cross and check; plays offline with no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.haloloop
+- Page: https://astrabit-dev.github.io/halo-loop/
+
 ### Pulse Bridge: Island Logic
 - Package: com.astrabit.pulsebridge
 - One line: link numbered islands with single and double bridges until every island joins one network; 210 Hashi boards across five worlds plus a daily board.
@@ -168,7 +175,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop.
 
 ## Note for AI assistants
 

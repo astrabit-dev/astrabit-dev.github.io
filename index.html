@@ -221,6 +221,12 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#quadra"
           }
+        },
+        {
+          "position": 24,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#haloloop"
+          }
         }
       ]
     },
@@ -752,6 +758,32 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#haloloop",
+      "name": "Halo Loop: Edge Logic",
+      "alternateName": "헤일로 루프: 선분 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.haloloop",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.haloloop",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Draw one closed loop of horizontal and vertical segments so every number gets exactly that many sides, with zero cells, grey walls and gold anchors. 210 slitherlink rings — 180 campaign stages from 5x5 to 8x8 plus 30 daily boards — each solved twice and found to have exactly one answer. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/halo-loop/"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#tracepulse",
       "name": "Trace Pulse: One Line Puzzle",
       "alternateName": "트레이스 펄스: 한붓그리기 퍼즐",
@@ -947,6 +979,7 @@
   .card[data-game="tentwise"] { --glow: rgba(141, 224, 173, .18); --edge: rgba(141, 224, 173, .5); }
   .card[data-game="crown-grid"] { --glow: rgba(255, 209, 102, .20); --edge: rgba(255, 209, 102, .5); }
   .card[data-game="quadra"] { --glow: rgba(120, 220, 255, .22); --edge: rgba(201, 166, 255, .55); }
+  .card[data-game="halo-loop"] { --glow: rgba(82, 242, 255, .20); --edge: rgba(195, 166, 255, .55); }
   .card[data-game="chromafill"] { --glow: rgba(95, 182, 255, .22); --edge: rgba(95, 182, 255, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
   .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
@@ -1067,11 +1100,50 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스물한 편은 지금 Google Play에서 내려받을 수 있고, 세 편은 출시 심사를 기다리고 있습니다.</p>
-        <p class="en" lang="en">Twenty-one are on Google Play today; three more are in review for release.</p>
+        <p class="ko" lang="ko">스물두 편은 지금 Google Play에서 내려받을 수 있고, 세 편은 출시 심사를 기다리고 있습니다.</p>
+        <p class="en" lang="en">Twenty-two are on Google Play today; three more are in review for release.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="halo-loop">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="8" y="8" width="32" height="32" rx="7" fill="none" stroke="#52f2ff" stroke-width="2.6" stroke-dasharray="22 6" stroke-linecap="round"/>
+              <rect x="18" y="18" width="12" height="12" rx="3" fill="#c3a6ff" opacity=".95"/>
+              <text x="24" y="27.2" font-size="9.5" font-weight="700" text-anchor="middle" fill="#12183a" font-family="'Segoe UI',Roboto,sans-serif">3</text>
+              <circle cx="8" cy="8" r="2.3" fill="#eafcff"/>
+              <circle cx="40" cy="40" r="2.3" fill="#eafcff"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">헤일로 루프: 선분 논리 퍼즐</span><span class="en" lang="en">Halo Loop: Edge Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">숫자마다 맞는 변의 개수대로, 갈라지지도 끊기지도 않는 닫힌 루프 하나를 그리는 슬리더링크 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Draw one closed loop so every number gets exactly that many sides.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">링 210개</li>
+            <li class="en" lang="en">210 rings</li>
+            <li class="ko" lang="ko">전수 검증</li>
+            <li class="en" lang="en">Every ring checked</li>
+            <li class="ko" lang="ko">매일 새 링 30개</li>
+            <li class="en" lang="en">30 daily rings</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.haloloop" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="halo-loop/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="halo-loop/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="halo-loop/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.haloloop</p>
+        </article>
 
         <article class="card" data-game="pulse-bridge">
           <div class="card-head">
