@@ -44,3 +44,5 @@ vesper-lights
 vesper-lights
 volt-weave
 volt-weave
+vantage
+vantage

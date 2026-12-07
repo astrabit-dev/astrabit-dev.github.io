@@ -758,6 +758,30 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#vantage",
+      "name": "Vantage: Skyscraper Logic",
+      "alternateName": "밴티지: 빌딩 논리 퍼즐",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Read how many towers each side of a block can see, then fill every row and column with one tower of each height until the sightlines match. 180 campaign blocks plus 30 daily blocks, each machine-checked for exactly one solution. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/vantage/"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#haloloop",
       "name": "Halo Loop: Edge Logic",
       "alternateName": "헤일로 루프: 선분 논리 퍼즐",
@@ -977,6 +1001,7 @@
   .card[data-game="vesper-lights"] { --glow: rgba(255, 208, 122, .20); --edge: rgba(255, 208, 122, .5); }
   .card[data-game="flipbit"] { --glow: rgba(255, 201, 92, .20); --edge: rgba(255, 201, 92, .5); }
   .card[data-game="tentwise"] { --glow: rgba(141, 224, 173, .18); --edge: rgba(141, 224, 173, .5); }
+  .card[data-game="vantage"] { --glow: rgba(232, 169, 63, .18); --edge: rgba(232, 169, 63, .5); }
   .card[data-game="crown-grid"] { --glow: rgba(255, 209, 102, .20); --edge: rgba(255, 209, 102, .5); }
   .card[data-game="quadra"] { --glow: rgba(120, 220, 255, .22); --edge: rgba(201, 166, 255, .55); }
   .card[data-game="halo-loop"] { --glow: rgba(82, 242, 255, .20); --edge: rgba(195, 166, 255, .55); }
@@ -1100,11 +1125,54 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스물두 편은 지금 Google Play에서 내려받을 수 있고, 세 편은 출시 심사를 기다리고 있습니다.</p>
-        <p class="en" lang="en">Twenty-two are on Google Play today; three more are in review for release.</p>
+        <p class="ko" lang="ko">스물두 편 넘게 Google Play에서 내려받을 수 있고, 몇 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">More than twenty-two are on Google Play today; a few more are on the way.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="vantage">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="6" fill="#23424F"/>
+              <rect x="9" y="27" width="6" height="12" fill="#F6F1E6"/>
+              <rect x="18" y="19" width="6" height="20" fill="#F6F1E6"/>
+              <rect x="27" y="23" width="6" height="16" fill="#F6F1E6"/>
+              <rect x="36" y="14" width="6" height="25" fill="#F6F1E6"/>
+              <rect x="19" y="21.5" width="4" height="2.2" fill="#E8A93F"/>
+              <rect x="37" y="16.5" width="4" height="2.2" fill="#E8A93F"/>
+              <circle cx="41" cy="9" r="3.2" fill="#E8A93F"/>
+              <rect x="7" y="39" width="34" height="1.8" fill="#F6F1E6"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">밴티지: 빌딩 논리 퍼즐</span><span class="en" lang="en">Vantage: Skyscraper Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">가장자리에서 보이는 타워 수를 읽어, 층마다 하나씩 세워 단 하나의 도시를 완성하는 스카이라인 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Read how many towers each side can see, then raise every block until one city fits.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">구역 210개</li>
+            <li class="en" lang="en">210 blocks</li>
+            <li class="ko" lang="ko">유일해 전수 검증</li>
+            <li class="en" lang="en">Every block proven</li>
+            <li class="ko" lang="ko">매일 새 구역</li>
+            <li class="en" lang="en">Daily block</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <span class="play is-soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
+            <div class="privacy-links">
+              <a href="vantage/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="vantage/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="vantage/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.vantage</p>
+        </article>
 
         <article class="card" data-game="halo-loop">
           <div class="card-head">
@@ -1796,7 +1864,6 @@
               Google Play
             </a>
             <div class="privacy-links">
-              <a href="bolt-pop/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="bolt-pop/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="bolt-pop/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1840,7 +1907,6 @@
               Google Play
             </a>
             <div class="privacy-links">
-              <a href="prism-tangle/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="prism-tangle/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="prism-tangle/privacy.html" lang="en">Privacy Policy</a>
             </div>
