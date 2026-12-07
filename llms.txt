@@ -51,12 +51,16 @@
 ### Prism Tangle: Glow Knot
 - Package: com.astrabit.prismtangle
 - One line: swap neon prism nodes until no glowing thread crosses another and the lattice lights up; 210 verified puzzles.
+- Details: 180 campaign stages across nine worlds (7 to 12 slots, circle/square/hex/grid/rings layouts) plus 30 daily knots; pinned nodes cannot move and twin pairs move in mirror symmetry through the board centre; each puzzle starts from a crossing-free layout, is scrambled, and is solved by breadth-first search so its par is the true minimum move count; three boosters (hint, undo, reset); 18 awards; 5 themes.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.prismtangle
+- Page: https://astrabit-dev.github.io/prism-tangle/
 
 ### Bolt Pop: Screw Jam
 - Package: com.astrabit.boltpop
 - One line: tap screws into matching boxes and drop each plate away; 180 stages across 9 workrooms.
+- Details: 180 campaign stages (nine workrooms x 20) plus 30 date-seeded daily stages; a translucent plate stack pinned by coloured screws, three colour boxes of three screws each plus a five-slot holding rack; ice screws take two taps and "?" screws hide their colour until uncovered; a search solver cleared all 210 stages with zero failures and each stage's par is the proven minimum tap count; three boosters (extra slot, magnet, drill); 18 awards; 5 themes.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.boltpop
+- Page: https://astrabit-dev.github.io/bolt-pop/
 
 ### Tile Bloom: Triple Match
 - Package: com.astrabit.tilebloom
