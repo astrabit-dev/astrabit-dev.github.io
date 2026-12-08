@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나인폴드: 숫자 십자 퍼즐 | Astrabit</title>
+<meta name="description" content="나인폴드(Ninefold)는 숫자를 가로세로로 채우는 십자 퍼즐입니다. 줄마다 적힌 합을 맞추고 같은 숫자를 두 번 쓰지 마세요. 180판, 오늘의 판, 완전 오프라인.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/ninefold/">
+<meta name="theme-color" content="#101B4B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ninefold — 나인폴드: 숫자 십자 퍼즐">
+<meta property="og:description" content="줄마다 적힌 합을 맞추고 같은 숫자를 두 번 쓰지 않는 숫자 십자 퍼즐. 180판, 완전 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/ninefold/">
+<meta property="og:image" content="https://astrabit-dev.github.io/ninefold/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" href="icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Ninefold",
+      "alternateName": "나인폴드: 숫자 십자 퍼즐",
+      "url": "https://astrabit-dev.github.io/ninefold/",
+      "image": "https://astrabit-dev.github.io/ninefold/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/ninefold/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Android",
+      "operatingSystem": "Android",
+      "genre": "Puzzle",
+      "inLanguage": ["ko", "en"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "description": "Ninefold is a cross sums puzzle: fill every run so it adds up, with no digit twice. 180 boards, a daily board, three tools and six inks, fully offline.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW", "availability": "https://schema.org/InStock" },
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you play Ninefold?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Each run of open cells carries a sum on its left or above it. Fill the run with digits 1 to 9 so they add up exactly, without repeating a digit inside the run. Crossing runs narrow the choices until one arrangement fits." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the game work offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The whole game ships inside the app, the game screen loads from local files with network access blocked, and progress is stored on the device. No account and no sign-in." }
+        },
+        {
+          "@type": "Question",
+          "name": "How many boards are there?",
+          "acceptedAnswer": { "@type": "Answer", "text": "180 campaign boards across twelve volumes, from five by five to nine by nine, plus a daily board that changes at midnight. Every board is machine-checked before it ships." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Ninefold", "item": "https://astrabit-dev.github.io/ninefold/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#E7ECEF;--paper:#FCFDFD;--ink:#16242B;--ink2:#4B5C65;--ink3:#7C8B93;
+--slate:#23424F;--marigold:#B0641B;--hair:#C2CDD4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 80px}
+a{color:var(--marigold)}
+h1{font-size:38px;line-height:1.05;letter-spacing:-.03em;margin:0 0 8px}
+h2{font-size:19px;margin:36px 0 8px}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--slate);margin-top:8px}
+h3{font-size:15px;margin:18px 0 4px}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin:0}
+.lead{font-size:18px;color:var(--ink2);margin:8px 0 20px}
+.meta{color:var(--ink3);font-size:13px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:18px 0 8px}
+.hero img{width:88px;height:88px;border-radius:4px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.shots img{width:100%;border:1px solid var(--hair);border-radius:3px}
+ul{padding-left:20px}
+li{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#DCE3E7}
+.pill{display:inline-block;border:1px solid var(--slate);color:var(--slate);border-radius:2px;
+padding:9px 14px;font-weight:700;text-decoration:none;font-size:14px}
+.pill.soon{border-color:var(--hair);color:var(--ink3);font-weight:500}
+footer{border-top:1px solid var(--hair);margin-top:40px;padding-top:14px;font-size:13px;color:var(--ink3)}
+.q{margin:14px 0}
+.q b{display:block;font-size:15px}
+.policy h1{font-size:30px}
+.policy h2{font-size:18px}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Astrabit · Android · 퍼즐</p>
+  <div class="hero">
+    <svg width="88" height="88" viewBox="0 0 64 64" aria-hidden="true">
+<rect width="64" height="64" rx="6" fill="#101B4B"/>
+<rect x="10" y="10" width="22" height="22" fill="#0A1130"/>
+<path d="M12 30 L30 12" stroke="#F2703D" stroke-width="1.8"/>
+<text x="13" y="19" font-family="monospace" font-size="7" fill="#EFE6CF">12</text>
+<text x="21" y="29" font-family="monospace" font-size="5" fill="#FFD6C4">6</text>
+<rect x="32" y="10" width="22" height="22" fill="#F3EDDF"/>
+<rect x="10" y="32" width="22" height="22" fill="#F3EDDF"/>
+<rect x="32" y="32" width="22" height="22" fill="#F3EDDF"/>
+<text x="37" y="27" font-family="monospace" font-size="14" font-weight="bold" fill="#161A2E">7</text>
+<text x="15" y="49" font-family="monospace" font-size="14" font-weight="bold" fill="#161A2E">3</text>
+<text x="37" y="49" font-family="monospace" font-size="14" font-weight="bold" fill="#161A2E">5</text>
+</svg>
+    <div>
+      <h1>나인폴드: 숫자 십자 퍼즐</h1>
+      <p class="kicker" style="text-transform:none;letter-spacing:0">Ninefold — Cross Sums</p>
+    </div>
+  </div>
+  <p class="lead">줄마다 합이 적혀 있습니다. 흰 칸을 1부터 9까지의 숫자로 채워 그 합을 맞추세요. 한 줄 안에서 같은 숫자는 한 번만. 교차하는 줄이 후보를 지워 가면 답은 하나씩 드러납니다.</p>
+
+  <p><span class="pill soon">Google Play · 출시 준비 중</span></p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="나인폴드 플레이 화면: 십자 격자와 아래 합 레일" width="540" height="960" loading="lazy">
+    <img src="shot-2.jpg" alt="같은 숫자가 겹치면 바로 붉게 표시되는 화면" width="540" height="960" loading="lazy">
+    <img src="shot-3.jpg" alt="오늘의 판과 연속 일수 기록 화면" width="540" height="960" loading="lazy">
+  </div>
+
+  <h2>규칙은 두 줄</h2>
+  <ul>
+    <li>흰 칸이 이어진 줄은 왼쪽이나 위에 적힌 수만큼 더해져야 합니다.</li>
+    <li>한 줄 안에서 같은 숫자는 한 번만 쓸 수 있습니다.</li>
+  </ul>
+  <p>칸을 누르면 그 칸이 속한 가로줄이나 세로줄이 켜지고, 아래 합 레일에서 숫자를 고릅니다. 레일은 그 줄에서 아직 쓸 수 없는 숫자를 지우고, 숫자를 넣었을 때 남는 합을 함께 보여 줍니다.</p>
+
+  <h2>무엇이 들어 있나</h2>
+  <table>
+    <tr><th>판</th><td>열두 권 180판. 5×5 워밍업에서 9×9까지.</td></tr>
+    <tr><th>오늘의 판</th><td>자정마다 새 판 한 장, 연속 일수 기록.</td></tr>
+    <tr><th>도구</th><td>정산(한 칸 확정) · 줄 비우기 · 검산. 쓸수록 별이 조금 줄어듭니다.</td></tr>
+    <tr><th>잉크</th><td>코발트 · 옥스블러드 · 이끼 · 테라코타 · 서리 · 먹, 여섯 가지.</td></tr>
+    <tr><th>언어</th><td>한국어와 영어를 설정에서 바로 전환.</td></tr>
+  </table>
+
+  <h2>오프라인, 계정 없음, 광고는 판이 끝난 뒤에</h2>
+  <p>게임 전체가 앱 안에 들어 있고, 게임 화면은 네트워크가 막힌 상태로 로컬 파일에서 불러옵니다. 계정도 로그인도 서버도 없으며, 기록은 기기에만 저장됩니다. 전면 광고는 판을 세 번 끝낸 뒤부터, 70초 간격으로만 나옵니다.</p>
+
+  <h2>모든 판은 검증했습니다</h2>
+  <p>210개 보드는 생성한 뒤 기계로 확인합니다. 저장된 해가 모든 줄의 합과 중복 규칙을 만족하는지, 빈 판에서 솔버로 끝까지 풀리는지. 게임은 숨은 정답 대신 규칙을 확인하므로, 합과 중복 규칙을 지키는 어떤 배치도 정답입니다. 검증 기록은 <code>solver/verify-report.json</code>에 남고 빌드마다 다시 실행됩니다.</p>
+
+  <h2>자주 묻는 것</h2>
+  <div class="q"><b>어떻게 푸나요?</b> 줄의 합이 되도록 숫자를 채우고, 같은 줄에서 숫자가 겹치지 않게 합니다. 교차하는 줄이 답을 좁혀 줍니다.</div>
+  <div class="q"><b>인터넷이 필요한가요?</b> 아닙니다. 설치 뒤에는 비행기 모드에서도 처음부터 끝까지 플레이할 수 있습니다.</div>
+  <div class="q"><b>판이 몇 개인가요?</b> 캠페인 180판과 매일 바뀌는 30가지, 모두 풀 수 있음을 검증했습니다.</div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a> ·
+    <a href="terms.html">Terms</a> · <a href="terms-ko.html">이용약관</a><br>
+    Astrabit · com.astrabit.ninefold · <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a> ·
+    <a href="https://astrabit-dev.github.io/">다른 게임 보기</a>
+  </footer>
+</main>
+</body>
+</html>
