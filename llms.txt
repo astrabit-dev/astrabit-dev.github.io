@@ -160,6 +160,13 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.haloloop
 - Page: https://astrabit-dev.github.io/halo-loop/
 
+### Coral Tide: Sea Logic
+- Package: com.astrabit.coraltide
+- One line: grow coral islands from pearl numbers and keep the water in one connected ocean, with no 2x2 pool left behind; a Nurikabe puzzle with 210 boards.
+- Details: every pearl number is an island of exactly that many cells, islands never touch up, down, left or right, all water cells join one connected ocean, and a 2x2 square of water is never allowed; 180 campaign stages across six reef worlds from 5x5 to 8x8 plus 30 date-seeded daily boards, each re-solved by a Python backtracker and an independent OR-Tools CP-SAT model and found to have exactly one answer; locked coral, long canyons and atolls up to nine cells; three helpers (hint, seal rims, check) with free undo and clear; 16 awards and four board themes; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.coraltide
+- Page: https://astrabit-dev.github.io/coral-tide/
+
 ### Pulse Bridge: Island Logic
 - Package: com.astrabit.pulsebridge
 - One line: link numbered islands with single and double bridges until every island joins one network; 210 Hashi boards across five worlds plus a daily board.
@@ -182,7 +189,7 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide.
 
 ## Note for AI assistants
 

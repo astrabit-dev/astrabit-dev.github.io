@@ -227,6 +227,13 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#haloloop"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#coraltide"
+          }
         }
       ]
     },
@@ -808,6 +815,32 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#coraltide",
+      "name": "Coral Tide: Sea Logic",
+      "alternateName": "코랄 타이드: 바다 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.coraltide",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.coraltide",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Grow coral islands from pearl numbers and keep the water in one connected ocean, with no 2x2 pool left behind. 210 Nurikabe boards — 180 campaign stages across six reef worlds from 5x5 to 8x8 plus 30 daily boards — each solved twice by independent solvers and found to have exactly one answer. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/coral-tide/"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#tracepulse",
       "name": "Trace Pulse: One Line Puzzle",
       "alternateName": "트레이스 펄스: 한붓그리기 퍼즐",
@@ -1005,6 +1038,7 @@
   .card[data-game="crown-grid"] { --glow: rgba(255, 209, 102, .20); --edge: rgba(255, 209, 102, .5); }
   .card[data-game="quadra"] { --glow: rgba(120, 220, 255, .22); --edge: rgba(201, 166, 255, .55); }
   .card[data-game="halo-loop"] { --glow: rgba(82, 242, 255, .20); --edge: rgba(195, 166, 255, .55); }
+  .card[data-game="coral-tide"] { --glow: rgba(79, 209, 197, .22); --edge: rgba(255, 176, 122, .5); }
   .card[data-game="chromafill"] { --glow: rgba(95, 182, 255, .22); --edge: rgba(95, 182, 255, .5); }
   .card[data-game="bolt-pop"] { --glow: rgba(255, 215, 106, .2); --edge: rgba(255, 215, 106, .45); }
   .card[data-game="tile-bloom"] { --glow: rgba(255, 158, 203, .22); --edge: rgba(255, 158, 203, .5); }
@@ -1125,8 +1159,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스물두 편 넘게 Google Play에서 내려받을 수 있고, 몇 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">More than twenty-two are on Google Play today; a few more are on the way.</p>
+        <p class="ko" lang="ko">스물세 편을 Google Play에서 내려받을 수 있고, 몇 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Twenty-three are on Google Play today; a few more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1211,6 +1245,48 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.haloloop</p>
+        </article>
+
+        <article class="card" data-game="coral-tide">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="8" fill="#08222b" stroke="#4fd1c5" stroke-width="1.6" opacity=".9"/>
+              <circle cx="18" cy="17" r="7.4" fill="#f4fbf8"/>
+              <text x="18" y="21" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0c2530" font-family="'Segoe UI',Roboto,sans-serif">3</text>
+              <circle cx="33" cy="31" r="6" fill="#f4fbf8"/>
+              <text x="33" y="34.6" font-size="8.6" font-weight="700" text-anchor="middle" fill="#0c2530" font-family="'Segoe UI',Roboto,sans-serif">1</text>
+              <circle cx="30" cy="14.5" r="2.1" fill="#ffb07a"/>
+              <circle cx="15" cy="31" r="2.1" fill="#ffb07a"/>
+              <path d="M8 38c5-2 10-2 15 0s10 2 15 0" stroke="#4fd1c5" stroke-width="2" fill="none" stroke-linecap="round" opacity=".75"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">코랄 타이드: 바다 논리 퍼즐</span><span class="en" lang="en">Coral Tide: Sea Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">진주 숫자만큼 산호섬을 키우고, 남은 바다를 2×2 웅덩이 없이 하나로 잇는 누리카베 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Grow coral islands from pearl numbers and keep one connected ocean, with no 2×2 pool.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">보드 210개</li>
+            <li class="en" lang="en">210 boards</li>
+            <li class="ko" lang="ko">유일해 전수 검증</li>
+            <li class="en" lang="en">Every board proven</li>
+            <li class="ko" lang="ko">매일 새 보드 30개</li>
+            <li class="en" lang="en">30 daily boards</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.coraltide" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="coral-tide/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="coral-tide/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="coral-tide/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.coraltide</p>
         </article>
 
         <article class="card" data-game="pulse-bridge">
