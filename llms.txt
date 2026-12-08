@@ -88,8 +88,10 @@
 
 ### Volt Weave: Circuit Puzzle
 - Package: com.astrabit.voltweave
-- One line: rotate circuit tiles until power reaches every node.
+- One line: tap a wire tile to turn it 90 degrees until the reactor's current reaches every lamp.
+- Details: 180 stages across nine worlds, from a 5x5 workbench with two lamps to 7x8 grid-core boards; welded pieces cannot be moved, each stage is generated from a real solution and checked by a solver, and par turns set the star score. A date-seeded daily circuit is the same board for everyone that day, with a check-in streak. Boosters are Undo, Hint and Spark; coins unlock skins. Plays offline, no account, Korean and English.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.voltweave
+- Page: https://astrabit-dev.github.io/volt-weave/
 
 ### Firefly Garden: Light Puzzle
 - Package: com.astrabit.fireflygarden
@@ -98,8 +100,10 @@
 
 ### Frost Drift: Slide Puzzle
 - Package: com.astrabit.frostdrift
-- One line: slide the ice block across a frozen grid to its exit in as few moves as possible.
+- One line: swipe and the snow spirit glides until something stops it; gather every crystal, then reach the gate.
+- Details: 180 stages across nine frozen worlds from 4x4 to 7x8, plus a daily drift that is the same for everyone and grows a coin bonus up to +100 on consecutive days. Thin ice cracks behind you, rocks brake the glide and the gate opens only with every crystal. Every board is checked by an exact solver and par is the true shortest count. Boosters are rewind, guide and stardust; 17 awards, daily quests, a seven-day check-in and six skins. Plays offline, Korean and English.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.frostdrift
+- Page: https://astrabit-dev.github.io/frost-drift/
 
 ### Lumen Mosaic: Picture Logic
 - Package: com.astrabit.lumenmosaic
