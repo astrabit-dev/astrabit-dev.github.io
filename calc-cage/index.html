@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캘크 케이지: 숫자 논리 퍼즐 | Astrabit</title>
+<meta name="description" content="캘크 케이지(Calc Cage)는 격자를 채우면서 케이지마다 적힌 덧셈·뺄셈·곱셈·나눗셈 목표를 동시에 맞추는 사칙연산 논리 퍼즐입니다. 6개 월드 180스테이지와 매일 한 판, 해가 하나뿐인 판만 들어 있습니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/calc-cage/">
+<meta name="theme-color" content="#101B4B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="캘크 케이지 — 숫자 논리 퍼즐 | Astrabit">
+<meta property="og:description" content="케이지마다 적힌 사칙연산 목표를 맞추며 격자를 채우는 숫자 논리 퍼즐. 180스테이지, 유일해 검증, 완전 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/calc-cage/">
+<meta property="og:image" content="https://astrabit-dev.github.io/calc-cage/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" href="icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Calc Cage",
+      "alternateName": "캘크 케이지: 숫자 논리 퍼즐",
+      "url": "https://astrabit-dev.github.io/calc-cage/",
+      "image": "https://astrabit-dev.github.io/calc-cage/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/calc-cage/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Android",
+      "operatingSystem": "Android",
+      "genre": "Puzzle",
+      "inLanguage": ["ko", "en"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "description": "Calc Cage is a CalcuDoku-style number logic puzzle: fill a Latin square while every cage meets its sum, difference, product or quotient. 180 campaign stages across six worlds plus 30 daily cages, each with exactly one answer, fully offline.",
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "캘크 케이지는 어떻게 푸나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "가로세로 격자에 1부터 n까지의 숫자를 한 번씩 채우면서, 굵은 선으로 나뉜 케이지마다 적힌 목표를 동시에 만족시킵니다. 케이지의 연산은 덧셈·뺄셈·곱셈·나눗셈 넷입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "왜 스도쿠와 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "숫자를 채우는 것만으로는 풀리지 않습니다. 케이지마다 붙은 합·차·곱·몫 목표가 동시에 맞아야 하므로, 줄과 케이지 양쪽에서 후보가 좁혀지는 방식으로 풉니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "판이 몇 개이고 모두 풀 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "6개 월드의 캠페인 180스테이지와 날짜로 열리는 30판입니다. 모든 판은 해가 정확히 하나인 것만 채택하고, 생성기와 코드를 공유하지 않는 별도 풀이기로 다시 풀어 210판 전부 통과를 확인했습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 필요한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "캘크 케이지", "item": "https://astrabit-dev.github.io/calc-cage/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#E7ECEF;--paper:#FCFDFD;--ink:#16242B;--ink2:#4B5C65;--ink3:#7C8B93;
+--slate:#23424F;--marigold:#B0641B;--hair:#C2CDD4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 80px}
+a{color:var(--marigold)}
+h1{font-size:36px;line-height:1.08;letter-spacing:-.03em;margin:0 0 8px}
+h2{font-size:19px;margin:36px 0 8px}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--slate);margin-top:8px}
+h3{font-size:15px;margin:18px 0 4px}
+.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin:0}
+.lead{font-size:18px;color:var(--ink2);margin:8px 0 20px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:18px 0 8px}
+.hero img{width:88px;height:88px;border-radius:4px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.shots img{width:100%;border:1px solid var(--hair);border-radius:3px}
+ul{padding-left:20px}
+li{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--hair);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#DCE3E7}
+.pill{display:inline-block;border:1px solid var(--slate);color:var(--slate);border-radius:2px;
+padding:9px 14px;font-weight:700;text-decoration:none;font-size:14px}
+.pill.soon{border-color:var(--hair);color:var(--ink3);font-weight:500}
+footer{border-top:1px solid var(--hair);margin-top:40px;padding-top:14px;font-size:13px;color:var(--ink3)}
+.q{margin:14px 0}
+.q b{display:block;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Astrabit · Android · 퍼즐</p>
+  <div class="hero">
+    <img src="icon.png" alt="캘크 케이지 앱 아이콘" width="88" height="88">
+    <div>
+      <h1>캘크 케이지: 숫자 논리 퍼즐</h1>
+      <p class="kicker" style="text-transform:none;letter-spacing:0">Calc Cage — Number Logic</p>
+    </div>
+  </div>
+  <p class="lead">격자에 숫자를 채우는 것만으로는 풀리지 않습니다. 굵은 선으로 나뉜 케이지마다 적힌 덧셈·뺄셈·곱셈·나눗셈 목표를 동시에 맞춰야 판이 끝납니다.</p>
+
+  <p><span class="pill soon">Google Play · 출시 준비 중</span></p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="캘크 케이지 첫 화면: 진행률, 별, 연속 일수, 오늘의 케이지" width="540" height="960" loading="lazy">
+    <img src="shot-2.jpg" alt="6×6 격자에서 케이지 목표와 숫자 패드로 푸는 화면" width="540" height="960" loading="lazy">
+    <img src="shot-3.jpg" alt="리벳 회랑 월드의 스테이지 목록과 케이지 피버 표시" width="540" height="960" loading="lazy">
+  </div>
+
+  <h2>규칙 두 겹</h2>
+  <ul>
+    <li>n×n 격자의 모든 행과 열에 1부터 n까지가 정확히 한 번씩 들어갑니다.</li>
+    <li>굵은 선으로 나뉜 케이지마다 목표가 붙습니다. 합(+)·곱(×)은 여러 칸, 차(−)·몫(÷)은 두 칸짜리입니다.</li>
+    <li>한 칸짜리 케이지는 목표값이 곧 그 칸의 숫자입니다. 큰 케이지(4~5칸)에는 합과 곱만 붙습니다.</li>
+    <li>입력하는 동안 행·열 중복과 케이지 합·곱 초과를 바로 알려 줍니다.</li>
+  </ul>
+  <p>줄이 후보를 지우고, 케이지가 다시 후보를 지웁니다. 두 방향이 서로를 좁히는 지점에서 답이 떨어집니다.</p>
+
+  <h2>무엇이 들어 있나</h2>
+  <table>
+    <tr><th>판</th><td>6개 월드 × 30 = 캠페인 180스테이지 + 날짜로 열리는 데일리 30.</td></tr>
+    <tr><th>월드</th><td>사슬 마당 · 자물쇠 골목 · 리벳 회랑 · 기어 금고 · 철창 격자 · 케이지 코어.</td></tr>
+    <tr><th>크기</th><td>5×5 70판 · 6×6 72판 · 7×7 58판 · 8×8 10판.</td></tr>
+    <tr><th>별</th><td>힌트 없이 기준 수(par) 이내면 3성, par의 1.8배 이내면 2성.</td></tr>
+    <tr><th>도구</th><td>힌트 · 후보 메모 · 모순 검사. 부족하면 보상형 광고로 하나씩 채웁니다.</td></tr>
+    <tr><th>그 밖에</th><td>스킨 4종, 업적 16종, 일일 퀘스트 4종, 7일 출석, 8연속 정답에 케이지 피버.</td></tr>
+  </table>
+
+  <h2>해가 하나뿐인 판만 넣었습니다</h2>
+  <p>생성기는 정답 라틴 스퀘어를 먼저 만들고, 그 위에 케이지를 자라게 하며 목표값을 정답에서 계산합니다. 그다음 OR-Tools CP-SAT로 해의 개수를 세어 두 개 이상이면 그 배치를 버립니다. 게임에 들어간 210판은 생성기와 코드를 공유하지 않는 순수 깊이 우선 탐색으로 다시 풀어, 해가 하나이고 기록된 정답과 일치하며 케이지가 모든 칸을 끊김 없이 덮는지 확인했습니다. 게임에 들어간 자바스크립트 엔진도 브라우저에서 210판을 다시 판정합니다.</p>
+
+  <h2>오프라인, 계정 없음</h2>
+  <p>게임 전체가 앱 안에 있고 기록은 기기의 저장소에만 남습니다. 계정도 로그인도 서버도 없습니다. 소리와 진동은 설정에서 끌 수 있습니다.</p>
+
+  <h2>자주 묻는 것</h2>
+  <div class="q"><b>스도쿠를 잘하면 쉬울까요?</b> 줄 규칙은 같지만 케이지 목표가 더해져서, 손으로 후보를 적는 습관이 오히려 도움이 됩니다.</div>
+  <div class="q"><b>빼기와 나누기는 왜 두 칸인가요?</b> 순서에 따라 결과가 달라지므로, 두 칸일 때만 목표를 하나로 정할 수 있습니다.</div>
+  <div class="q"><b>판이 몇 개인가요?</b> 캠페인 180판과 매일 바뀌는 30판, 모두 유일해 검증을 통과했습니다.</div>
+  <div class="q"><b>인터넷이 필요한가요?</b> 아닙니다. 설치 뒤에는 네트워크 없이 플레이할 수 있습니다.</div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a><br>
+    Astrabit · com.astrabit.calccage · <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a> ·
+    <a href="https://astrabit-dev.github.io/">다른 게임 보기</a>
+  </footer>
+</main>
+</body>
+</html>

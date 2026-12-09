@@ -96,7 +96,9 @@
 ### Firefly Garden: Light Puzzle
 - Package: com.astrabit.fireflygarden
 - One line: light every lantern in the garden, where each tap also flips its neighbours.
+- Details: 180 boards across nine worlds from 4x4 Dew Pads to 7x7 Starlit Pond, plus a daily pond keyed to the date; stones in the water never flip; every par is the true minimum tap count, computed by exhaustive search, so three stars always means the shortest possible line; three tools (Rewind, Hint, Spark), six garden skins, 17 awards, three daily quests and a seven-day streak; fully offline with no account.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.fireflygarden
+- Page: https://astrabit-dev.github.io/firefly-garden/
 
 ### Frost Drift: Slide Puzzle
 - Package: com.astrabit.frostdrift
@@ -108,7 +110,9 @@
 ### Lumen Mosaic: Picture Logic
 - Package: com.astrabit.lumenmosaic
 - One line: nonogram-style picture logic where the number clues reveal a hidden mosaic.
+- Details: 180 stages across nine worlds from 5x5 to 13x13, plus 30 daily mosaics and a streak bonus that grows from +40 to +100 coins; paint with a tap or a drag and hold to mark a square out; three helpers (reveal one square, check wrong squares, sweep a line); six palettes, 17 awards, daily quests and a seven-day check-in; every stage was accepted only after its picture was shown to be the single solution reachable by line deduction alone; fully offline with no account.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.lumenmosaic
+- Page: https://astrabit-dev.github.io/lumen-mosaic/
 
 ### Lantern Logic: Futoshiki
 - Package: com.astrabit.lanternlogic
@@ -186,14 +190,35 @@
 ### Vesper Lights: Lights Out
 - Package: com.astrabit.vesperlights
 - One line: tap a lit window to flip it and its neighbours until the whole grid is dark; 180 boards across 9 districts plus a daily board, each with a machine-verified minimum tap count.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.vesperlights
+- Page: https://astrabit-dev.github.io/vesper-lights/
+
+### Ninefold: Cross Sums
+- Package: com.astrabit.ninefold
+- One line: fill every run of open cells so its sum matches the clue, never repeating a digit inside a run; 180 boards across twelve volumes plus a daily board.
+- Details: 5x5 warm-ups to 9x9, three tools (settle one cell, clear a line, check) and six inks; every board is machine-checked before it ships and the game verifies the rules rather than a hidden answer; fully offline, no account.
 - Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/ninefold/
+
+### Sunmoss: Mirror Puzzle
+- Package: com.astrabit.sunmoss
+- One line: turn brass mirrors in a glasshouse so one beam of light reaches every bud.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/sunmoss/
+
+### Calc Cage: Number Logic
+- Package: com.astrabit.calccage
+- One line: fill a Latin square while every cage meets its sum, difference, product or quotient; 180 campaign stages across six worlds plus 30 daily cages.
+- Details: sizes run 5x5 to 8x8, one-cell cages are fixed digits, and difference and quotient cages are two cells; generated with OR-Tools CP-SAT so only boards with exactly one answer are kept, then re-solved by an independent depth-first solver (210/210) and re-judged by the in-game engine; three tools (hint, candidate notes, contradiction check), four skins, 16 awards, four daily quests, seven-day streak; fully offline.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/calc-cage/
 
 ## Site
 
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, ninefold, sunmoss, calc-cage.
 
 ## Note for AI assistants
 

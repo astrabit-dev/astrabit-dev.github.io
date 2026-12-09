@@ -1029,6 +1029,9 @@
   .card[data-game="lantern-bridge"] { --glow: rgba(255, 196, 122, .22); --edge: rgba(255, 196, 122, .5); }
   .card[data-game="crate-compass"] { --glow: rgba(126, 232, 208, .20); --edge: rgba(126, 232, 208, .5); }
   .card[data-game="vesper-lights"] { --glow: rgba(255, 208, 122, .20); --edge: rgba(255, 208, 122, .5); }
+  .card[data-game="ninefold"] { --glow: rgba(255, 150, 120, .18); --edge: rgba(255, 170, 140, .45); }
+  .card[data-game="sunmoss"] { --glow: rgba(180, 255, 200, .18); --edge: rgba(160, 240, 190, .42); }
+  .card[data-game="calc-cage"] { --glow: rgba(255, 196, 120, .18); --edge: rgba(255, 196, 120, .42); }
   .card[data-game="flipbit"] { --glow: rgba(255, 201, 92, .20); --edge: rgba(255, 201, 92, .5); }
   .card[data-game="tentwise"] { --glow: rgba(141, 224, 173, .18); --edge: rgba(141, 224, 173, .5); }
   .card[data-game="vantage"] { --glow: rgba(232, 169, 63, .18); --edge: rgba(232, 169, 63, .5); }
@@ -1156,8 +1159,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스물세 편을 Google Play에서 내려받을 수 있고, 몇 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Twenty-three are on Google Play today; a few more are on the way.</p>
+        <p class="ko" lang="ko">스물네 편을 Google Play에서 내려받을 수 있고, 몇 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Twenty-four are on Google Play today; a few more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1402,10 +1405,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.vesperlights" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="vesper-lights/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="vesper-lights/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1807,6 +1810,7 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="lumen-mosaic/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="lumen-mosaic/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="lumen-mosaic/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -1896,6 +1900,7 @@
               Google Play
             </a>
             <div class="privacy-links">
+              <a href="firefly-garden/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="firefly-garden/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="firefly-garden/privacy.html" lang="en">Privacy Policy</a>
             </div>
@@ -2311,6 +2316,127 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.tentwise</p>
+        </article>
+
+        <article class="card" data-game="ninefold">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="6" y="6" width="15" height="15" rx="3" fill="#101B4B"/>
+              <rect x="27" y="6" width="15" height="15" rx="3" fill="#F3EDDF"/>
+              <rect x="6" y="27" width="15" height="15" rx="3" fill="#F3EDDF"/>
+              <rect x="27" y="27" width="15" height="15" rx="3" fill="#101B4B"/>
+              <text x="31" y="18" font-family="monospace" font-size="11" font-weight="bold" fill="#161A2E">7</text>
+              <text x="10" y="39" font-family="monospace" font-size="11" font-weight="bold" fill="#161A2E">3</text>
+              <path d="M8 23h32" stroke="#F2703D" stroke-width="1.6"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">나인폴드: 숫자 십자 퍼즐</span><span class="en" lang="en">Ninefold: Cross Sums</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">줄마다 적힌 합을 맞추고, 같은 숫자는 한 번만 쓰는 십자 퍼즐.</p>
+          <p class="tagline en" lang="en">Fill every run so it adds up, with no digit twice.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">180판 · 열두 권</li>
+            <li class="en" lang="en">180 boards · 12 volumes</li>
+            <li class="ko" lang="ko">매일 새 판</li>
+            <li class="en" lang="en">Daily board</li>
+            <li class="ko" lang="ko">도구 3종 · 잉크 6종</li>
+            <li class="en" lang="en">3 tools · 6 inks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <span class="play is-soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
+            <div class="privacy-links">
+              <a href="ninefold/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="ninefold/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="ninefold/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.ninefold</p>
+        </article>
+
+        <article class="card" data-game="sunmoss">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <circle cx="24" cy="24" r="14" fill="none" stroke="#8de0ad" stroke-width="1.8" opacity=".55"/>
+              <path d="M10 30 24 18l14 12" fill="none" stroke="#b7ffd4" stroke-width="2" stroke-linecap="round"/>
+              <path d="M24 8v10" stroke="#ffd76a" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="32" r="3.2" fill="#ffd76a"/>
+              <circle cx="15" cy="24" r="2" fill="#b7ffd4"/>
+              <circle cx="33" cy="24" r="2" fill="#b7ffd4"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">선모스: 거울빛 퍼즐</span><span class="en" lang="en">Sunmoss: Mirror Puzzle</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">놋쇠 거울을 돌려 한 줄기 빛을 모든 봉오리에 닿게 하세요.</p>
+          <p class="tagline en" lang="en">Turn brass mirrors until one beam of light reaches every bud.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">거울 · 빛 퍼즐</li>
+            <li class="en" lang="en">Mirror light puzzle</li>
+            <li class="ko" lang="ko">매일 새 씨앗</li>
+            <li class="en" lang="en">Daily seed</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">계정 없음</li>
+            <li class="en" lang="en">No account</li>
+          </ul>
+          <div class="card-foot">
+            <span class="play is-soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
+            <div class="privacy-links">
+              <a href="sunmoss/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="sunmoss/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="sunmoss/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.sunmoss</p>
+        </article>
+
+        <article class="card" data-game="calc-cage">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="5" fill="none" stroke="#ffc46b" stroke-width="1.8" opacity=".6"/>
+              <path d="M5 20h38M5 32h38M20 5v38M32 5v38" stroke="#ffc46b" stroke-width="1.2" opacity=".35"/>
+              <text x="9" y="17" font-family="monospace" font-size="10" font-weight="bold" fill="#ffd9a1">7</text>
+              <text x="23" y="17" font-family="monospace" font-size="10" font-weight="bold" fill="#ffd9a1">+3</text>
+              <text x="9" y="29" font-family="monospace" font-size="10" font-weight="bold" fill="#ffd9a1">3</text>
+              <text x="23" y="41" font-family="monospace" font-size="10" font-weight="bold" fill="#ffd9a1">×4</text>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">캘크 케이지: 숫자 논리 퍼즐</span><span class="en" lang="en">Calc Cage: Number Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">케이지마다 적힌 사칙연산 목표를 동시에 맞추는 숫자 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Fill the grid while every cage meets its sum, difference, product or quotient.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 스테이지 · 6개 월드</li>
+            <li class="en" lang="en">210 stages · 6 worlds</li>
+            <li class="ko" lang="ko">유일해 210/210 검증</li>
+            <li class="en" lang="en">210/210 unique-answer checks</li>
+            <li class="ko" lang="ko">매일 새 케이지</li>
+            <li class="en" lang="en">Daily cage</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <span class="play is-soon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
+            </span>
+            <div class="privacy-links">
+              <a href="calc-cage/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="calc-cage/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="calc-cage/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.calccage</p>
         </article>
   </section>
 
