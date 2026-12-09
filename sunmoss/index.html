@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>선모스 — 거울로 빛을 돌리는 유리온실 퍼즐 | Astrabit</title>
+<meta name="description" content="선모스(Sunmoss)는 유리온실에서 놋쇠 거울을 돌려 아침 빛을 모든 봉오리에 닿게 하는 퍼즐입니다. 180판, 매일 새 씨앗, 완전 오프라인.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/sunmoss/">
+<meta name="theme-color" content="#2C3C26">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sunmoss — 선모스: 거울빛 퍼즐">
+<meta property="og:description" content="놋쇠 거울을 돌려 아침 빛으로 모든 봉오리를 깨우는 유리온실 퍼즐. 180판, 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/sunmoss/">
+<meta property="og:image" content="https://astrabit-dev.github.io/sunmoss/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" href="icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Sunmoss",
+      "alternateName": "선모스: 거울빛 퍼즐",
+      "url": "https://astrabit-dev.github.io/sunmoss/",
+      "image": "https://astrabit-dev.github.io/sunmoss/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/sunmoss/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Android",
+      "gamePlatform": "Android",
+      "genre": "Logic puzzle",
+      "playMode": "SinglePlayer",
+      "inLanguage": ["ko", "en"],
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "publisher": {"@type": "Organization", "name": "Astrabit", "email": "astrabit.dev@gmail.com"},
+      "description": "유리온실에서 놋쇠 거울을 돌려 아침 빛을 모든 봉오리에 닿게 하는 빛길 퍼즐. 12장 180판, 오늘의 씨앗, 유리 여섯 빛깔, 완전 오프라인."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "인터넷 없이 플레이할 수 있나요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "네. 게임 전체가 앱 안에 들어 있어 와이파이와 데이터 없이, 비행기 모드에서도 플레이됩니다."}},
+        {"@type": "Question", "name": "판은 몇 개인가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "12장에 걸쳐 180판이 있고, 매일 새로 열리는 오늘의 씨앗이 따로 있습니다. 모든 판은 솔버로 풀이 가능 여부와 유일해를 검사했습니다."}},
+        {"@type": "Question", "name": "계정이 필요한가요?",
+         "acceptedAnswer": {"@type": "Answer", "text": "아니요. 계정도 로그인도 없고, 진행 기록은 기기의 앱 저장소에만 남습니다."}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--wall:#EFE7D6;--panel:#F8F2E3;--ink:#22301E;--ink2:#4F5C44;--ink3:#6D7761;
+--brass:#6F5423;--brass2:#9A7A3D;--line:#C3A366;--terra:#A9542F;--leaf:#55724A;--hair:#D8CDB8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wall);color:var(--ink);
+font:16px/1.72 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:820px;margin:0 auto;padding:44px 22px 90px}
+a{color:var(--brass)}
+h1{font-family:"Marcellus","Hakgyoansim Namu R",serif;font-weight:400;font-size:46px;line-height:1.05;margin:0 0 6px;letter-spacing:.01em}
+h2{font-family:"Marcellus","Hakgyoansim Namu R",serif;font-weight:400;font-size:24px;margin:42px 0 10px}
+h2::after{content:"";display:block;width:46px;height:2px;background:var(--brass2);margin-top:9px}
+h3{font-size:15px;margin:18px 0 2px;color:var(--ink2)}
+.kicker{font-family:"Marcellus",serif;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink3);margin:0}
+.lead{font-size:18px;color:var(--ink2);margin:10px 0 22px}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin:26px 0 6px}
+.hero img{width:104px;height:104px;border-radius:14px;box-shadow:0 8px 22px rgba(60,45,20,.18)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.shots img{width:100%;border:1px solid var(--line);border-radius:6px}
+.pill{display:inline-block;border:1px solid var(--brass2);color:var(--brass);border-radius:3px;
+padding:11px 18px;font-weight:700;text-decoration:none;font-size:14px;letter-spacing:.02em}
+.pill.soon{border-color:var(--hair);color:var(--ink3);font-weight:600}
+ul{padding-left:20px}li{margin:6px 0}
+.q{margin:16px 0}.q b{display:block;font-size:15px;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin:12px 0}
+.card{border-left:2px solid var(--brass2);padding:2px 0 2px 14px}
+.card b{display:block;font-size:15px}.card span{font-size:14px;color:var(--ink2)}
+footer{border-top:1px solid var(--hair);margin-top:52px;padding-top:16px;font-size:13px;color:var(--ink3)}
+.en{border-top:1px solid var(--hair);margin-top:48px;padding-top:18px}
+@media (max-width:560px){h1{font-size:36px}.grid{grid-template-columns:1fr}.shots{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+
+<p class="kicker">Astrabit · 빛길 퍼즐</p>
+<h1>선모스</h1>
+<p class="lead">유리온실의 아침. 놋쇠 거울을 돌려 한 줄기 빛을 모든 봉오리에 닿게 하세요.</p>
+
+<div class="hero">
+  <img src="icon.png" alt="선모스 앱 아이콘">
+  <div>
+    <a class="pill soon" href="https://play.google.com/store/apps/details?id=com.astrabit.sunmoss">Google Play — 출시 준비 중</a>
+    <p style="font-size:13px;color:var(--ink3);margin:10px 0 0">Android · 한국어·영어 · 광고 포함 · 완전 오프라인</p>
+  </div>
+</div>
+
+<div class="shots">
+  <img src="shot-1.jpg" alt="거울과 빛이 지나가는 온실 판">
+  <img src="shot-2.jpg" alt="장미빛 유리와 봉오리">
+  <img src="shot-3.jpg" alt="오늘의 씨앗 화면">
+</div>
+
+<h2>무엇을 하는 게임인가요</h2>
+<p>해가 아치 유리로 들어옵니다. 재배상 위의 놋쇠 거울을 한 사분의 한 바퀴씩 돌려 빛의 길을 만들고, 판 위의 모든 봉오리에 빛이 <b>한꺼번에</b> 닿으면 봉오리가 피어납니다. 어떤 봉오리는 장밋빛, 어떤 봉오리는 쪽빛 유리를 지난 빛에서만 깨어납니다. 작은 프리즘은 빛을 두 갈래로 나누고, 못으로 고정된 거울은 돌릴 수 없습니다.</p>
+
+<h2>들어 있는 것</h2>
+<div class="grid">
+  <div class="card"><b>180판, 12장</b><span>5×6 씨앗상에서 마지막 높은 유리까지</span></div>
+  <div class="card"><b>오늘의 씨앗</b><span>매일 같은 판이 하루 동안 열립니다</span></div>
+  <div class="card"><b>유리 여섯 빛깔</b><span>햇살·호박·코발트·장미·이끼·달빛</span></div>
+  <div class="card"><b>세 가지 도움</b><span>햇살 조각, 이슬 문, 달빛 렌즈</span></div>
+  <div class="card"><b>기록</b><span>별, 이슬, 7일 연속, 업적 16가지</span></div>
+  <div class="card"><b>한 손 플레이</b><span>세로 화면, 시간 제한 없음</span></div>
+</div>
+
+<h2>모든 판을 검사했습니다</h2>
+<p>180판은 생성 뒤 솔버로 다시 확인했습니다. 판마다 <b>푸는 배치가 하나뿐</b>이고, 의도한 빛이 모든 봉오리에 닿으며, 시작 상태가 이미 풀려 있지 않습니다. 판마다 최소 회전 수도 기록해 두어 별 계산에 씁니다. (오늘의 씨앗 60판도 같은 방식으로 검사했습니다.)</p>
+
+<h2>오프라인</h2>
+<p>게임 전체가 앱 안에 들어 있습니다. 와이파이도 데이터도 없이, 비행기 모드에서도 플레이됩니다. 계정·로그인·서버가 없고 기록은 기기에만 남습니다. 네트워크를 쓰는 것은 광고를 위한 Google AdMob과 동의 관리 SDK뿐이며, 광고는 메뉴와 판을 마친 뒤에만 나옵니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<div class="q"><b>인터넷 없이 플레이할 수 있나요?</b>네. 게임 전체가 앱 안에 있어 비행기 모드에서도 플레이됩니다.</div>
+<div class="q"><b>판은 몇 개인가요?</b>12장에 걸쳐 180판, 그리고 매일 새로 열리는 오늘의 씨앗이 있습니다.</div>
+<div class="q"><b>계정이 필요한가요?</b>아니요. 계정도 로그인도 없고, 진행 기록은 기기의 앱 저장소에만 남습니다.</div>
+<div class="q"><b>광고를 끌 수 있나요?</b>설정에서 광고 개인정보 설정을 바꿀 수 있습니다. 모든 판은 광고 없이도 끝까지 플레이됩니다.</div>
+
+<div class="en" lang="en">
+  <p class="kicker">English</p>
+  <p><b>Sunmoss</b> is a light-routing puzzle in a quiet glasshouse: turn brass mirrors until one beam of morning light reaches every bud at once. 180 boards across 12 chapters, a new daily seed, six glass tints that change the room but never the puzzle, and three quiet aids. Every board was proved by a solver: one solution, the intended beam lights every bud, and the start is never already solved. It plays fully offline — no Wi-Fi, no data, no account — and progress stays on the device.</p>
+  <p style="font-size:13px;color:var(--ink3)">Interface: English and Korean. Store listing also in Japanese, German, Spanish, Portuguese and French.</p>
+</div>
+
+<footer>
+  <a href="privacy-ko.html">개인정보처리방침</a> · <a href="terms-ko.html">이용약관</a> · <a href="licenses.html">폰트·라이브러리 라이선스</a><br>
+  Astrabit · com.astrabit.sunmoss · <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>
+</footer>
+</main>
+</body>
+</html>
