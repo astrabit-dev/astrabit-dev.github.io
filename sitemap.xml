@@ -480,4 +480,19 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/ramp-nine/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/ramp-nine/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/ramp-nine/privacy-ko.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
