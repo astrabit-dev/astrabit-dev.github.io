@@ -203,7 +203,7 @@
 ### Sunmoss: Mirror Puzzle
 - Package: com.astrabit.sunmoss
 - One line: turn brass mirrors in a glasshouse so one beam of light reaches every bud.
-- Status: in review for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.sunmoss
 - Page: https://astrabit-dev.github.io/sunmoss/
 
 ### Calc Cage: Number Logic
@@ -213,12 +213,54 @@
 - Status: in review for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/calc-cage/
 
+### Mine Grid: Logic Sweep
+- Package: com.astrabit.minegrid
+- One line: a minesweeper logic puzzle where every mine can be proven — numbers count the mines around them, twin ×2 tiles count as two, and a number whose mines are all flagged chain-opens its ring.
+- Details: 180 campaign stages across six worlds (6x6 to 10x10) plus 30 daily sweeps, 210 in all; every deduction round was re-checked with CP-SAT so no board ever needs a guess; star ratings per stage (540 in total), 17 awards, four themes, seven-day rewards and daily quests; tools are scan, hint and undo; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.minegrid
+- Page: https://astrabit-dev.github.io/mine-grid/
+
+### Pearlrest: Marble Solitaire
+- Package: com.astrabit.pearlrest
+- One line: clear the stones by jumping them, then rest the one black pearl on the copper seal — the pearl is a wall no stone may jump over.
+- Details: 180 trays in twelve drawers from 3x3 to 7x7 plus a daily tray; every tray was machine-checked to have a real solution that ends with the pearl on the seal; unlimited undo and no timer; six worktop lights, sixteen records; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlrest
+- Page: https://astrabit-dev.github.io/pearlrest/
+
+### Ramp Nine: Car Park Puzzle
+- Package: com.astrabit.rampnine
+- One line: slide the jammed cars of a rooftop deck and bring the cream convertible down the ramp.
+- Details: 180 bays across twelve decks plus a daily bay; hints and a tow tool for a stuck bay; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.rampnine
+- Page: https://astrabit-dev.github.io/ramp-nine/
+
+### Byeoldam: Star Keeper Idle
+- Package: com.astrabit.byeoldam
+- One line: an idle night on a hilltop terrace — starlight gathers on its own, six brass instruments raise the rate, and sixteen constellations give the sky its names.
+- Details: six instruments with five upgrade steps each, sixteen constellations, a dawn that keeps your sky and adds a permanent bonus, a shooting star to tap for a burst; one session is one to three minutes; offline with no sign-in.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/byeoldam/
+
+### Snowbake: Winter Night Market
+- Package: com.astrabit.snowbake
+- One line: run a snowy alley stall for one thumb — bake bungeoppang, hotteok and fishcake at the right moment and hand them to whoever has waited longest.
+- Details: twelve nights and then an endless night that keeps getting busier; six recipes; one tap to start cooking and one tap to lift the order out golden; perfect timing pays a quarter more; offline with no sign-in.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/snowbake/
+
+### Tag Ten: Number Pairs
+- Package: com.astrabit.pigeonhole
+- One line: pair brass number tags — the same number, or a pair that adds up to ten — until the sorting rack is empty.
+- Details: 180 racks across twelve routes from 5x6 to 10x9 plus a daily rack stamped at midnight (211 in all, each replayed by a solver); rewind, loupe and mix tools; three daily duties, a seven-day run, sixteen stamps and six inks; offline with no account.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/pigeonhole/
+
 ## Site
 
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, ninefold, sunmoss, calc-cage.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole.
 
 ## Note for AI assistants
 

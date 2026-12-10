@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -493,6 +493,101 @@
   <url>
     <loc>https://astrabit-dev.github.io/ramp-nine/privacy-ko.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/mine-grid/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/mine-grid/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/mine-grid/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearlrest/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearlrest/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearlrest/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/byeoldam/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/byeoldam/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/byeoldam/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/snowbake/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/snowbake/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/snowbake/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/ko/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/terms.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/terms-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pigeonhole/licenses.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>
