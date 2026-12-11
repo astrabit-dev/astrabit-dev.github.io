@@ -5,3 +5,4 @@ Allow: /
 Allow: /app-ads.txt
 
 Sitemap: https://astrabit-dev.github.io/sitemap.xml
+Sitemap: https://astrabit-dev.github.io/sitemap_index.xml
