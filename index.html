@@ -1198,6 +1198,7 @@
   .card[data-game="pearlrest"] { --glow: rgba(233, 226, 209, .20); --edge: rgba(214, 180, 120, .5); }
   .card[data-game="byeoldam"] { --glow: rgba(150, 170, 255, .20); --edge: rgba(150, 170, 255, .5); }
   .card[data-game="snowbake"] { --glow: rgba(150, 210, 255, .20); --edge: rgba(150, 210, 255, .5); }
+  .card[data-game="sumi-rooms"] { --glow: rgba(190, 214, 180, .18); --edge: rgba(170, 200, 160, .45); }
   .card[data-game="pigeonhole"] { --glow: rgba(201, 162, 84, .20); --edge: rgba(201, 162, 84, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
@@ -1311,8 +1312,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">스물여덟 편을 Google Play에서 내려받을 수 있고, 여덟 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Twenty-eight are on Google Play today; eight more are on the way.</p>
+        <p class="ko" lang="ko">서른 편을 Google Play에서 내려받을 수 있고, 일곱 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty are on Google Play today; seven more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -2386,6 +2387,45 @@
           <p class="pkg">com.astrabit.quadra</p>
         </article>
 
+        <article class="card" data-game="sumi-rooms">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="6" y="6" width="36" height="36" rx="3" fill="none" stroke="#bed6b4" stroke-width="1.8" opacity=".65"/>
+              <path d="M24 6v36M6 26h18M24 26h18M24 26v16" stroke="#bed6b4" stroke-width="1.2" opacity=".45"/>
+              <text x="10" y="20" font-family="monospace" font-size="9" font-weight="bold" fill="#e6f2df">6</text>
+              <text x="27" y="20" font-family="monospace" font-size="9" font-weight="bold" fill="#e6f2df">4</text>
+              <text x="27" y="40" font-family="monospace" font-size="9" font-weight="bold" fill="#e6f2df">8</text>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">스미 룸: 시카쿠 논리 퍼즐</span><span class="en" lang="en">Sumi Rooms: Shikaku Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">숫자마다 방 하나 — 도면을 방으로 나누는 시카쿠 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Every number is the area of its room. 180 calm floor-plan puzzles.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">180 도면 + 매일 새 도면</li>
+            <li class="en" lang="en">180 plans + a daily sheet</li>
+            <li class="ko" lang="ko">답 하나, 규칙만으로 풀이</li>
+            <li class="en" lang="en">One proven answer each</li>
+            <li class="ko" lang="ko">계정 없음</li>
+            <li class="en" lang="en">No account</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.sumirooms" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="sumi-rooms/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="sumi-rooms/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="sumi-rooms/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.sumirooms</p>
+        </article>
+
         <article class="card" data-game="trace-pulse">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
@@ -2457,10 +2497,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.tentwise" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="tentwise/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="tentwise/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2584,10 +2624,10 @@
             <li class="en" lang="en">No account</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.sunmoss" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="sunmoss/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="sunmoss/privacy-ko.html" lang="ko">개인정보처리방침</a>

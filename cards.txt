@@ -25,6 +25,7 @@ ramp-nine
 ray-bounce
 ring-unlock
 snowbake
+sumi-rooms
 sunmoss
 tentwise
 tessera

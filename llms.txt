@@ -25,7 +25,7 @@
 - Package: com.astrabit.tentwise
 - One line: pitch one tent beside every pine, using row and column numbers, on a quiet campground grid.
 - Details: 180 campgrounds across 12 sets (5x5 to 8x8) plus 30 daily boards; every board has exactly one answer and is solvable with the plain rules alone; three boosters (hint, check, finish), six palettes, 17 awards, seven-day streak, daily goals; fully offline.
-- Status: in review for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.tentwise
 - Page: https://astrabit-dev.github.io/tentwise/
 
 ### Color Gate Jam: Block Puzzle
@@ -260,7 +260,15 @@
 - Home and game list: https://astrabit-dev.github.io/
 - Sitemap: https://astrabit-dev.github.io/sitemap.xml
 - app-ads.txt: https://astrabit-dev.github.io/app-ads.txt
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole.
+### Sumi Rooms: Shikaku Logic
+- Package: com.astrabit.sumirooms
+- One line: every number is the area of its room — cut the floor plan into rectangles that match each clue.
+- Details: 180 floor plans plus a daily sheet, each with exactly one proven answer and solvable by the plain rules alone; drag between grid intersections to draw a room, rooms never overlap and every cell is covered; an undo-friendly, untimed, one-hand puzzle; fully offline with no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.sumirooms
+- Page: https://astrabit-dev.github.io/sumi-rooms/
+
+
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole.
 
 ## Note for AI assistants
 
