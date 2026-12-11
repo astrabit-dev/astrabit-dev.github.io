@@ -1230,6 +1230,17 @@
   .play svg { width: 13px; height: 13px; flex: none; }
   .play.is-soon { background: none; border: 1px solid var(--line-strong); color: var(--dim); font-weight: 500; }
   .play.is-soon:hover { filter: none; transform: none; }
+  /* "play in the browser" chip on the game cards */
+  .browse {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 13px; border-radius: 999px;
+    font-size: 13px; font-weight: 600; color: var(--text);
+    border: 1px solid var(--edge, var(--line-strong));
+    background: rgba(255, 255, 255, .04);
+    transition: border-color .18s ease, color .18s ease, transform .18s ease;
+  }
+  .browse:hover { text-decoration: none; border-color: #fff; color: #fff; transform: translateY(-1px); }
+  .browse svg { width: 12px; height: 12px; flex: none; }
   .privacy-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12.5px; }
   .privacy-links a { color: var(--dim); }
   .privacy-links a:hover { color: var(--cyan); }
@@ -1312,8 +1323,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른 편을 Google Play에서 내려받을 수 있고, 일곱 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty are on Google Play today; seven more are on the way.</p>
+        <p class="ko" lang="ko">서른한 편을 Google Play에서 내려받을 수 있고, 일곱 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-one are on Google Play today; seven more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1391,6 +1402,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="halo-loop/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="halo-loop/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="halo-loop/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1433,6 +1445,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="coral-tide/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="coral-tide/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="coral-tide/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1473,6 +1486,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="pulse-bridge/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="pulse-bridge/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="pulse-bridge/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1517,6 +1531,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="ray-bounce/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="ray-bounce/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="ray-bounce/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1827,6 +1842,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="arrow-dash/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="arrow-dash/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="arrow-dash/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1870,6 +1886,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="glow-flow/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="glow-flow/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="glow-flow/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1914,6 +1931,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="tile-bloom/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="tile-bloom/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="tile-bloom/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2095,6 +2113,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="bolt-pop/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="bolt-pop/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="bolt-pop/privacy.html" lang="en">Privacy Policy</a>
@@ -2138,6 +2157,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="prism-tangle/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="prism-tangle/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="prism-tangle/privacy.html" lang="en">Privacy Policy</a>
@@ -2225,6 +2245,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="neon-flask/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="neon-flask/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="neon-flask/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2263,6 +2284,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="ring-unlock/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="ring-unlock/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="ring-unlock/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2299,6 +2321,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="color-gate-jam/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="color-gate-jam/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="color-gate-jam/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2338,6 +2361,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="crown-grid/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="crown-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="crown-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2378,6 +2402,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="quadra/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="quadra/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="quadra/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2713,6 +2738,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
               Google Play
             </a>
+            <a class="browse" href="mine-grid/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
             <div class="privacy-links">
               <a href="mine-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="mine-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -2720,6 +2746,47 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.minegrid</p>
+        </article>
+
+        <article class="card" data-game="beacon-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="3" y="3" width="42" height="42" rx="9" fill="#082026" stroke="#3fe0c8" stroke-width="1.6" opacity=".95"/>
+              <path d="M24 20V7M24 28v13M20 24H7M28 24h13" stroke="#3fe0c8" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+              <circle cx="24" cy="24" r="10" fill="#ffd08a" opacity=".18"/>
+              <circle cx="24" cy="24" r="5.6" fill="#ffd08a"/>
+              <circle cx="24" cy="24" r="2.4" fill="#fffdf5"/>
+              <path d="M15 15 9 9M33 15l6-6M15 33l-6 6M33 33l6 6" stroke="#3fe0c8" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">비콘 그리드: 등대 논리 퍼즐</span><span class="en" lang="en">Beacon Grid: Light Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">열린 통로에 비콘을 세워 모든 칸을 밝히고, 두 빛줄기가 마주 보지 않게, 숫자 기둥마다 맞는 개수를 채우는 아카리 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Raise beacons so every corridor glows, no two beams meet, and every numbered pillar counts right — an Akari light puzzle.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">항구 210개</li>
+            <li class="en" lang="en">210 harbours</li>
+            <li class="ko" lang="ko">유일해 전수 검증</li>
+            <li class="en" lang="en">Every harbour proven</li>
+            <li class="ko" lang="ko">매일 새 항구 30개</li>
+            <li class="en" lang="en">30 daily harbours</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.beacongrid" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <a class="browse" href="beacon-grid/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
+            <div class="privacy-links">
+              <a href="beacon-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="beacon-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="beacon-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.beacongrid</p>
         </article>
 
         <article class="card" data-game="pearlrest">

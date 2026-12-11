@@ -11,6 +11,7 @@
 - Privacy: no accounts and no servers. Progress, coins and settings stay in the device's local storage; uninstalling the app deletes them. Privacy policies are listed per game below.
 - Languages: Korean and English, switchable in-game.
 - Not offered: online multiplayer, leaderboards, cloud saves, timers or lives in the puzzle games.
+- Play in browser: the sixteen released puzzle games can be tried without installing at https://astrabit-dev.github.io/{slug}/play/ (for example https://astrabit-dev.github.io/mine-grid/play/). It is the same build as the app, with the native ad bridge stubbed out, and each page links to the Google Play listing.
 
 ## Games
 
@@ -219,6 +220,14 @@
 - Details: 180 campaign stages across six worlds (6x6 to 10x10) plus 30 daily sweeps, 210 in all; every deduction round was re-checked with CP-SAT so no board ever needs a guess; star ratings per stage (540 in total), 17 awards, four themes, seven-day rewards and daily quests; tools are scan, hint and undo; fully offline.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.minegrid
 - Page: https://astrabit-dev.github.io/mine-grid/
+
+### Beacon Grid: Light Logic
+- Package: com.astrabit.beacongrid
+- One line: an Akari light puzzle — place beacons so every corridor glows, no two beacons see each other, and every numbered pillar is satisfied exactly.
+- Details: 180 campaign stages across six worlds (5x5 to 9x9) plus 30 daily harbours, 210 in all; each board was solved and re-counted to have exactly one answer and checked for a pure-logic path; numbered pillars, prism glass that light crosses but beacons cannot occupy; three tools (beacon, check, auto ×), 17 awards, four harbour themes, daily quests, seven-day rewards; fully offline.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.beacongrid
+- Play in browser: https://astrabit-dev.github.io/beacon-grid/play/
+- Page: https://astrabit-dev.github.io/beacon-grid/
 
 ### Pearlrest: Marble Solitaire
 - Package: com.astrabit.pearlrest

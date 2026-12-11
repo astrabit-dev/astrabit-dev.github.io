@@ -1,0 +1,40 @@
+{
+  "worlds": [
+    {"id": 1, "en": "Slice Court", "ko": "슬라이스 코트", "gEn": "5×5 · one number, one area, no leftovers", "gKo": "5×5 · 숫자 하나에 영역 하나, 남는 칸 없이"},
+    {"id": 2, "en": "Stone Ward", "ko": "스톤 워드", "gEn": "6×6 · grey rocks stay outside every area", "gKo": "6×6 · 회색 암석 칸은 모든 영역 밖"},
+    {"id": 3, "en": "Gem Vault", "ko": "젬 볼트", "gEn": "7×7 · purple diamonds only accept squares", "gKo": "7×7 · 보라 다이아몬드는 정사각형만"},
+    {"id": 4, "en": "Anchor Hall", "ko": "앵커 홀", "gEn": "8×8 · gold dashed anchors are already fixed", "gKo": "8×8 · 금색 점선 앵커는 이미 확정"},
+    {"id": 5, "en": "Prism Mosaic", "ko": "프리즘 모자이크", "gEn": "9×9 · rocks, squares and anchors together", "gKo": "9×9 · 암석·정사각형·앵커가 한꺼번에"},
+    {"id": 6, "en": "Astrabit Core", "ko": "아스트라빗 코어", "gEn": "9×9 · the tightest boards we ship", "gKo": "9×9 · 가장 빽빽한 보드"}
+  ],
+  "gifts": [50, 60, 70, 80, 90, 110, 150],
+  "quests": [
+    {"id": "clear", "goal": 3, "reward": 60},
+    {"id": "cut", "goal": 14, "reward": 50},
+    {"id": "daily", "goal": 1, "reward": 90}
+  ],
+  "themes": [
+    {"id": "aurora", "en": "Aurora", "ko": "오로라", "bg": "#070b1f", "bg2": "#101736", "board": "#121a3d", "cell": "#0e1533", "accent": "#3ee7ff", "accent2": "#b07bff", "price": 0},
+    {"id": "ember", "en": "Ember", "ko": "엠버", "bg": "#160a12", "bg2": "#2a1022", "board": "#331426", "cell": "#25101e", "accent": "#ffb066", "accent2": "#ff5c8a", "price": 600},
+    {"id": "mint", "en": "Mint", "ko": "민트", "bg": "#04140f", "bg2": "#0b241c", "board": "#0f2e24", "cell": "#0a231b", "accent": "#5cff9d", "accent2": "#3ee7ff", "price": 900},
+    {"id": "mono", "en": "Mono", "ko": "모노", "bg": "#0c0d14", "bg2": "#171926", "board": "#1e2133", "cell": "#171a29", "accent": "#e6e9ff", "accent2": "#9aa6d8", "price": 1200}
+  ],
+  "awards": [
+    {"id": "first_clear", "en": "First cut", "ko": "첫 컷", "dEn": "Clear one stage", "dKo": "스테이지 1개 클리어"},
+    {"id": "clear_10", "en": "Ten boards", "ko": "보드 10개", "dEn": "Clear 10 stages", "dKo": "스테이지 10개 클리어"},
+    {"id": "clear_50", "en": "Halfway", "ko": "절반", "dEn": "Clear 50 stages", "dKo": "스테이지 50개 클리어"},
+    {"id": "clear_100", "en": "Century", "ko": "100", "dEn": "Clear 100 stages", "dKo": "스테이지 100개 클리어"},
+    {"id": "all_180", "en": "Full mosaic", "ko": "전체 모자이크", "dEn": "Clear all 180 campaign stages", "dKo": "캠페인 180개 전부 클리어"},
+    {"id": "star_30", "en": "30 stars", "ko": "별 30개", "dEn": "Collect 30 stars", "dKo": "별 30개 모으기"},
+    {"id": "star_100", "en": "100 stars", "ko": "별 100개", "dEn": "Collect 100 stars", "dKo": "별 100개 모으기"},
+    {"id": "perfect_10", "en": "Ten flawless", "ko": "완벽 10", "dEn": "Earn three stars 10 times", "dKo": "별 3개 10번 받기"},
+    {"id": "perfect_50", "en": "Fifty flawless", "ko": "완벽 50", "dEn": "Earn three stars 50 times", "dKo": "별 3개 50번 받기"},
+    {"id": "cut_200", "en": "200 cuts", "ko": "컷 200", "dEn": "Cut 200 areas", "dKo": "영역 200개 나누기"},
+    {"id": "cut_1000", "en": "1000 cuts", "ko": "컷 1000", "dEn": "Cut 1000 areas", "dKo": "영역 1000개 나누기"},
+    {"id": "daily_1", "en": "Daily habit", "ko": "데일리 습관", "dEn": "Finish a daily board", "dKo": "데일리 보드 완료"},
+    {"id": "daily_7", "en": "Seven-day streak", "ko": "7일 연속", "dEn": "Reach a 7-day daily streak", "dKo": "데일리 7일 연속"},
+    {"id": "no_booster_5", "en": "Bare hands", "ko": "맨손", "dEn": "Clear 5 stages without boosters", "dKo": "부스터 없이 5개 클리어"},
+    {"id": "fever_10", "en": "Combo artist", "ko": "콤보 아티스트", "dEn": "Hit rush mode 10 times", "dKo": "러시 모드 10번"},
+    {"id": "square_20", "en": "Perfect squares", "ko": "정사각형 장인", "dEn": "Clear 20 boards with square-only gems", "dKo": "정사각형 크리스탈 보드 20개 클리어"}
+  ]
+}

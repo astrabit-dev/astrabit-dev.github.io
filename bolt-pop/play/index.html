@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="ab-play" data-ab-layout="viewport">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#080a1c" />
+<title>볼트 팝: 스크류 잼 — 웹에서 바로 플레이 | Astrabit</title>
+<link rel="stylesheet" href="css/fonts.css" />
+<link rel="stylesheet" href="css/style.css" />
+<meta name="description" content="볼트 팝: 스크류 잼(Bolt Pop: Screw Jam)를 설치 없이 웹 브라우저에서 바로 플레이하세요. 앱과 같은 판을 Google Play에서 내려받을 수도 있습니다. Astrabit의 오프라인 퍼즐 게임.">
+<link rel="canonical" href="https://astrabit-dev.github.io/bolt-pop/play/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="볼트 팝: 스크류 잼 — 웹에서 바로 플레이 | Astrabit">
+<meta property="og:description" content="볼트 팝: 스크류 잼(Bolt Pop: Screw Jam)를 설치 없이 웹 브라우저에서 바로 플레이하세요. 앱과 같은 판을 Google Play에서 내려받을 수도 있습니다. Astrabit의 오프라인 퍼즐 게임.">
+<meta property="og:url" content="https://astrabit-dev.github.io/bolt-pop/play/">
+<meta property="og:image" content="https://astrabit-dev.github.io/bolt-pop/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style id="ab-play-bar-style">
+/* Astrabit /play/ chrome — a thin bar above the game shell; the board is never covered. */
+:root { --ab-bar: 38px; }
+#ab-bar {
+  position: fixed; top: 0; left: 0; right: 0; height: var(--ab-bar); z-index: 2147483600;
+  display: flex; align-items: center; gap: 6px; padding: 0 8px;
+  box-sizing: border-box; color: #e8eefb;
+  background: rgba(8, 12, 24, .92); border-bottom: 1px solid rgba(255, 255, 255, .13);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard",
+        "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+  letter-spacing: .01em; text-align: left; direction: ltr;
+  -webkit-user-select: none; user-select: none;
+}
+#ab-bar a {
+  display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 11px;
+  border-radius: 999px; color: inherit; text-decoration: none; white-space: nowrap;
+  font-size: 12px; font-weight: 600; line-height: 1;
+}
+#ab-bar .ab-back { border: 1px solid rgba(255, 255, 255, .2); background: rgba(255, 255, 255, .07); }
+#ab-bar .ab-back:active, #ab-bar .ab-back:hover, #ab-bar .ab-back:focus-visible { border-color: rgba(255, 255, 255, .5); }
+#ab-bar .ab-name {
+  flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: rgba(232, 238, 251, .6); font-size: 11.5px; font-weight: 500; padding: 0 2px;
+}
+#ab-bar .ab-cta { background: #eaf2ff; color: #0b1020; font-weight: 700; }
+#ab-bar .ab-cta:active, #ab-bar .ab-cta:hover, #ab-bar .ab-cta:focus-visible { background: #ffffff; }
+#ab-bar[data-ab-lang="ko"] .ab-en, #ab-bar[data-ab-lang="en"] .ab-ko { display: none; }
+/* Keep the whole game shell in the space below the bar. */
+html.ab-play { height: 100%; }
+html.ab-play > body {
+  height: 100% !important;
+  padding-top: var(--ab-bar) !important;
+  box-sizing: border-box !important;
+}
+html.ab-play[data-ab-layout="fixed"] > body > #app { top: var(--ab-bar) !important; }
+html.ab-play[data-ab-layout="viewport"] > body > #app {
+  height: calc(100vh - var(--ab-bar)) !important;
+  height: calc(100dvh - var(--ab-bar)) !important;
+  min-height: 0 !important;
+}
+</style>
+</head>
+<body>
+<div id="ab-bar" role="navigation" aria-label="Astrabit">
+  <a class="ab-back" href="../"><span aria-hidden="true">&#8592;</span><span class="ab-ko">소개</span><span class="ab-en">About</span></a>
+  <span class="ab-name">Bolt Pop: Screw Jam</span>
+  <a class="ab-cta" href="https://play.google.com/store/apps/details?id=com.astrabit.boltpop&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dwebplay%26utm_campaign%3Dbolt-pop" target="_blank" rel="noopener">Google Play<span class="ab-ko"> 설치</span><span class="ab-en"> Install</span></a>
+</div>
+<script>
+(function () {
+  var bar = document.getElementById('ab-bar');
+  if (!bar) return;
+  var lang = 'ko';
+  try {
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || 'ko';
+    lang = /^ko/i.test(nav) ? 'ko' : 'en';
+  } catch (e) {}
+  bar.setAttribute('data-ab-lang', lang);
+  if (lang === 'en') bar.setAttribute('lang', 'en');
+})();
+</script>
+
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text" data-i18n="app_title">Bolt Pop</span>
+    </div>
+    <div class="chip coin-chip"><span class="dot"></span><span id="coin-count">0</span></div>
+  </header>
+
+  <main id="screens">
+    <section id="screen-home" class="screen active">
+      <div class="hero">
+        <div class="knot bolt-hero" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        <h1 data-i18n="app_title">Bolt Pop</h1>
+        <p class="subtitle" data-i18n="app_subtitle">Screw Jam</p>
+        <p class="tagline" data-i18n="tagline">Unscrew the stack. Fill the boxes.</p>
+        <button id="continue-btn" class="btn primary big" data-action="continue">Play</button>
+        <p class="hint-line" data-i18n="tutorial_1">Tap a screw: the same colour drops into a box</p>
+
+        <div class="streak-strip" id="streak-strip" aria-hidden="true"></div>
+
+        <div class="home-stats">
+          <div class="stat"><b id="home-stars">0/540</b><span data-i18n="stars">Stars</span></div>
+          <div class="stat"><b id="home-cleared">0/180</b><span data-i18n="stages_cleared">cleared</span></div>
+          <div class="stat"><b id="home-streak">0</b><span data-i18n="streak">Streak</span></div>
+        </div>
+
+        <button id="daily-btn" class="card daily-card" data-action="daily">
+          <span class="daily-label" data-i18n="daily">Daily</span>
+          <span class="daily-title" data-i18n="daily_title">Daily Jam</span>
+          <span class="daily-body" data-i18n="daily_body">30 boards on a date seed.</span>
+        </button>
+
+        <div class="card quests-card">
+          <h3 data-i18n="quests">Daily quests</h3>
+          <div id="quest-list" class="quest-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-levels" class="screen">
+      <div class="world-tabs" id="world-tabs"></div>
+      <h2 id="world-title">World 1</h2>
+      <p id="world-gimmick" class="muted"></p>
+      <div class="stage-grid" id="stage-grid"></div>
+    </section>
+
+    <section id="screen-shop" class="screen">
+      <h2 data-i18n="skins">Themes</h2>
+      <p class="muted" data-i18n="shop_body">Swap the workshop light.</p>
+      <div class="shop-grid" id="shop-grid"></div>
+    </section>
+
+    <section id="screen-awards" class="screen">
+      <h2 data-i18n="awards_title">Awards</h2>
+      <p id="awards-progress" class="muted"></p>
+      <div class="award-list" id="award-list"></div>
+    </section>
+
+    <section id="screen-settings" class="screen">
+      <h2 data-i18n="settings">Settings</h2>
+      <div class="setting-row">
+        <span data-i18n="settings_language">Language</span>
+        <div class="seg">
+          <button class="btn small" data-action="lang" data-id="en">EN</button>
+          <button class="btn small" data-action="lang" data-id="ko">한국어</button>
+        </div>
+      </div>
+      <div class="setting-row"><span data-i18n="settings_sound">Sound effects</span>
+        <button class="btn small toggle" data-action="toggle" data-id="sound">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_music">Ambient pad</span>
+        <button class="btn small toggle" data-action="toggle" data-id="music">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_vibration">Vibration</span>
+        <button class="btn small toggle" data-action="toggle" data-id="vibe">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_privacy">Privacy policy</span>
+        <button class="btn small" data-action="privacy">›</button></div>
+      <div class="setting-row"><span data-i18n="settings_reset">Reset progress</span>
+        <button class="btn small danger" data-action="reset-progress">↺</button></div>
+      <p id="version-line" class="muted center"></p>
+      <p class="muted center">com.astrabit.boltpop · codepanda2020@gmail.com</p>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="game-top">
+        <button class="btn small round" data-action="leave" aria-label="Back">‹</button>
+        <div class="game-heading">
+          <span id="game-title">World 1 · Stage 1</span>
+          <span id="game-par" class="muted">Par 12</span>
+        </div>
+        <div class="hud">
+          <span id="hud-moves">Moves 0</span>
+          <span id="hud-holding">Holding 0/5</span>
+        </div>
+      </div>
+      <div id="hud-combo" class="combo"></div>
+      <div class="board-wrap"><canvas id="board"></canvas></div>
+      <div class="boosters">
+        <button class="booster" data-action="booster" data-id="extra">
+          <span class="glyph g-slot"></span><span class="label" data-i18n="booster_extra">Slot</span><span class="badge">0</span>
+        </button>
+        <button class="booster" data-action="booster" data-id="magnet">
+          <span class="glyph g-magnet"></span><span class="label" data-i18n="booster_magnet">Magnet</span><span class="badge">0</span>
+        </button>
+        <button class="booster" data-action="booster" data-id="drill">
+          <span class="glyph g-drill"></span><span class="label" data-i18n="booster_drill">Drill</span><span class="badge">0</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button data-action="home" class="on"><span>◆</span><small data-i18n="home">Home</small></button>
+    <button data-action="levels"><span>❖</span><small data-i18n="levels">Worlds</small></button>
+    <button data-action="shop"><span>◇</span><small data-i18n="shop">Shop</small></button>
+    <button data-action="awards"><span>★</span><small data-i18n="awards">Awards</small></button>
+    <button data-action="settings"><span>●</span><small data-i18n="settings">Settings</small></button>
+  </nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast"></div>
+
+<script src="js/data/stages.js"></script>
+<script src="js/data/i18n.js"></script>
+<script src="js/data/meta.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/bridge.js"></script>
+<script src="js/game/rules.js"></script>
+<script src="js/game/render.js"></script>
+<script src="js/game/game.js"></script>
+<script src="js/ui/app.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

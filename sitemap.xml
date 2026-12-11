@@ -21,14 +21,29 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/neon-flask/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/glow-flow/</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/glow-flow/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/pulse-bridge/</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pulse-bridge/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pulse-bridge/privacy.html</loc>
@@ -46,14 +61,29 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/ray-bounce/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/ring-unlock/</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/ring-unlock/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/color-gate-jam/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/color-gate-jam/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/flipbit/</loc>
@@ -104,6 +134,11 @@
     <loc>https://astrabit-dev.github.io/crown-grid/</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/crown-grid/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/crown-grid/privacy.html</loc>
@@ -311,6 +346,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/quadra/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/quadra/privacy.html</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
@@ -326,9 +366,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/arrow-dash/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/tile-bloom/</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/tile-bloom/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/sumi-rooms/</loc>
@@ -361,6 +411,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/halo-loop/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/halo-loop/privacy.html</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.5</priority>
@@ -374,6 +429,11 @@
     <loc>https://astrabit-dev.github.io/coral-tide/</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/coral-tide/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/coral-tide/privacy.html</loc>
@@ -501,6 +561,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/mine-grid/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/mine-grid/privacy.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.3</priority>
@@ -589,5 +654,45 @@
     <loc>https://astrabit-dev.github.io/pigeonhole/licenses.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/beacon-grid/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/beacon-grid/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/beacon-grid/privacy-ko.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/beacon-grid/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bolt-pop/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bolt-pop/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/prism-tangle/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/prism-tangle/play/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>

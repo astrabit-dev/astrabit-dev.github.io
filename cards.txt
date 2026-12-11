@@ -1,4 +1,5 @@
 arrow-dash
+beacon-grid
 bolt-pop
 byeoldam
 calc-cage

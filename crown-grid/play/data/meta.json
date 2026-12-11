@@ -1,0 +1,52 @@
+{
+ "worlds": [
+  {"id": 1, "en": "Ivory Hall", "ko": "아이보리 홀", "gEn": "5×5 · one crown per colour, none touching", "gKo": "5×5 · 색마다 왕관 하나, 서로 닿지 않게"},
+  {"id": 2, "en": "Sapphire Court", "ko": "사파이어 코트", "gEn": "6×6 · stone seals block a cell for good", "gKo": "6×6 · 석재 봉인 타일에는 왕관을 놓을 수 없어요"},
+  {"id": 3, "en": "Crimson Keep", "ko": "크림슨 킵", "gEn": "7×7 · locked crowns are already fixed", "gKo": "7×7 · 고정 왕관은 움직이지 않아요"},
+  {"id": 4, "en": "Emerald Vault", "ko": "에메랄드 볼트", "gEn": "8×8 · every region holds exactly one crown", "gKo": "8×8 · 모든 구역에 왕관은 하나뿐"},
+  {"id": 5, "en": "Obsidian Throne", "ko": "옵시디언 스론", "gEn": "9×9 · the full royal board", "gKo": "9×9 · 왕실의 완전한 격자"},
+  {"id": 6, "en": "Crown Sanctum", "ko": "크라운 생텀", "gEn": "9×9 · master halls with many seals", "gKo": "9×9 · 봉인이 많은 마스터 홀"}
+ ],
+ "themes": [
+  {"id": "royal", "en": "Royal Gold", "ko": "로열 골드", "price": 0,
+   "bg": "#0b0718", "bg2": "#171033", "board": "#241a4a", "cell": "#1a1338",
+   "accent": "#ffd166", "accent2": "#b388ff",
+   "palette": ["#3b2a6b", "#5a3b7a", "#2f4a7a", "#6b4a2f", "#2f6b5a", "#6b2f52", "#3f5a86", "#7a5a2f", "#4d2f6b"]},
+  {"id": "rose", "en": "Rose Court", "ko": "로즈 코트", "price": 320,
+   "bg": "#1a0714", "bg2": "#2b0c22", "board": "#3d1230", "cell": "#2a0d22",
+   "accent": "#ff9ec7", "accent2": "#ffd166",
+   "palette": ["#5e1f42", "#7a2b52", "#4d1a35", "#8a4a63", "#6b2f5a", "#96335e", "#54203f", "#7d3f4d", "#69306b"]},
+  {"id": "jade", "en": "Jade Vault", "ko": "제이드 볼트", "price": 640,
+   "bg": "#03140f", "bg2": "#07251c", "board": "#0d3a2c", "cell": "#072a20",
+   "accent": "#7dffc3", "accent2": "#ffd166",
+   "palette": ["#0f4a3a", "#156352", "#0b3b45", "#2b6b4a", "#176b62", "#0f5240", "#2f5f3a", "#3b6b52", "#0d4a55"]},
+  {"id": "midnight", "en": "Midnight Sapphire", "ko": "미드나잇 사파이어", "price": 980,
+   "bg": "#040817", "bg2": "#0a1230", "board": "#101c46", "cell": "#0a1436",
+   "accent": "#8fc6ff", "accent2": "#c9a4ff",
+   "palette": ["#1b2b60", "#243a78", "#152c56", "#2f4a8a", "#1f3a6b", "#3a2f78", "#183a6b", "#2b2f60", "#243f8a"]}
+ ],
+ "awards": [
+  {"id": "first_clear", "en": "First Crown", "ko": "첫 왕관", "dEn": "Clear your first stage", "dKo": "첫 스테이지를 클리어"},
+  {"id": "clear_10", "en": "Court Regular", "ko": "궁정의 단골", "dEn": "Clear 10 stages", "dKo": "스테이지 10개 클리어"},
+  {"id": "clear_50", "en": "Royal Advisor", "ko": "왕실 고문", "dEn": "Clear 50 stages", "dKo": "스테이지 50개 클리어"},
+  {"id": "clear_100", "en": "Crown Keeper", "ko": "왕관지기", "dEn": "Clear 100 stages", "dKo": "스테이지 100개 클리어"},
+  {"id": "all_180", "en": "Campaign Crowned", "ko": "캠페인 정복", "dEn": "Clear all 180 campaign stages", "dKo": "캠페인 180개 모두 클리어"},
+  {"id": "star_30", "en": "Thirty Stars", "ko": "별 30개", "dEn": "Earn 30 stars", "dKo": "별 30개 획득"},
+  {"id": "star_100", "en": "Star Court", "ko": "별의 궁정", "dEn": "Earn 100 stars", "dKo": "별 100개 획득"},
+  {"id": "perfect_10", "en": "Ten Perfect", "ko": "퍼펙트 10", "dEn": "3-star 10 stages", "dKo": "10개 스테이지 3별"},
+  {"id": "perfect_50", "en": "Perfect Fifty", "ko": "퍼펙트 50", "dEn": "3-star 50 stages", "dKo": "50개 스테이지 3별"},
+  {"id": "mark_200", "en": "Sharp Pencil", "ko": "날카로운 표시", "dEn": "Mark 200 cells with ×", "dKo": "× 표시 200번"},
+  {"id": "mark_1000", "en": "Deduction Master", "ko": "추리의 대가", "dEn": "Mark 1000 cells with ×", "dKo": "× 표시 1000번"},
+  {"id": "daily_1", "en": "Daily Court", "ko": "데일리 코트", "dEn": "Finish a daily board", "dKo": "데일리 보드 완료"},
+  {"id": "daily_7", "en": "Seven Days", "ko": "7일 연속", "dEn": "Keep a 7 day streak", "dKo": "7일 연속 출석"},
+  {"id": "no_booster_5", "en": "Bare Hands", "ko": "맨손", "dEn": "Clear 5 stages without boosters", "dKo": "부스터 없이 5개 클리어"},
+  {"id": "fever_10", "en": "Fever Court", "ko": "피버 코트", "dEn": "Trigger fever 10 times", "dKo": "피버 타임 10번"},
+  {"id": "stone_20", "en": "Seal Breaker", "ko": "봉인 파괴자", "dEn": "Clear 20 boards with stone seals", "dKo": "석재 봉인 보드 20개 클리어"}
+ ],
+ "quests": [
+  {"id": "clear", "en": "Clear {n} stages", "ko": "스테이지 {n}개 클리어", "goal": 3, "reward": 45},
+  {"id": "mark", "en": "Mark {n} cells", "ko": "칸 {n}개에 × 표시", "goal": 20, "reward": 40},
+  {"id": "daily", "en": "Finish the daily board", "ko": "데일리 보드 완료", "goal": 1, "reward": 90}
+ ],
+ "gifts": [60, 80, 100, 120, 150, 180, 260]
+}
