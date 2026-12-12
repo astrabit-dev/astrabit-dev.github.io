@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "홍시",
+  "alternateName": "Hongsi",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Android",
+  "url": "https://astrabit-dev.github.io/hongsi/",
+  "image": "https://astrabit-dev.github.io/hongsi/feature.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Astrabit"
+  },
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}

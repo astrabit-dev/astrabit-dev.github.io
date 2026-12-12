@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astrabit-dev.github.io/hongsi/sitemap.xml
