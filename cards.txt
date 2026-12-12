@@ -8,6 +8,7 @@ color-gate-jam
 coral-tide
 crate-compass
 crown-grid
+dongjitbul
 firefly-garden
 flipbit
 frost-drift
@@ -25,6 +26,7 @@ pulse-bridge
 ramp-nine
 ray-bounce
 ring-unlock
+shade-grid
 snowbake
 sumi-rooms
 sunmoss
@@ -35,4 +37,3 @@ trace-pulse
 vantage
 vesper-lights
 volt-weave
-dongjitbul

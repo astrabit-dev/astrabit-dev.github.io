@@ -272,6 +272,13 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#vantage"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#shadegrid"
+          }
         }
       ]
     },
@@ -1016,6 +1023,32 @@
         "@id": "https://astrabit-dev.github.io/#organization"
       },
       "sameAs": "https://astrabit-dev.github.io/pigeonhole/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#shadegrid",
+      "name": "Shade Grid: Hitori Logic",
+      "alternateName": "셰이드 그리드: 히토리 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.shadegrid",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.shadegrid",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Every row and column hides a repeated digit: shade the repeats so each line keeps one copy of every number, no two shaded cells touch, and the kept cells stay one connected piece. 210 boards, each verified to have one answer. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/shade-grid/"
     }
   ]
 }</script>
@@ -1195,6 +1228,7 @@
   .card[data-game="trace-pulse"] { --glow: rgba(143, 240, 255, .2); --edge: rgba(143, 240, 255, .5); }
   .card[data-game="pulse-bridge"] { --glow: rgba(82, 242, 255, .22); --edge: rgba(255, 95, 168, .5); }
   .card[data-game="mine-grid"] { --glow: rgba(107, 255, 184, .20); --edge: rgba(107, 255, 184, .5); }
+  .card[data-game="shade-grid"] { --glow: rgba(127, 216, 196, .20); --edge: rgba(127, 216, 196, .5); }
   .card[data-game="pearlrest"] { --glow: rgba(233, 226, 209, .20); --edge: rgba(214, 180, 120, .5); }
   .card[data-game="dongjitbul"] { --glow: rgba(242, 176, 90, .22); --edge: rgba(232, 120, 60, .55); }
   .card[data-game="byeoldam"] { --glow: rgba(150, 170, 255, .20); --edge: rgba(150, 170, 255, .5); }
@@ -1324,11 +1358,56 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른한 편을 Google Play에서 내려받을 수 있고, 일곱 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty-one are on Google Play today; seven more are on the way.</p>
+        <p class="ko" lang="ko">서른두 편을 Google Play에서 내려받을 수 있고, 일곱 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-two are on Google Play today; seven more are on the way.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="shade-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0b0f16"/>
+              <rect x="10" y="10" width="8" height="8" rx="2" fill="#2c3446"/>
+              <rect x="20" y="10" width="8" height="8" rx="2" fill="#0b0f16"/>
+              <rect x="30" y="10" width="8" height="8" rx="2" fill="#2c3446"/>
+              <rect x="10" y="20" width="8" height="8" rx="2" fill="#7fd8c4"/>
+              <rect x="20" y="20" width="8" height="8" rx="2" fill="#2c3446"/>
+              <rect x="30" y="20" width="8" height="8" rx="2" fill="#7fd8c4"/>
+              <rect x="10" y="30" width="8" height="8" rx="2" fill="#2c3446"/>
+              <rect x="20" y="30" width="8" height="8" rx="2" fill="#ffc46b"/>
+              <rect x="30" y="30" width="8" height="8" rx="2" fill="#2c3446"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">셰이드 그리드: 히토리 논리 퍼즐</span><span class="en" lang="en">Shade Grid: Hitori Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">같은 줄에 겹친 숫자를 음영으로 지우고, 행·열마다 하나씩만 남기며, 판을 하나로 지키는 히토리 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">A Hitori logic puzzle: shade the repeats, keep one of each number, and never cut the board in two.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210개 판 · 6개 월드</li>
+            <li class="en" lang="en">210 boards · six worlds</li>
+            <li class="ko" lang="ko">CP-SAT로 확인한 유일해</li>
+            <li class="en" lang="en">One answer, CP-SAT checked</li>
+            <li class="ko" lang="ko">음영 · 확정 · 점검</li>
+            <li class="en" lang="en">Shade, keep, check</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.shadegrid" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <a class="browse" href="shade-grid/play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">바로 플레이</span><span class="en" lang="en">Play now</span></a>
+            <div class="privacy-links">
+              <a href="shade-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="shade-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="shade-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.shadegrid</p>
+        </article>
 
         <article class="card" data-game="dongjitbul">
           <div class="card-head">
