@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Solstice Fire",
+  "alternateName": "동짓불",
+  "applicationCategory": "GameApplication",
+  "genre": "Arcade",
+  "operatingSystem": "Android",
+  "gamePlatform": "Android",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Astrabit",
+    "url": "https://astrabit-dev.github.io"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "description": "A one-thumb winter arcade: throw snowballs at snow spirits, smash the ones flying at the fire, and keep it burning for twelve nights."
+}
