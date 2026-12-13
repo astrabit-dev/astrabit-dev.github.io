@@ -1236,6 +1236,7 @@
   .card[data-game="sumi-rooms"] { --glow: rgba(190, 214, 180, .18); --edge: rgba(170, 200, 160, .45); }
   .card[data-game="pigeonhole"] { --glow: rgba(201, 162, 84, .20); --edge: rgba(201, 162, 84, .5); }
   .card[data-game="bip"] { --glow: rgba(201, 154, 46, .22); --edge: rgba(181, 83, 47, .55); }
+  .card[data-game="haetkan"] { --glow: rgba(150, 205, 190, .22); --edge: rgba(43, 103, 87, .6); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -1359,11 +1360,49 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른두 편을 Google Play에서 내려받을 수 있고, 아홉 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty-two are on Google Play today; nine more are on the way.</p>
+        <p class="ko" lang="ko">서른두 편을 Google Play에서 내려받을 수 있고, 열 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-two are on Google Play today; ten more are on the way.</p>
       </div>
 
       <div class="cards">
+
+        <article class="card" data-game="haetkan">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#F7EFDD"/>
+              <circle cx="24" cy="22" r="10" fill="#E6D6B4"/>
+              <circle cx="20.5" cy="21" r="1.6" fill="#2B2622"/>
+              <circle cx="27.5" cy="21" r="1.6" fill="#2B2622"/>
+              <path d="M21 25.5h6" stroke="#2B2622" stroke-width="1.4" stroke-linecap="round"/>
+              <ellipse cx="24" cy="33" rx="6" ry="2.4" fill="#A6412B"/>
+              <circle cx="24" cy="34.5" r="2.6" fill="#E2B44E"/>
+              <circle cx="24" cy="37.5" r="11" fill="none" stroke="#2B6757" stroke-width="2"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">햇칸: 햇빛 한 칸 턴제 던전</span><span class="en" lang="en">Haetkan: Sunlit Dungeon RPG</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">한 칸씩 움직이는 턴제 던전. 햇빛 칸에서 종을 채우고 정오의 탑 열두 층을 오릅니다.</p>
+          <p class="tagline en" lang="en">A turn-based dungeon lit by noon: refill the bell in sunlight, read every foe's next move, climb twelve floors.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">열두 층</li>
+            <li class="en" lang="en">Twelve floors</li>
+            <li class="ko" lang="ko">유물 열둘</li>
+            <li class="en" lang="en">Twelve relics</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="haetkan/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="haetkan/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="haetkan/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.haetkan</p>
+        </article>
 
         <article class="card" data-game="bip">
           <div class="card-head">

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>햇칸 — 햇빛 한 칸 턴제 던전 · Haetkan</title>
+<meta name="description" content="한 칸씩 움직이는 턴제 던전. 햇빛 칸에서 종을 채우고, 적의 다음 수를 읽으며 정오의 탑 열두 층을 오릅니다. 인터넷 없이 즐기는 한 손 게임.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="햇칸 — 햇빛 한 칸 턴제 던전">
+<meta property="og:description" content="내가 한 칸 디디면 탑도 한 칸. 햇빛 칸에서 종을 채우고 열두 층을 오릅니다.">
+<meta property="og:image" content="https://astrabit-dev.github.io/haetkan/feature.jpg">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Haetkan","alternateName":"햇칸","applicationCategory":"Game","genre":"Turn-based dungeon crawler","operatingSystem":"Android","gamePlatform":"Android","publisher":{"@type":"Organization","name":"Astrabit","url":"https://astrabit-dev.github.io/"},"inLanguage":["ko","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"A turn-based dungeon lit by noon: refill the bell in sunlight, read every foe's next move, climb twelve floors offline."}
+</script>
+<style>
+:root{--paper:#F7EFDD;--paper2:#E8DCC2;--stone:#DCCBA8;--ink:#2B2622;--ink2:#4E4738;--jade:#2B6757;--jade-deep:#215247;--clay:#A6412B;--line:#8F7B55;--sun:#F6D883}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.7;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--clay)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:30px;align-items:center;padding:48px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,104px);font-weight:900}
+.hero p.lead{font-size:18px;color:var(--ink2);margin:14px 0 20px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--paper2)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--jade)}
+.hero img.cover{width:100%;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 rgba(43,38,34,.14);display:block}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:700;text-decoration:none;border:2px solid var(--jade-deep);background:var(--jade);color:#F7F1E2}
+.btn.soon{background:var(--paper2);color:var(--ink2);border-color:var(--line)}
+section{padding:40px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(26px,4.4vw,36px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--paper2);border:2px solid var(--line);border-radius:14px;padding:18px;box-shadow:4px 4px 0 rgba(43,38,34,.10)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--jade);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--line);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,38,34,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:#FBF4E4;border:2px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(22px,3.4vw,30px);line-height:1.45;margin:26px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:34px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding-top:28px}
+  .grid,.steps{grid-template-columns:1fr}
+  .gallery img{height:420px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>턴제 던전 · 오프라인 · 한 손</span>
+      <h1>햇칸</h1>
+      <p class="lead">내가 한 칸 디디면 탑도 한 칸. 햇빛 칸에 서면 종이 차오르고, 그늘의 것들은 발을 들이지 못합니다. 정오의 사당 열두 층을 한 손으로 오릅니다.</p>
+      <div class="btnrow">
+        <span class="btn soon">Google Play — 출시 준비 중</span>
+        <a class="btn" href="#how">어떻게 노는지</a>
+      </div>
+      <p style="font-size:13px;color:var(--ink2);margin-top:12px">Android · 인터넷 없이 · 계정 없음 · 한국어 / English</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="햇빛이 드는 사당에서 종을 찬 돌지기">
+  </div>
+
+  <section id="how">
+    <h2>한 화면에 다 들어오는 규칙</h2>
+    <p>설명서를 읽지 않아도 첫 층에서 몸으로 익힙니다.</p>
+    <div class="steps">
+      <div class="step"><b>1. 끌어서 한 칸</b><span>적을 향해 걸어가면 그대로 밀치기가 됩니다.</span></div>
+      <div class="step"><b>2. 햇빛을 밟기</b><span>햇빛 칸에서 기력이 차고, 그늘손은 들어오지 못합니다.</span></div>
+      <div class="step"><b>3. 종을 울리기</b><span>옆의 적이 한 턴 굳습니다. 계단으로 내려가면 다음 층.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>읽는 재미</h2>
+    <p>모든 적은 다음 수를 머리 위에 미리 보여 줍니다. 반응 속도가 아니라 읽기의 게임입니다.</p>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>돌딱정</h3><p>같은 줄에 서면 몸을 낮추고 두 칸을 달려옵니다. 햇빛에서는 느려집니다.</p></div>
+      <div class="card"><div class="n">02</div><h3>그늘손</h3><p>햇빛 칸에는 발을 들이지 못합니다. 그늘을 따라 돌아옵니다.</p></div>
+      <div class="card"><div class="n">03</div><h3>햇수호</h3><p>느리지만 두 배로 아픕니다. 햇빛 속의 나는 보지 못합니다.</p></div>
+      <div class="card"><div class="n">04</div><h3>모래티끌</h3><p>한 걸음씩 따라옵니다. 숫자보다 자리가 문제입니다.</p></div>
+      <div class="card"><div class="n">05</div><h3>물항아리</h3><p>길을 막고 섭니다. 부수면 빛가루가 쏟아집니다.</p></div>
+      <div class="card"><div class="n">06</div><h3>종그림자</h3><p>세 턴마다 종을 울려 방 전체를 재촉합니다. 네 층·여덟 층·열두 층.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>한 판을 쌓는 법</h2>
+    <p>층을 오를 때마다 유물 셋 중 하나를 고릅니다. 단단한 심장, 긴 팔, 큰 종, 빛을 더 줍는 햇걸음 — 고른 유물이 다음 층의 판을 바꿉니다.</p>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="햇빛이 드는 층을 오르는 화면">
+      <img src="shot-2.jpg" alt="적의 다음 수가 표시된 화면">
+      <img src="shot-3.jpg" alt="유물을 고르는 화면">
+      <img src="shot-4.jpg" alt="종지기와 마주한 화면">
+    </div>
+  </section>
+
+  <section>
+    <h2>두 번의 빛</h2>
+    <p>쓰러져도 층 입구에서 다시 섭니다. 한 판에 두 번까지, 기다림도 기력도 없습니다. 한 판은 약 6분이라 잃어도 커피 한 잔 시간입니다.</p>
+    <p class="quote">“한 칸 앞을 생각하는 사람을 위한 던전.”<small>— 만든 사람 메모</small></p>
+  </section>
+
+  <section>
+    <h2>조용한 약속</h2>
+    <div class="grid">
+      <div class="card"><div class="n">OFFLINE</div><h3>인터넷 없이</h3><p>게임 전체가 앱 안에 있습니다. 비행기에서도, 데이터를 꺼 둬도 그대로.</p></div>
+      <div class="card"><div class="n">PRIVACY</div><h3>계정 없음</h3><p>로그인도 서버도 없습니다. 진행과 기록은 기기 안에만 남습니다.</p></div>
+      <div class="card"><div class="n">ADS</div><h3>광고의 선</h3><p>입구의 배너, 한 판이 끝난 뒤의 전면, 선택형 보상형 하나. 플레이 중에는 없습니다.</p></div>
+    </div>
+  </section>
+
+  <div class="en" lang="en">
+    <h2 style="font-size:24px">Haetkan — a turn-based dungeon lit by noon</h2>
+    <p>Every step you take, the tower takes one back. Stand in sunlight and the shade cannot touch you while your brass bell refills; ring it and everything beside you freezes for a turn. Twelve floors, three bell keepers, twelve relics — and every creature shows its next move before it happens. One hand, about six minutes a climb, no account and no connection needed.</p>
+  </div>
+
+  <footer>
+    <div class="row">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="licences.html">폰트·라이선스</a>
+      <a href="../">Astrabit의 다른 게임</a>
+    </div>
+    <p>© 2026 Astrabit · 햇칸 / Haetkan · com.astrabit.haetkan</p>
+  </footer>
+</div>
+</body>
+</html>

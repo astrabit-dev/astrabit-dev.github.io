@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폰트·라이선스 · 햇칸 Haetkan</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{--paper:#F7EFDD;--paper2:#E8DCC2;--ink:#2B2622;--ink2:#4E4738;--line:#8F7B55;--jade:#2B6757}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;font-size:15px}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--jade)}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700}
+h1{font-size:34px;margin:26px 0 4px}
+h2{font-size:17px;margin:26px 0 6px;border-top:1px dashed var(--line);padding-top:16px}
+p,li{color:var(--ink2)}
+.meta{font-size:12px;color:var(--ink2)}
+code{background:var(--paper2);padding:1px 5px;border-radius:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="index.html">← 게임으로</a>
+<h1>폰트·라이선스</h1>
+<p class="meta">햇칸 (Haetkan) 1.0.0 · Astrabit · 2026-12-14</p>
+
+<h2>글꼴</h2>
+<ul>
+  <li><b>검은고딕 (Black Han Sans)</b> — 제작 ZESSTYPE, SIL Open Font License 1.1. 앱 임베딩·상업적 이용 허용(<a href="https://noonnu.cc/font_page/106" rel="noopener">눈누 106</a>). 제목·워드마크에 사용.</li>
+  <li><b>SUIT (수트)</b> — 제작 SUNN, SIL Open Font License 1.1. 앱 임베딩·수정·재배포 허용(<a href="https://noonnu.cc/font_page/845" rel="noopener">눈누 845</a>, <a href="https://sun.fo/suit/" rel="noopener">sun.fo/suit</a>). 본문·라벨에 사용.</li>
+  <li>두 글꼴 모두 게임에 쓰인 글자만 남긴 서브셋(WOFF2)으로 앱 안에 포함되어 있습니다. OFL 1.1에 따라 폰트 파일 자체를 판매하지 않습니다.</li>
+</ul>
+
+<h2>그림과 소리</h2>
+<ul>
+  <li>배경·캐릭터·오브젝트·아이콘은 한 장의 기준 장면을 바탕으로 제작한 Astrabit의 자체 그래픽입니다. 외부 이미지·아이콘 팩을 사용하지 않았습니다.</li>
+  <li>효과음은 앱 안에서 Web Audio로 합성합니다. 외부 음원 파일이나 음원 라이브러리를 포함하지 않습니다.</li>
+</ul>
+
+<h2>엔진·라이브러리</h2>
+<ul>
+  <li>게임 본체: HTML + CSS + JavaScript(Canvas 2D, Web Audio) — 외부 프레임워크 없음.</li>
+  <li>Android 껍데기: AndroidX(AppCompat, Core-KTX, Activity-KTX, Fragment-KTX, Lifecycle), Google Play services Ads, Google User Messaging Platform — 각 라이브러리의 Apache 2.0 / Google SDK 약관을 따릅니다.</li>
+</ul>
+
+<h2>오픈소스 고지</h2>
+<p>OFL 1.1 전문은 <a href="https://scripts.sil.org/OFL" rel="noopener">scripts.sil.org/OFL</a>에서 확인할 수 있습니다. 라이선스 관련 문의: <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>.</p>
+
+<div class="en" lang="en" style="margin-top:38px;border-top:3px double var(--line);padding-top:20px">
+<h2 style="border:0;padding-top:0">Licences (English)</h2>
+<p>Display type: <b>Black Han Sans</b> by ZESSTYPE, SIL OFL 1.1. Body type: <b>SUIT</b> by SUNN, SIL OFL 1.1. Both are embedded as subset WOFF2 files containing only the glyphs this build uses; neither font file is sold. All artwork is Astrabit's own, derived from a single master scene; no third-party image packs are used. Sound effects are synthesised at runtime with the Web Audio API — no audio files ship with the app.</p>
+</div>
+</div>
+</body>
+</html>
