@@ -181,6 +181,7 @@
 - One line: shade the repeated digits in each row and column, keep one copy of every number, and never cut the kept cells into two pieces — a Hitori puzzle with 210 boards.
 - Details: digits repeat inside rows and columns, and a shaded cell may not share an edge with another shade while the kept cells must stay one connected piece; 180 campaign stages across six worlds from 5x5 to 9x9 plus 30 daily boards, each re-solved with CP-SAT to prove exactly one answer and checked to fall to deduction alone; three tools (shade one proven cell, keep one cell that can never be shaded, check for touching shades or a doubled number); three stars for no mistakes, no boosters and under par time; 17 awards and four grid themes; fully offline with no account.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.shadegrid
+- Play in browser: https://astrabit-dev.github.io/shade-grid/play/
 - Page: https://astrabit-dev.github.io/shade-grid/
 
 ### Pulse Bridge: Island Logic

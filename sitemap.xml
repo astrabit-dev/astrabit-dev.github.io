@@ -36,6 +36,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/shade-grid/privacy.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/shade-grid/privacy-ko.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/crate-compass/</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
