@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>삑 — 잃어버린 것들의 들판 · Bip</title>
+<meta name="description" content="탐지기로 땅을 훑어 잃어버린 물건을 찾고, 주인에게 돌려주는 조용한 발굴 게임. 운동장, 강변, 뒷산, 바닷가 네 곳의 들판. 인터넷 없이 즐기는 캐주얼 게임.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="삑 — 잃어버린 것들의 들판">
+<meta property="og:description" content="탐지기 하나, 까치 한 마리. 땅속에 잠든 물건을 찾아 주세요.">
+<meta property="og:image" content="https://astrabit-dev.github.io/bip/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--paper:#F7EFDF;--paper2:#EFE2C9;--ink:#2E2A24;--ink2:#5E5546;--muted:#6B6254;--accent:#B4532F;--teal:#2F6B63;--line:#D8C7A6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Gothic A1',system-ui,-apple-system,'Malgun Gothic',sans-serif;line-height:1.7}
+a{color:var(--accent)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.25;margin:0}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:44px 0 30px}
+.hero h1{font-size:clamp(44px,8vw,84px);letter-spacing:-.03em}
+.hero h1 .bang{color:var(--accent)}
+.hero p.lead{font-size:18px;color:var(--ink2);margin:12px 0 20px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--paper2)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--teal)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 rgba(46,42,36,.18);display:block}
+.lead-img{display:flex;gap:12px;align-items:center;margin-top:22px}
+.lead-img img{width:64px;height:64px;border-radius:14px;border:2px solid var(--ink);background:#fff}
+section{padding:40px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(26px,4.4vw,36px);letter-spacing:-.02em}
+h2 + p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--paper2);border:2px solid var(--ink);border-radius:14px;padding:18px;box-shadow:4px 4px 0 rgba(46,42,36,.14)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-family:Georgia,serif;font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(46,42,36,.15)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(22px,3.4vw,30px);line-height:1.45;margin:26px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 50px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line);padding-bottom:1px}
+.en{margin-top:34px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+@media (max-width:760px){
+ .hero{grid-template-columns:1fr;padding-top:26px}
+ .grid,.steps{grid-template-columns:1fr}
+ .gallery img{height:430px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div>
+    <div class="chip"><span class="dot"></span>Google Play 준비 중 · Offline</div>
+    <h1>삑<span class="bang">!</span></h1>
+    <p class="lead">잃어버린 것들의 들판.<br>탐지기 하나, 까치 한 마리. 땅속에 잠든 물건을 찾아 주세요.</p>
+    <div class="lead-img"><img src="icon.png" alt="삑 아이콘"><div><strong>삑 — 잃어버린 것들의 들판</strong><br><span style="font-size:13px;color:var(--muted)">Astrabit · 조용한 발굴 게임</span></div></div>
+  </div>
+  <img class="cover" src="feature.jpg" alt="강변에서 탐지기로 땅을 훑는 화면">
+</header>
+
+<section>
+  <h2>흙 속에 남은 것들</h2>
+  <p>여름 오후의 들판에는 아무도 기억하지 못하는 물건이 잠들어 있습니다. 은 열쇠고리, 옛 동전, 나침반, 조개 목걸이. 삑은 그 물건을 찾아 주는 게임입니다.</p>
+  <div class="grid">
+    <div class="card"><div class="n">01</div><h3>삑, 소리를 따라</h3><p>손가락으로 땅을 문지르면 코일이 따라옵니다. 가까워질수록 삑 소리가 잦아지고 막대가 차오릅니다.</p></div>
+    <div class="card"><div class="n">02</div><h3>파 보면, 사연이</h3><p>60을 넘으면 파기. 흙을 걷어 내면 물건과, 그 물건이 품고 있던 짧은 이야기가 나옵니다.</p></div>
+    <div class="card"><div class="n">03</div><h3>주인에게, 혹은 진열장에</h3><p>돌려주면 고마움이 쌓여요. 고마움으로 장비를 손보고 새 들판을 열어요.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>네 곳의 들판</h2>
+  <p>운동장에서 시작해 강변, 뒷산, 바닷가까지. 들판마다 다른 흙과 빛, 다른 물건이 기다립니다.</p>
+  <div class="gallery">
+    <img src="shot-1.jpg" alt="강변 들판에서 신호를 찾는 화면" loading="lazy">
+    <img src="shot-2.jpg" alt="운동장에서 물건을 파낸 화면" loading="lazy">
+    <img src="shot-4.jpg" alt="마을 지도 화면" loading="lazy">
+    <img src="shot-3.jpg" alt="은반지 카드 화면" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <h2>어떻게 놀아요?</h2>
+  <div class="steps">
+    <div class="step"><b>1. 훑기</b><span>손가락을 대고 땅을 문질러요. 신호가 세지면 막대가 차올라요.</span></div>
+    <div class="step"><b>2. 파기</b><span>60을 넘으면 파기. 흙을 걷어 내면 물건이 나와요.</span></div>
+    <div class="step"><b>3. 돌려주기</b><span>주인에게 돌려주거나 진열장에 두세요. 고마움은 장비가 돼요.</span></div>
+  </div>
+  <p class="quote">“잃어버린 것이 아니라,<br>바다가 돌려준 거예요.”<small>— 바닷가에서, 유리 조각을 찾았을 때</small></p>
+</section>
+
+<section>
+  <h2>조용히, 인터넷 없이</h2>
+  <p>계정도 로그인도 필요 없습니다. 모든 기록은 기기에만 저장되고, 비행기 모드에서도 그대로 즐길 수 있어요. 배너 광고는 없고, 광고는 원할 때 보는 보상형과 가끔의 전면 광고뿐입니다. 소리·진동·움직임 줄이기 설정과 화면 낭독기를 지원합니다.</p>
+</section>
+
+<footer>
+  <div class="row">
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>
+  </div>
+  <div>© 2026 Astrabit. 삑 (Bip) — The Field of Lost Things.</div>
+  <div class="en"><strong>Bip</strong> is a quiet offline game: sweep the ground with a metal detector, dig up what was lost, and return it to its owner. Four fields, sixteen finds, one magpie. No account, no banners, no tracking.</div>
+</footer>
+
+</div>
+</body>
+</html>
