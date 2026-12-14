@@ -236,7 +236,7 @@
 - Status: in review for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/calc-cage/
 
-### Mine Grid: Logic Sweep
+### Mine Grid: Minesweeper Logic
 - Package: com.astrabit.minegrid
 - One line: a minesweeper logic puzzle where every mine can be proven — numbers count the mines around them, twin ×2 tiles count as two, and a number whose mines are all flagged chain-opens its ring.
 - Details: 180 campaign stages across six worlds (6x6 to 10x10) plus 30 daily sweeps, 210 in all; every deduction round was re-checked with CP-SAT so no board ever needs a guess; star ratings per stage (540 in total), 17 awards, four themes, seven-day rewards and daily quests; tools are scan, hint and undo; fully offline.
