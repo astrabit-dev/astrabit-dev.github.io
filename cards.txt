@@ -1,6 +1,7 @@
 haetkan
 arrow-dash
 beacon-grid
+bip
 bolt-pop
 byeoldam
 calc-cage
@@ -24,6 +25,7 @@ pearlrest
 pigeonhole
 prism-tangle
 pulse-bridge
+quadra
 ramp-nine
 ray-bounce
 ring-unlock

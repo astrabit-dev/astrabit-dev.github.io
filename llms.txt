@@ -15,6 +15,20 @@
 
 ## Games
 
+### Haetkan: Sunlit Dungeon RPG
+- Package: com.astrabit.haetkan
+- One line: a turn-based dungeon where every step you take gives the tower one step back — stand in sunlight to refill the brass bell, and the things of the shade cannot step onto a sunlit tile.
+- Details: twelve floors of the noon shrine plus three bell keepers on floors four, eight and twelve; six creature types, every one showing its next move before it happens; one relic chosen from three on each floor (twelve relics), two revives at the floor entrance and about six minutes a climb; one hand, no account, fully offline; a banner at the entrance, an interstitial after a run and one opt-in rewarded video, never during play.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/haetkan/
+
+### Bip: The Field of Lost Things
+- Package: com.astrabit.bip
+- One line: sweep the ground with a metal detector, dig up what was lost and give it back to its owner — a quiet excavation game.
+- Details: four fields (playground, riverside, back hill, beach) and sixteen lost items, each carrying a short story; drag a finger to sweep until the signal passes 60, dig, then return the find or leave it in the display case; gratitude becomes gear and opens new fields; one magpie companion; a banner on the home screen only, an opt-in rewarded video and an occasional interstitial, never out in a field; sound, vibration, reduced motion and screen-reader settings; fully offline.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/bip/
+
 ### Vantage: Skyscraper Logic
 - Package: com.astrabit.vantage
 - One line: read how many towers each side of a block can see, then raise one tower of every height in each row and column until the sightlines match.
