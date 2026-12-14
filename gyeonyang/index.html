@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>겨냥 — 한 손 캐롬 당구 · Gyeonyang</title>
+<meta name="description" content="한 손으로 큐를 당겨 겨누고, 한 번의 샷으로 빨간 두 공을 모두 맞히면 1점. 공이 멈춘 자리에서 이어지는 오프라인 캐롬 당구.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="겨냥 — 한 손 캐롬 당구">
+<meta property="og:description" content="한 손으로 큐를 당겨 겨누고, 한 번의 샷으로 빨간 두 공을 모두 맞히면 1점. 공이 멈춘 자리에서 이어지는 오프라인 캐롬 당구.">
+<meta property="og:image" content="https://astrabit-dev.github.io/gyeonyang/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--paper:#F2E9D8;--paper2:#E7DCC6;--plate:#FBF5E6;--ink:#18211F;--ink2:#45524E;--ink3:#5B6864;--teal:#12645C;--teal-deep:#0B3B36;--coral-ink:#B23A24;--brass:#9C7434;--line:#C9B896}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.7;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--teal-deep)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.18;margin:0;letter-spacing:-.02em}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;gap:34px;align-items:center;padding:46px 0 30px}
+.hero h1{font-size:clamp(64px,12vw,120px);font-weight:900;letter-spacing:-.04em}
+.hero p.lead{font-size:18px;color:var(--ink2);margin:14px 0 18px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--plate)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--teal)}
+.hero img.cover{width:100%;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 rgba(24,33,31,.13);display:block;background:var(--plate)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:13px 20px;font-weight:700;text-decoration:none;border:2px solid var(--teal-deep);background:var(--teal);color:var(--plate)}
+.btn.soon{background:var(--plate);color:var(--ink2);border-color:var(--line)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(26px,4.4vw,36px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--plate);border:2px solid var(--line);border-radius:14px;padding:18px;box-shadow:4px 4px 0 rgba(24,33,31,.08)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--teal);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--line);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(24,33,31,.10)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--plate);border:2px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(22px,3.4vw,30px);line-height:1.45;margin:26px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:34px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(28px,5vw,40px);margin-bottom:6px}
+.doc h2{font-size:19px;margin:32px 0 8px;border-top:1px dashed var(--line);padding-top:16px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--plate);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>스포츠 · 캐롬 당구 · 오프라인</span>
+      <h1>겨냥</h1>
+      <p class="lead">한 손으로 큐를 당겨 겨누고, 한 번의 샷으로 빨간 두 공을 모두 맞히면 1점. 공이 멈춘 자리에서 다음 배치가 시작됩니다.</p>
+      <div class="btnrow">
+        <span class="btn soon">Google Play — 출시 준비 중</span>
+        <a class="btn" href="#how">어떻게 노는지</a>
+      </div>
+      <p style="font-size:13px;color:var(--ink2);margin-top:12px">Android · 인터넷 없이 · 계정 없음 · 한국어 / English</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="크림색 법랑 레일과 청록 펠트의 당구대">
+  </div>
+
+  <section id="how">
+    <h2>세 문장이면 다 배웁니다</h2>
+    <p>설명서 없이 첫 샷에서 규칙이 읽힙니다.</p>
+    <div class="steps">
+      <div class="step"><b>1. 뒤로 당기기</b><span>화면을 당기면 큐가 당겨지고, 손을 떼면 큐공이 반대 방향으로 굴러갑니다.</span></div>
+      <div class="step"><b>2. 두 빨강</b><span>그 한 번의 샷에서 큐공이 빨간 공 두 개를 모두 맞히면 1점입니다.</span></div>
+      <div class="step"><b>3. 이어치기</b><span>성공하면 큐공이 멈춘 자리에서 다음 배치가 시작됩니다. 놓치면 판이 끝납니다.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>위치가 곧 실력</h2>
+    <p>득점해도 테이블은 그대로입니다. 어디에 큐공을 남기느냐가 다음 점의 난이도를 바꿉니다.</p>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>쿠션</h3><p>직선이 막혔을 때 쿠션을 씁니다. 조준선이 첫 반사와 접촉 지점을 미리 보여 줍니다.</p></div>
+      <div class="card"><div class="n">02</div><h3>당점</h3><p>밀어치기와 끌어치기로 접촉 뒤 큐공의 진행을 바꿉니다. 다음 수를 설계하는 도구입니다.</p></div>
+      <div class="card"><div class="n">03</div><h3>팁</h3><p>모은 점이 쌓이면 조준선이 길어지고, 쿠션 예고와 새 큐가 열립니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>한 판을 쌓는 법</h2>
+    <p>점수가 곧 연속 기록입니다. 하루 여덟 샷의 ‘오늘의 한 점’은 모두 같은 배치로 시작합니다.</p>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="조준선과 접촉 지점이 보이는 플레이 화면">
+      <img src="shot-2.jpg" alt="득점 직후 다음 배치가 놓인 화면">
+      <img src="shot-3.jpg" alt="쿠션 반사를 읽는 조준 화면">
+      <img src="shot-4.jpg" alt="점수와 별이 표시된 결과 화면">
+    </div>
+  </section>
+
+  <section>
+    <h2>솔직한 약속</h2>
+    <div class="grid">
+      <div class="card"><div class="n">OFFLINE</div><h3>인터넷 없이</h3><p>게임 전체가 앱 안에 있습니다. 비행기에서도, 데이터를 꺼 둬도 그대로.</p></div>
+      <div class="card"><div class="n">PRIVACY</div><h3>계정 없음</h3><p>로그인도 서버도 없습니다. 기록은 기기 안에만 남습니다.</p></div>
+      <div class="card"><div class="n">ADS</div><h3>광고의 선</h3><p>홈·결과 화면의 배너, 판이 끝난 뒤의 전면, 선택형 보상형 하나. 플레이 중에는 없습니다.</p></div>
+    </div>
+    <p class="quote">“겨누고, 굴리고, 한 점.”<small>— 만든 사람 메모</small></p>
+  </section>
+
+  <div class="en" lang="en">
+    <h2 style="font-size:24px">Gyeonyang — one-hand carom</h2>
+    <p>Pull back on the table to load the cue, release, and the cue ball rolls. Touch both red balls in that single shot and you score; the cue ball stays where it stopped, so the next layout starts from your own position. A miss ends the run. No opponent, no account, no connection — eight daily shots, a two-minute run, and a table drawn in enamel and felt.</p>
+  </div>
+
+  <footer>
+    <div class="row">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="licences.html">폰트·라이선스</a>
+      <a href="../">Astrabit의 다른 게임</a>
+    </div>
+    <p>© 2026 Astrabit · 겨냥 / Gyeonyang · com.astrabit.gyeonyang</p>
+  </footer>
+</div>
+</body>
+</html>
