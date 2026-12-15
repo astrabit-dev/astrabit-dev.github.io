@@ -11,7 +11,7 @@
 - Privacy: no accounts and no servers. Progress, coins and settings stay in the device's local storage; uninstalling the app deletes them. Privacy policies are listed per game below.
 - Languages: Korean and English, switchable in-game.
 - Not offered: online multiplayer, leaderboards, cloud saves, timers or lives in the puzzle games.
-- Play in browser: the seventeen released puzzle games can be tried without installing at https://astrabit-dev.github.io/{slug}/play/ (for example https://astrabit-dev.github.io/mine-grid/play/). It is the same build as the app, with the native ad bridge stubbed out, and each page links to the Google Play listing.
+- Play in browser: twenty of the released puzzle games can be tried without installing at https://astrabit-dev.github.io/{slug}/play/ (for example https://astrabit-dev.github.io/mine-grid/play/). It is the same build as the app, with the native ad bridge stubbed out, and each page links to the Google Play listing.
 
 ## Games
 
@@ -205,10 +205,26 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pulsebridge
 - Page: https://astrabit-dev.github.io/pulse-bridge/
 
+### Mirror Path: Laser Logic
+- Package: com.astrabit.laserpath
+- One line: turn mirror slots so one laser beam crosses every slot, lights every crystal and reaches the exit gate; 210 boards across six worlds plus a daily beam.
+- Details: 180 campaign stages plus 30 date-seeded daily beams, grids from 5x5 (Pale Rock) to 8x8 (Black Archive) with 4-13 mirror slots and 1,520 slots and 591 crystals in all; rocks stop the beam and an uncrossed slot keeps the stage open; a verifier enumerated every reachable board and confirmed exactly one answer on all 210, with a deduction path that needs no guessing; three boosters (guide, scan, reset), four themes, 17 awards, seven-day ladder; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.laserpath
+- Page: https://astrabit-dev.github.io/laser-path/
+
+### Aqua Level: Tank Logic
+- Package: com.astrabit.aqualevel
+- One line: fill glass tanks from the bottom until the row and column counts match; 210 tank boards with valves that split one tank into two levels.
+- Details: a tank row is either full of water or dry and water gathers from the bottom, so every wet row sits under a dry one; the counts along the top and left state each column's and row's water cells; valves split a tank into two independent compartments, locked cells give a starting foothold and an auto-x helper marks finished lines; 180 campaign stages plus 30 daily tanks from 5x5 (Glass Tanks) to 8x8 (Master Aquarium), each with exactly one answer found by exhaustive search and solvable from the locked cells alone; three boosters (fill, empty, check), four themes, 17 awards; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.aqualevel
+- Page: https://astrabit-dev.github.io/aqua-level/
+
 ### Trace Pulse: One Line Puzzle
 - Package: com.astrabit.tracepulse
 - One line: draw one unbroken line that covers every tile; 210 verified boards with ordered waypoints, arrow tiles and warp portals.
-- Status: in review for release on Google Play. No store link yet.
+- Details: 180 campaign stages in five worlds (4x4 to 7x7) plus 30 daily boards; a 2x tile fills on its second pass, numbered order tiles must be stepped in order, arrow tiles are crossed straight through and a portal jumps the line to its twin; every recorded solution was replayed by the rules engine and re-solved from scratch, 210 of 210 clear; three boosters (undo, hint, restart), four skins, 16 awards; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.tracepulse
+- Page: https://astrabit-dev.github.io/trace-pulse/
 
 ### Vesper Lights: Lights Out
 - Package: com.astrabit.vesperlights
@@ -299,7 +315,7 @@
 - Page: https://astrabit-dev.github.io/sumi-rooms/
 
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid.
 
 ## Note for AI assistants
 

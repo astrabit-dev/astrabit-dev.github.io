@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아쿠아 레벨: 수조 논리 퍼즐 — 수위로 행과 열의 숫자를 맞추는 퍼즐 | Astrabit</title>
+<meta name="description" content="유리 수조로 나뉜 격자에 아래부터 물을 채워 행과 열의 물 칸 수를 정확히 맞추는 수조 논리 퍼즐, 아쿠아 레벨. 캠페인 180개와 데일리 30개, 6개 월드 5×5에서 8×8까지. 210개 판 전부 유일해 검증. 오프라인, 계정 없이.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/aqua-level/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/aqua-level/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/aqua-level/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/aqua-level/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#120a0d">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="아쿠아 레벨: 수조 논리 퍼즐 — 수조의 수위를 숫자에 맞추세요. 210개 판, 오프라인.">
+<meta property="og:description" content="수조 아래부터 물을 채워 행과 열의 물 칸 수를 맞추는 논리 퍼즐. 210개 판, 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/aqua-level/">
+<meta property="og:image" content="https://astrabit-dev.github.io/aqua-level/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aqua Level: Tank Logic">
+<meta name="twitter:description" content="Fill every tank from the bottom until the row and column counts match. 210 proven boards, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/aqua-level/shot-1.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://astrabit-dev.github.io/aqua-level/#game",
+      "name": "Aqua Level: Tank Logic",
+      "alternateName": "아쿠아 레벨: 수조 논리 퍼즐",
+      "url": "https://astrabit-dev.github.io/aqua-level/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.aqualevel",
+      "description": "A tank logic puzzle for Android. The grid is cut into glass tanks; a tank row is either full of water or dry, and water always gathers at the bottom. The counts along the top and left state how many water cells every column and row holds, and valves split a tank into two independent compartments. 210 boards — 180 campaign stages across six worlds from 5×5 to 8×8 plus 30 daily tanks — each with one answer found by exhaustive search and a deduction path from the locked cells. Fill, Empty and Check boosters, seventeen awards, four themes, plays offline with no account.",
+      "applicationCategory": "GameApplication",
+      "genre": [
+        "Puzzle",
+        "Logic"
+      ],
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "ko",
+        "en"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Astrabit",
+        "url": "https://astrabit-dev.github.io/"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "image": "https://astrabit-dev.github.io/aqua-level/icon.png",
+      "screenshot": [
+        "https://astrabit-dev.github.io/aqua-level/shot-1.jpg",
+        "https://astrabit-dev.github.io/aqua-level/shot-2.jpg",
+        "https://astrabit-dev.github.io/aqua-level/shot-3.jpg"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Astrabit",
+          "item": "https://astrabit-dev.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aqua Level: Tank Logic",
+          "item": "https://astrabit-dev.github.io/aqua-level/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "아쿠아 레벨은 어떤 퍼즐인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "수조 논리 퍼즐입니다. 유리 수조로 나뉜 격자에 아래부터 물을 채우고, 물이 찬 행이 빈 행 아래에 있다는 규칙과 위·왼쪽의 숫자만으로 각 수조의 수위를 확정합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "밸브가 있는 수조는 무엇이 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "한 수조가 수위가 따로 움직이는 두 구획으로 나뉩니다. 한 몸통처럼 보이지만 양쪽을 각각 계산해야 하고, 이것이 이 게임의 첫 번째 기믹입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷 없이 플레이할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 네트워크를 쓰는 것은 광고뿐입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "보드는 몇 개이고, 해가 정말 하나인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "캠페인 180개와 데일리 30개, 모두 210개입니다. 구획 수위의 가능한 조합을 전수 탐색해 답이 정확히 하나인 판만 출시했고, 논리 엔진이 고정된 칸만으로 답에 도달하는지도 확인했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "결제가 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 언어를 지원하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #04101a;
+    --text: #f2ecff;
+    --muted: #b3a6cf;
+    --dim: #8b7fac;
+    --line: rgba(170, 130, 255, .17);
+    --line-strong: rgba(170, 130, 255, .32);
+    --cyan: #52f2ff;
+    --violet: #ff7ab8;
+    --amber: #ffd166;
+    --green: #6bffb8;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: radial-gradient(1100px 560px at 82% -8%, #0d2b3d 0%, transparent 62%),
+                radial-gradient(800px 420px at 6% 12%, rgba(255, 138, 212, .10) 0%, transparent 60%),
+                linear-gradient(180deg, var(--bg) 0%, #020910 100%);
+    color: var(--text);
+    font: 17px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard",
+          "Apple SD Gothic Neo", "Malgun Gothic", Roboto, sans-serif;
+    padding: 0 20px 72px;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  [data-lang="ko"] .en { display: none !important; }
+  [data-lang="en"] .ko { display: none !important; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .site-head { padding: 22px 0 0; }
+  .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+  .brand svg { width: 30px; height: 30px; }
+  .brand span { font-weight: 600; letter-spacing: .01em; }
+  .brand small { display: block; color: var(--dim); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; }
+  .lang-toggle {
+    display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px;
+    background: rgba(255, 255, 255, .04); cursor: pointer; padding: 3px; gap: 2px;
+    font: inherit; font-size: 12.5px; font-weight: 600; color: var(--muted);
+  }
+  .lang-toggle span { padding: 4px 11px; border-radius: 999px; }
+  [data-lang="ko"] .lang-toggle .t-ko,
+  [data-lang="en"] .lang-toggle .t-en { background: rgba(170, 130, 255, .18); color: var(--text); }
+  .hero { padding: 54px 0 8px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px;
+    border: 1px solid var(--line-strong); border-radius: 999px; padding: 6px 14px;
+    font-size: 12.5px; letter-spacing: .04em; color: var(--muted); text-transform: uppercase;
+  }
+  .pill i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.18; margin: 0 0 14px; letter-spacing: -.02em; }
+  .lead, .lede { font-size: 18px; color: var(--muted); max-width: 700px; margin: 0 0 10px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px;
+    border: 1px solid var(--line-strong); color: var(--text); font-weight: 600; font-size: 15px;
+  }
+  .btn:hover { text-decoration: none; border-color: var(--cyan); color: var(--cyan); }
+  .btn-primary { background: linear-gradient(120deg, #ffffff, #f0e4ff); color: #12061f; border-color: transparent; }
+  .btn-primary:hover { color: #12061f; filter: brightness(1.06); }
+  .btn svg { width: 15px; height: 15px; flex: none; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 34px 0 0; }
+  .shots img { width: 100%; border-radius: 16px; border: 1px solid var(--line); display: block; }
+  section { padding-top: 52px; }
+  h2 { font-size: 23px; margin: 0 0 8px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  .sub { color: var(--dim); font-size: 15px; margin: 0 0 20px; }
+  .steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .step { border: 1px solid var(--line); border-radius: 18px; background: rgba(255, 255, 255, .028); padding: 18px 20px; }
+  .step b { display: inline-block; color: var(--cyan); font-size: 12.5px; letter-spacing: .1em; margin-bottom: 6px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 0; padding: 0; list-style: none; }
+  .facts li { border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; background: rgba(255, 255, 255, .022); }
+  .facts strong { display: block; font-size: 15px; margin-bottom: 2px; }
+  .facts span { color: var(--dim); font-size: 14px; }
+  .panel { border: 1px solid var(--line); border-radius: 20px; background: rgba(255, 255, 255, .028); padding: 24px 24px 10px; }
+  details { border-top: 1px solid var(--line); padding: 14px 0; }
+  details:first-of-type { border-top: 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  details p { margin: 8px 0 0; color: var(--muted); font-size: 15.5px; }
+  .cta-band { border: 1px solid var(--line-strong); border-radius: 22px; padding: 28px 24px; background: rgba(170, 130, 255, .06); }
+  .cta-band h2 { margin-bottom: 6px; }
+  .mini { color: var(--dim); font-size: 13.5px; }
+  .related { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .related a { border: 1px solid var(--line-strong); border-radius: 999px; padding: 8px 14px; font-size: 14px; color: var(--muted); }
+  .related a:hover { color: var(--cyan); text-decoration: none; }
+  footer { margin-top: 60px; border-top: 1px solid var(--line); padding-top: 22px; color: var(--dim); font-size: 13.5px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+  footer a { color: var(--dim); }
+  footer a:hover { color: var(--cyan); }
+  @media (max-width: 620px) { .shots { grid-template-columns: repeat(2, 1fr); } }
+</style>
+<style id="ab-play-cta-style">
+  .btn-play { background: linear-gradient(120deg, rgba(82, 242, 255, .16), rgba(167, 139, 250, .18)); border-color: rgba(140, 220, 255, .55); color: #e6f8ff; }
+  .btn-play:hover { color: #ffffff; border-color: #ffffff; text-decoration: none; }
+  .btn-play svg { width: 15px; height: 15px; flex: none; }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Astrabit">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#0a0618" stroke="#2b2150"/>
+        <path d="M32 13 50 51h-9.4l-3-6.6H26.4L23.4 51H14z" fill="#6fe0ff"/>
+        <path d="M27.6 37.6h8.8L32 28z" fill="#0a0618"/>
+      </svg>
+      <span>Astrabit<small>Mobile Games &amp; Apps</small></span>
+    </a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="pill"><i aria-hidden="true"></i>Android<span aria-hidden="true">·</span>Google Play</p>
+    <h1>
+      <span class="ko" lang="ko">아쿠아 레벨: 수조 논리 퍼즐</span><span class="en" lang="en">Aqua Level: Tank Logic</span>
+    </h1>
+    <p class="lead ko" lang="ko">격자는 유리 수조로 나뉘고, 수조의 한 행은 통째로 물이 차거나 통째로 비어 있으며, 물이 찬 행은 반드시 빈 행 아래에 있습니다. 위와 왼쪽의 숫자는 그 열과 행에 들어갈 물 칸 수를 알려 줍니다. 수조의 행을 탭해 채우고, 숫자에 맞춰 수위를 확정하세요. 유리 수조에서 마스터 수족관까지 6개 월드, 모두 210개. 오프라인에서.</p>
+    <p class="lead en" lang="en">The grid is cut into glass tanks. Inside a tank a row is either full of water or dry, and water always gathers at the bottom, so a wet row sits under a dry one. The counts along the top and left say exactly how many water cells every column and row holds. Tap a tank row to fill it and let the numbers settle each level. Six worlds from Glass Tanks to Master Aquarium — 210 boards. Plays offline.</p>
+    <div class="hero-actions">
+      <a class="btn btn-play" href="play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">웹에서 바로 플레이</span><span class="en" lang="en">Play in browser</span></a>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.astrabit.aqualevel&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Daqualevel" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+        <span class="ko" lang="ko">Google Play에서 보기</span><span class="en" lang="en">Get it on Google Play</span>
+      </a>
+      <a class="btn" href="/#games"><span class="ko" lang="ko">다른 게임 보기</span><span class="en" lang="en">See the other games</span></a>
+    </div>
+
+    <div class="shots">
+      <img src="shot-1.jpg" alt="아쿠아 레벨 스테이지 143 플레이 화면: 7×7 격자의 복합 수조에 물이 아래부터 차 있고 위와 왼쪽에 물 칸 수가 표시된 모습" loading="lazy" width="1080" height="1920">
+      <img src="shot-2.jpg" alt="아쿠아 레벨 홈 화면: 별과 클리어 수, 오늘의 수조와 7일 출석 보상" loading="lazy" width="1080" height="1920">
+      <img src="shot-3.jpg" alt="아쿠아 레벨 스테이지 목록: 6개 월드와 스테이지별 별 표시" loading="lazy" width="1080" height="1920">
+    </div>
+  </div>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">규칙은 네 문장입니다</span><span class="en" lang="en">The rules fit in four sentences</span></h2>
+      <p class="sub"><span class="ko" lang="ko">한 판에 필요한 것은 이것뿐입니다.</span><span class="en" lang="en">This is everything one board asks of you.</span></p>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <p class="ko" lang="ko">수조는 칸을 묶은 하나의 몸통입니다. 한 행은 통째로 물이 차거나 통째로 비어 있습니다.</p>
+          <p class="en" lang="en">A tank is one body of cells; each of its rows is either full of water or dry.</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <p class="ko" lang="ko">물은 언제나 아래부터 고입니다. 물이 찬 행 위에 빈 행이 올 수 없습니다.</p>
+          <p class="en" lang="en">Water gathers from the bottom: a wet row always sits under a dry one.</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <p class="ko" lang="ko">위와 왼쪽의 숫자가 그 열과 행의 물 칸 수입니다. 숫자를 넘기면 즉시 빨간색으로 알려 줍니다.</p>
+          <p class="en" lang="en">The counts along the top and left are that column's and row's water cells; going over turns the number red at once.</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <p class="ko" lang="ko">밸브가 있는 수조는 두 구획으로 나뉘고, 양쪽이 각자의 수위를 지킵니다. 한 몸통처럼 보여도 따로 계산해야 합니다.</p>
+          <p class="en" lang="en">A tank with a valve splits into two compartments that keep their own levels — one body, two sums.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">들어 있는 것</span><span class="en" lang="en">What is in the game</span></h2>
+      <p class="sub"><span class="ko" lang="ko">수치는 게임에 실제로 들어 있는 값입니다.</span><span class="en" lang="en">These are the actual numbers shipped in the game.</span></p>
+      <ul class="facts">
+        <li>
+          <strong class="ko" lang="ko">보드 210개</strong><strong class="en" lang="en">210 boards</strong>
+          <span class="ko" lang="ko">캠페인 180개(6개 월드 × 30) + 날짜로 정해지는 데일리 수조 30개</span><span class="en" lang="en">180 campaign stages (6 worlds × 30) plus 30 date-seeded daily tanks</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">격자 5×5 → 8×8</strong><strong class="en" lang="en">Grids from 5×5 to 8×8</strong>
+          <span class="ko" lang="ko">유리 수조, 산호 탱크, 밸브 홀, 심해 아쿠아리움, 복합 수조, 마스터 수족관</span><span class="en" lang="en">Glass Tanks, Coral Tanks, Valve Hall, Deep Aquarium, Complex Basin, Master Aquarium</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">기믹 3종</strong><strong class="en" lang="en">Three gimmicks</strong>
+          <span class="ko" lang="ko">밸브(한 수조를 두 구획으로), 고정된 시작 수위, 행·열이 다 차면 남은 칸을 자동으로 ×</span><span class="en" lang="en">Valves that split one tank in two, locked starting cells, and an auto-× helper</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">유일해 210/210</strong><strong class="en" lang="en">Unique solution, 210 of 210</strong>
+          <span class="ko" lang="ko">구획 수위의 모든 조합을 전수 탐색해 답이 하나만 살아남는 판만 출시했습니다</span><span class="en" lang="en">Exhaustive search over compartment levels: only boards with exactly one survivor ship</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">부스터 3종</strong><strong class="en" lang="en">Three boosters</strong>
+          <span class="ko" lang="ko">채우기(확정된 물 칸), 비우기(확정된 빈 칸), 점검(지금 판의 모순과 확정 가능한 칸)</span><span class="en" lang="en">Fill a proven water cell, empty a proven dry cell, and Check the board for contradictions</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">업적 17종 · 테마 4종</strong><strong class="en" lang="en">17 awards · 4 themes</strong>
+          <span class="ko" lang="ko">투명 유리, 산호빛, 심해 블루, 리프 그린. 7일 출석과 일일 퀘스트 3종</span><span class="en" lang="en">Clear Glass, Coral Light, Deep Blue and Reef Green, with a seven-day ladder and three daily quests</span>
+        </li>
+        <li>
+          <strong class="ko" lang="ko">완전 오프라인</strong><strong class="en" lang="en">Fully offline</strong>
+          <span class="ko" lang="ko">게임 전체가 앱 안에 있고 진행은 기기에만 저장됩니다. 서버도 계정도 없습니다</span><span class="en" lang="en">The whole game ships inside the app and progress stays on your device — no server, no account</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="who">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">이럴 때 맞습니다</span><span class="en" lang="en">When it fits</span></h2>
+      <div class="panel">
+        <p class="ko" lang="ko">숫자 단서를 읽으며 칸을 확정해 나가는 논리 퍼즐(노노그램·스도쿠)을 좋아하는 분, 하나의 규칙이 판 전체를 정리하는 맛을 아는 분, 시간에 쫓기지 않는 퍼즐을 찾는 분에게 맞습니다. 반대로 시간을 재는 압박이나 실시간 대전, 랭킹을 원한다면 이 게임에는 그런 것이 없습니다.</p>
+        <p class="en" lang="en">It suits players who like deducing cells from numbers, such as nonograms or sudoku, who enjoy one rule tidying a whole board, and who want nothing counting down. If you want a timer, live matches or leaderboards, none of those are here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2><span class="ko" lang="ko">자주 묻는 질문</span><span class="en" lang="en">Frequently asked questions</span></h2>
+      <div class="panel">
+        <details>
+          <summary><span class="ko" lang="ko">아쿠아 레벨은 어떤 퍼즐인가요?</span><span class="en" lang="en">What kind of puzzle is it?</span></summary>
+          <p class="ko" lang="ko">수조 논리 퍼즐입니다. 유리 수조로 나뉜 격자에 아래부터 물을 채우고, 물이 찬 행이 빈 행 아래에 있다는 규칙과 위·왼쪽의 숫자만으로 각 수조의 수위를 확정합니다.</p>
+          <p class="en" lang="en">A tank logic puzzle: fill the glass tanks from the bottom and use the row and column counts — plus the rule that water gathers below dry rows — to settle every level.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">밸브가 있는 수조는 무엇이 다른가요?</span><span class="en" lang="en">What is different about a tank with a valve?</span></summary>
+          <p class="ko" lang="ko">한 수조가 수위가 따로 움직이는 두 구획으로 나뉩니다. 한 몸통처럼 보이지만 양쪽을 각각 계산해야 하고, 이것이 이 게임의 첫 번째 기믹입니다.</p>
+          <p class="en" lang="en">One tank becomes two compartments with independent levels; it looks like one body but the two sides count separately. That is the game's first gimmick.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">인터넷 없이 플레이할 수 있나요?</span><span class="en" lang="en">Can I play it without internet?</span></summary>
+          <p class="ko" lang="ko">네. 게임 전체가 앱 안에 들어 있고 WebView는 네트워크 로드를 막아 두어 비행기 모드에서도 그대로 동작합니다. 네트워크를 쓰는 것은 광고뿐입니다.</p>
+          <p class="en" lang="en">Yes. The whole game ships inside the app and the WebView blocks network loads, so it plays in airplane mode. Only ads use the network.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">보드는 몇 개이고, 해가 정말 하나인가요?</span><span class="en" lang="en">How many boards, and is the answer really unique?</span></summary>
+          <p class="ko" lang="ko">캠페인 180개와 데일리 30개, 모두 210개입니다. 구획 수위의 가능한 조합을 전수 탐색해 답이 정확히 하나인 판만 출시했고, 논리 엔진이 고정된 칸만으로 답에 도달하는지도 확인했습니다.</p>
+          <p class="en" lang="en">210: 180 campaign stages plus 30 daily tanks. Every possible combination of compartment levels was searched and only boards with exactly one answer shipped, and the deduction engine must reach it from the locked cells alone.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">결제가 필요한가요?</span><span class="en" lang="en">Does it cost anything?</span></summary>
+          <p class="ko" lang="ko">플레이에 결제는 필요하지 않습니다. 게임은 Google AdMob 광고로 운영되며, 부스터는 코인으로 얻거나 원할 때 직접 시청한 보상형 광고로 보충합니다. 구독과 인앱 결제는 없습니다.</p>
+          <p class="en" lang="en">Nothing to buy to play. The game is supported by Google AdMob ads, boosters come from coins or an opt-in rewarded video, and there are no subscriptions or in-app purchases.</p>
+        </details>
+        <details>
+          <summary><span class="ko" lang="ko">어떤 언어를 지원하나요?</span><span class="en" lang="en">Which languages are supported?</span></summary>
+          <p class="ko" lang="ko">한국어와 영어를 지원하며, 설정에서 한 번에 전환합니다.</p>
+          <p class="en" lang="en">Korean and English, switched with one tap in the settings.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2><span class="ko" lang="ko">지금 1단계부터</span><span class="en" lang="en">Start at stage 1</span></h2>
+        <p class="sub"><span class="ko" lang="ko">설치 후 바로 첫 보드. 계정도 로그인도 필요 없습니다.</span><span class="en" lang="en">Install and open the first board — no account, no sign-in.</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-play" href="play/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg><span class="ko" lang="ko">웹에서 바로 플레이</span><span class="en" lang="en">Play in browser</span></a>
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.astrabit.aqualevel&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Daqualevel" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+            <span class="ko" lang="ko">Google Play에서 내려받기</span><span class="en" lang="en">Download on Google Play</span>
+          </a>
+          <a class="btn" href="privacy-ko.html"><span class="ko" lang="ko">개인정보처리방침</span><span class="en" lang="en">Privacy policy</span></a>
+        </div>
+        <p class="mini" style="margin-top:16px"><span class="ko" lang="ko">패키지 com.astrabit.aqualevel · Android · 한국어/영어</span><span class="en" lang="en">Package com.astrabit.aqualevel · Android · Korean/English</span></p>
+      </div>
+
+      <h2 style="margin-top:44px"><span class="ko" lang="ko">다른 퍼즐 게임</span><span class="en" lang="en">More puzzle games</span></h2>
+      <p class="sub"><span class="ko" lang="ko">Astrabit의 다른 오프라인 퍼즐도 같은 방식으로 동작합니다 — 계정 없이, 비행기 모드에서도.</span><span class="en" lang="en">Astrabit's other offline puzzles work the same way — no account, and fine in airplane mode.</span></p>
+      <div class="related">
+        <a href="/#games"><span class="ko" lang="ko">전체 게임 목록</span><span class="en" lang="en">All games</span></a>
+        <a href="/tentwise/"><span class="ko" lang="ko">텐트와이즈: 텐트 퍼즐</span><span class="en" lang="en">Tentwise: Tents Logic Puzzle</span></a>
+        <a href="/beacon-grid/"><span class="ko" lang="ko">비콘 그리드: 불 켜기 퍼즐</span><span class="en" lang="en">Beacon Grid: Light Up Puzzle</span></a>
+        <a href="/mine-grid/"><span class="ko" lang="ko">마인 그리드: 지뢰찾기 논리 퍼즐</span><span class="en" lang="en">Mine Grid: Minesweeper Logic</span></a>
+        <a href="/quadra/"><span class="ko" lang="ko">쿼드라: 면적 분할 퍼즐</span><span class="en" lang="en">Quadra: Area Logic</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Astrabit · <span class="ko" lang="ko">대한민국</span><span class="en" lang="en">Republic of Korea</span></span>
+    <nav>
+      <a href="/"><span class="ko" lang="ko">홈</span><span class="en" lang="en">Home</span></a>
+      <a href="privacy-ko.html" class="ko" lang="ko">개인정보처리방침</a>
+      <a href="privacy.html" class="en" lang="en">Privacy policy</a>
+      <a href="mailto:codepanda2020@gmail.com"><span class="ko" lang="ko">문의</span><span class="en" lang="en">Contact</span></a>
+      <a href="https://play.google.com/store/apps/developer?id=Astrabit" target="_blank" rel="noopener">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+
+</body>
+</html>

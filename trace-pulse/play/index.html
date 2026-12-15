@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#050914" />
+<title>Trace Pulse: One Line Puzzle</title>
+<link rel="stylesheet" href="css/fonts.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="brand-text" data-i18n="app_title">Trace Pulse</span>
+    </div>
+    <div class="chip coin-chip"><span class="dot"></span><span id="coin-count">0</span></div>
+  </header>
+
+  <main id="screens">
+    <section id="screen-home" class="screen active">
+      <div class="hero">
+        <div class="emblem" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h1 data-i18n="app_title">Trace Pulse</h1>
+        <p class="subtitle" data-i18n="app_subtitle">One Line Puzzle</p>
+        <p class="tagline" data-i18n="tagline">One finger, one line, every tile.</p>
+        <button class="btn primary big" data-action="play" data-i18n="continue">Continue</button>
+
+        <div class="home-stats">
+          <div class="stat"><b id="home-stars">0/540</b><span data-i18n="stars">Stars</span></div>
+          <div class="stat"><b id="home-cleared">0/180</b><span data-i18n="cleared_label">Cleared</span></div>
+          <div class="stat"><b id="home-streak">0</b><span data-i18n="streak">Streak</span></div>
+        </div>
+
+        <button class="card daily-card" data-action="daily">
+          <span class="daily-label" data-i18n="daily">Daily</span>
+          <span class="daily-title" data-i18n="daily_title">Daily Pulse</span>
+          <span class="daily-body" id="daily-state" data-i18n="daily_body">A fresh line every day.</span>
+        </button>
+
+        <button class="card attend-card" data-action="attend-open">
+          <span class="attend-title" data-i18n="attendance">7-day rewards</span>
+          <span class="attend-badge" id="attend-badge">Day 1</span>
+        </button>
+
+        <div class="card quests-card">
+          <h3 data-i18n="quests">Daily quests</h3>
+          <div id="quest-list" class="quest-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-levels" class="screen">
+      <div class="world-tabs" id="world-tabs"></div>
+      <div class="world-head">
+        <h2 id="world-title">World 1</h2>
+        <span id="world-stars" class="muted">0/108</span>
+      </div>
+      <div class="stage-grid" id="stage-grid"></div>
+    </section>
+
+    <section id="screen-shop" class="screen">
+      <h2 data-i18n="skins">Skins</h2>
+      <p class="muted" data-i18n="skins_body">Change the light of your line.</p>
+      <div class="shop-grid" id="shop-grid"></div>
+    </section>
+
+    <section id="screen-awards" class="screen">
+      <h2 data-i18n="awards_title">Awards</h2>
+      <p id="awards-progress" class="muted"></p>
+      <div class="award-list" id="award-list"></div>
+    </section>
+
+    <section id="screen-settings" class="screen">
+      <h2 data-i18n="settings">Settings</h2>
+      <div class="setting-row">
+        <span data-i18n="settings_language">Language</span>
+        <div class="seg">
+          <button class="btn small" data-action="lang" data-id="en">EN</button>
+          <button class="btn small" data-action="lang" data-id="ko">한국어</button>
+        </div>
+      </div>
+      <div class="setting-row"><span data-i18n="settings_sound">Sound effects</span>
+        <button class="btn small toggle" data-action="toggle" data-id="sound">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_music">Ambient music</span>
+        <button class="btn small toggle" data-action="toggle" data-id="music">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_vibration">Vibration</span>
+        <button class="btn small toggle" data-action="toggle" data-id="vibe">On</button></div>
+      <div class="setting-row"><span data-i18n="settings_privacy">Privacy options</span>
+        <button class="btn small" data-action="privacy-options">›</button></div>
+      <div class="setting-row"><span data-i18n="settings_privacy_policy">Privacy policy</span>
+        <button class="btn small" data-action="privacy-policy">›</button></div>
+      <div class="setting-row"><span data-i18n="settings_reset">Reset progress</span>
+        <button class="btn small danger" data-action="reset-progress">↺</button></div>
+      <p class="muted center"><button class="btn tiny ghost" data-action="tutorial" data-i18n="tutorial_title">How to play</button></p>
+      <p id="version-line" class="muted center"></p>
+      <p class="muted center">com.astrabit.tracepulse · codepanda2020@gmail.com</p>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="game-top">
+        <button class="btn small round" data-action="leave" aria-label="Back">‹</button>
+        <div class="game-heading">
+          <span id="game-title">Stage 1</span>
+          <span id="game-world" class="muted">First Light</span>
+        </div>
+        <div class="hud">
+          <span id="hud-tiles" class="moves">0/0</span>
+          <span id="hud-combo" class="combo"></span>
+        </div>
+      </div>
+      <div class="meta-line">
+        <span id="hud-rule">START → every tile</span>
+        <span id="hud-time">0s</span>
+        <span id="stage-chip" class="muted"></span>
+      </div>
+      <div class="board-wrap" id="board-wrap">
+        <canvas id="board"></canvas>
+        <div id="hint-banner" class="hint-banner"></div>
+      </div>
+      <div class="boosters">
+        <button class="booster" data-action="booster" data-id="undo">
+          <span class="glyph">↺</span><span class="label" data-i18n="undo">Undo</span><span class="badge">0</span>
+        </button>
+        <button class="booster" data-action="booster" data-id="hint">
+          <span class="glyph">★</span><span class="label" data-i18n="hint">Hint</span><span class="badge">0</span>
+        </button>
+        <button class="booster" data-action="booster" data-id="restart">
+          <span class="glyph">◇</span><span class="label" data-i18n="restart">Restart</span><span class="badge">0</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button data-action="home" class="on"><span>●</span><small data-i18n="home">Home</small></button>
+    <button data-action="levels"><span>◆</span><small data-i18n="levels">Stages</small></button>
+    <button data-action="shop"><span>◇</span><small data-i18n="skins">Skins</small></button>
+    <button data-action="awards"><span>★</span><small data-i18n="awards">Awards</small></button>
+    <button data-action="settings"><span>❖</span><small data-i18n="settings">Settings</small></button>
+  </nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast"></div>
+
+<script src="js/data/stages.js"></script>
+<script src="js/data/i18n.js"></script>
+<script src="js/core/store.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/bridge.js"></script>
+<script src="js/game/rules.js"></script>
+<script src="js/game/render.js"></script>
+<script src="js/game/game.js"></script>
+<script src="js/ui/app.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

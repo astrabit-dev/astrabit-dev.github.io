@@ -279,6 +279,20 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#shadegrid"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#laserpath"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#aqualevel"
+          }
         }
       ]
     },
@@ -896,9 +910,18 @@
         "en",
         "ko"
       ],
-      "description": "Draw one unbroken line across every tile. 210 verified boards with ordered waypoints, arrow tiles and warp portals. Fully offline, no account needed. In review for release on Google Play.",
+      "description": "Draw one unbroken line across every tile: 2x tiles that fill on the second pass, numbered order tiles, arrow tiles and warp portals. 210 boards — 180 campaign stages across five worlds from 4x4 to 7x7 plus 30 daily boards — every solution replayed and re-solved. Fully offline, no account needed.",
       "publisher": {
         "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.tracepulse",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.tracepulse",
+      "sameAs": "https://astrabit-dev.github.io/trace-pulse/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
       }
     },
     {
@@ -1049,6 +1072,58 @@
         "@id": "https://astrabit-dev.github.io/#organization"
       },
       "sameAs": "https://astrabit-dev.github.io/shade-grid/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#laserpath",
+      "name": "Mirror Path: Laser Logic",
+      "alternateName": "미러 패스: 레이저 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.laserpath",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.laserpath",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Turn mirror slots so one laser beam crosses every slot, lights every crystal and reaches the exit gate. 210 boards — 180 campaign stages across six worlds from 5x5 to 8x8 plus 30 daily beams — each with exactly one proven answer and a deduction path that needs no guessing. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/laser-path/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#aqualevel",
+      "name": "Aqua Level: Tank Logic",
+      "alternateName": "아쿠아 레벨: 수조 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.aqualevel",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.aqualevel",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "Fill glass tanks from the bottom until the row and column counts match. Valves split one tank into two independent levels. 210 boards — 180 campaign stages across six worlds from 5x5 to 8x8 plus 30 daily tanks — each with exactly one answer found by exhaustive search. Fully offline, no account needed.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/aqua-level/"
     }
   ]
 }</script>
@@ -1238,6 +1313,8 @@
   .card[data-game="bip"] { --glow: rgba(201, 154, 46, .22); --edge: rgba(181, 83, 47, .55); }
   .card[data-game="haetkan"] { --glow: rgba(150, 205, 190, .22); --edge: rgba(43, 103, 87, .6); }
   .card[data-game="gyeonyang"] { --glow: rgba(23, 112, 106, .24); --edge: rgba(18, 100, 92, .6); }
+  .card[data-game="laser-path"] { --glow: rgba(170, 120, 255, .22); --edge: rgba(150, 110, 255, .55); }
+  .card[data-game="aqua-level"] { --glow: rgba(90, 200, 255, .22); --edge: rgba(80, 180, 255, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -1361,8 +1438,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른두 편을 Google Play에서 내려받을 수 있고, 열한 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty-two are on Google Play today; eleven more are on the way.</p>
+        <p class="ko" lang="ko">서른다섯 편을 Google Play에서 내려받을 수 있고, 열 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-five are on Google Play today; ten more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1404,6 +1481,91 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.gyeonyang</p>
+        </article>
+
+        <article class="card" data-game="laser-path">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="mp-grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#c9a6ff"/><stop offset="1" stop-color="#7f9bff"/>
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0b0722"/>
+              <path d="M9 34h12l12-20h6" fill="none" stroke="url(#mp-grad)" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M20 33 32 15" fill="none" stroke="#e8dcff" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="9" cy="34" r="3" fill="#8ff0ff"/>
+              <circle cx="38" cy="14" r="3.2" fill="#ffd166"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">미러 패스: 레이저 논리 퍼즐</span><span class="en" lang="en">Mirror Path: Laser Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">거울을 돌려 레이저 빔의 길을 만들고, 모든 수정을 밝히는 반사 퍼즐.</p>
+          <p class="tagline en" lang="en">Turn the mirrors, route the beam, and light every crystal.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 보드 · 매일 새 빔</li>
+            <li class="en" lang="en">210 boards · daily beam</li>
+            <li class="ko" lang="ko">6개 월드 5×5 → 8×8</li>
+            <li class="en" lang="en">Six worlds, 5×5 to 8×8</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.laserpath" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="laser-path/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="laser-path/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="laser-path/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.laserpath</p>
+        </article>
+
+        <article class="card" data-game="aqua-level">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <defs>
+                <linearGradient id="aq-grad" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#2f8bff"/><stop offset="1" stop-color="#7fe6ff"/>
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0a0f1e"/>
+              <rect x="9" y="11" width="13" height="26" rx="3" fill="none" stroke="#9fd8ff" stroke-width="1.8"/>
+              <rect x="26" y="11" width="13" height="26" rx="3" fill="none" stroke="#9fd8ff" stroke-width="1.8"/>
+              <path d="M9 24h13v10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3z" fill="url(#aq-grad)"/>
+              <path d="M26 29h13v5a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3z" fill="url(#aq-grad)"/>
+              <path d="M22 12v24" stroke="#ffb066" stroke-width="1.4" stroke-dasharray="3 3"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">아쿠아 레벨: 수조 논리 퍼즐</span><span class="en" lang="en">Aqua Level: Tank Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">수조 아래부터 물을 채워 행과 열의 숫자를 맞추는 수위 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Fill each tank from the bottom until every count matches.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 보드 · 매일 새 수조</li>
+            <li class="en" lang="en">210 boards · daily tank</li>
+            <li class="ko" lang="ko">밸브·고정 수위 기믹</li>
+            <li class="en" lang="en">Valves and locked levels</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.aqualevel" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="aqua-level/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="aqua-level/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="aqua-level/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.aqualevel</p>
         </article>
 
         <article class="card" data-game="haetkan">
@@ -2714,11 +2876,12 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.tracepulse" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
+              <a href="trace-pulse/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="trace-pulse/privacy-ko.html" lang="ko">개인정보처리방침</a>
               <a href="trace-pulse/privacy.html" lang="en">Privacy Policy</a>
             </div>
