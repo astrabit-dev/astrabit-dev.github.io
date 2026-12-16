@@ -905,4 +905,14 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/paengpaeng/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/paengpaeng/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>

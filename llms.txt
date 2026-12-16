@@ -339,6 +339,13 @@
 
 - Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop.
 
+### Paengpaeng: A Walk on the Wire
+- Package: com.astrabit.paengpaeng
+- One line: a one-thumb tightrope arcade — drag left or right to keep a long balancing pole level on a festive wire, read the bunting for incoming gusts, and step across to the far platform.
+- Details: twelve ropes with their own length and wind, twelve poles unlocked by stars, three stars for a steady average balance; a net catches every fall and explains why in one line; offline with no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/paengpaeng/
+
 ## Site
 
 - Home and game list: https://astrabit-dev.github.io/
