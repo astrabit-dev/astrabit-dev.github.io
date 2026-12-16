@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>팽팽 — 외줄 위의 한 걸음 · Paengpaeng</title>
+<meta name="description" content="축제 위 하늘 높이 친 외줄에서 긴 장대의 균형을 잡고 돌풍을 버텨 건너편까지 걷는 오프라인 아케이드. 열두 개의 줄, 열두 개의 장대, 계정 없음.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="팽팽 — 외줄 위의 한 걸음">
+<meta property="og:description" content="축제 위 하늘 높이 친 외줄에서 긴 장대의 균형을 잡고 돌풍을 버텨 건너편까지 걷는 오프라인 아케이드. 열두 개의 줄, 열두 개의 장대, 계정 없음.">
+<meta property="og:image" content="https://astrabit-dev.github.io/paengpaeng/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--sky:#C9B3DE;--sky-l:#E2D4F0;--panel:#FBF1E3;--panel2:#EBDCC8;--ink:#2B1E3A;--ink2:#53406B;--ink3:#4E3A68;--plum:#6A3F8C;--plum-d:#452466;--lime:#C9DA6C;--coral:#DC5E48;--line:#8E7AA6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sky-l);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--plum-d)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,104px);line-height:1;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--panel)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:18px;display:block;box-shadow:8px 8px 0 rgba(43,30,58,.16)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--panel);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--plum-d);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,30,58,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--panel);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:1px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--panel);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--panel)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>외줄타기 · 평형 아케이드 · 오프라인</span>
+      <h1>팽팽</h1>
+      <p class="lead">축제가 열린 광장 위, 하늘 높이 친 외줄 위를 걷습니다. 좌우로 끌어 긴 장대의 무게를 맞추고, 깃발이 흔들리면 오는 돌풍을 버티고 건너편 발판까지 갑니다.</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 한 판 10~20초 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="팽팽 홈 화면: 파스텔 저녁 하늘과 줄무늬 천막 위, 외줄을 걷는 사람">
+  </div>
+
+  <section>
+    <h2>손끝 하나로 중심을 잡는 외줄타기</h2>
+    <p>화면을 누른 지점이 중심입니다. 손가락을 좌우로 옮기면 긴 장대가 그쪽으로 기웁니다. 손을 떼면 장대는 기운 쪽으로 더 넘어가니, 계속 움직여 무게를 되돌려야 합니다.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>끌기</h3><p>손가락이 간 방향으로 장대가 기웁니다. 조금씩, 자주 되돌리는 것이 균형의 전부입니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>돌풍</h3><p>깃발이 거세게 흔들리면 1초 안에 돌풍이 옵니다. 화살표가 방향을 알려 주니 미리 무게를 옮기세요.</p></div>
+      <div class="card"><span class="n">03</span><h3>걸음</h3><p>걸음마다 장대가 살짝 흔들립니다. 많이 기울수록 느려지고, 바르게 서 있을수록 빨리 건너갑니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="팽팽 플레이 화면: 외줄 위를 장대를 들고 걷는 사람과 균형 게이지">
+      <img src="shot-2.jpg" alt="팽팽 결과 슬립: 별 세 개와 평균 균형">
+      <img src="shot-3.jpg" alt="팽팽 줄 목록: 열두 개의 외줄">
+      <img src="shot-4.jpg" alt="팽팽 떨어짐 결과: 그물에 잡혔다는 안내와 이어 걷기">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 개의 외줄, 열두 개의 장대</h2>
+    <p>첫 줄에서 마지막 줄까지. 앞 줄에서 별 하나를 받으면 다음 줄이 열립니다. 모은 별이 쌓이면 장대가 하나씩 새로 열립니다.</p>
+    <div class="steps">
+      <div class="step"><b>줄</b><span>첫 줄 · 산들바람 · 깃발 줄 · 돌풍 길 · 긴 줄 · 맞바람 · 두 걸음 바람 · 흔들바람 · 저녁 바람 · 높은 줄 · 축제의 줄 · 마지막 줄</span></div>
+      <div class="step"><b>등급</b><span>줄 위의 명인(별 3, 평균 균형 86% 이상) · 단단한 걸음(별 2, 68% 이상) · 겨우 건넜어요(별 1)</span></div>
+      <div class="step"><b>기록</b><span>오른 줄, 떨어진 횟수, 최고 평균 균형, 지금 장대 — 전부 기기에 저장</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>떨어져도 괜찮습니다</h2>
+    <p>그물이 받아 줍니다. 왜 떨어졌는지 한 문장으로 알려 주고, 원하면 같은 자리에서 이어 걸을 수 있습니다. 한 판이 10초 안팎이라 잠깐 틈이 날 때 몇 판이든 즐기기 좋습니다.</p>
+    <h2 style="margin-top:26px">오프라인 · 계정 없음</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서 외줄과 바람이 그대로 돌아가고, 기록은 기기 안(localStorage)에만 남습니다. 광고는 홈·줄 목록·기록·설정 화면의 배너와, 걸음(판) 세 번마다 한 번 나오는 전면 광고, 그리고 떨어졌을 때 그 자리에서 이어 걷는 보상형 광고뿐입니다. 걷는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“장대를 잡고 첫 걸음을 떼어 보세요. 줄은 이미 팽팽합니다.”<small>팽팽 — 외줄 위의 한 걸음</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Paengpaeng — a walk on the wire</h3>
+    <p>Press and drag left or right to tip a long balancing pole against the pull of an unstable wire. Each step adds a small wobble, and when the bunting flutters a gust arrives within a second, marked by an arrow. Twelve ropes with their own length and wind, twelve poles unlocked by stars, three stars for a steady average balance. A net catches every fall and the reason is shown in one line. Plays offline, no account, Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">팽팽 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>팽팽 (Paengpaeng) ・ com.astrabit.paengpaeng ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>
