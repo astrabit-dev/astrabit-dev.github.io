@@ -309,6 +309,20 @@
 - Status: in review for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/pigeonhole/
 
+### Dupseok: Honest Claw Machine
+- Package: com.astrabit.dupseok
+- One line: an arcade claw machine that never hides its grip — slide, drop, and the three prongs close the moment they touch a plushie, and a miss says exactly why.
+- Details: twelve plushies in four sets, five grabs a day plus three more for a completed set; no coin purchases and no paid claw upgrades; banners on the home and collection screens, one intermission between days and one optional rewarded ad, never during a grab; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/dupseok/
+
+### Solstice Fire
+- Package: com.astrabit.dongjitbul
+- One line: a one-thumb winter arcade — throw snowballs at the snow spirits pelting the village fire, smash the ones in the air, and keep it burning for twelve nights.
+- Details: drag to aim and release to throw along the arc your finger draws, tap a flying snowball to shatter it and warm the fire; four snow spirits across twelve nights to the solstice; offline with no account.
+- Status: in review for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/dongjitbul/
+
 ## Site
 
 - Home and game list: https://astrabit-dev.github.io/
