@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -732,37 +732,37 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/ko/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/privacy.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/privacy-ko.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/terms.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/terms-ko.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pigeonhole/licenses.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
@@ -866,6 +866,11 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/doheuk/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/dupseok/</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -873,6 +878,31 @@
   <url>
     <loc>https://astrabit-dev.github.io/dupseok/privacy.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/gitbaram/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/gitbaram/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearl-loop/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearl-loop/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/pearl-loop/privacy-ko.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
   </url>
 </urlset>

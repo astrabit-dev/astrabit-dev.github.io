@@ -314,6 +314,13 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#calccage"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#pearlloop"
+          }
         }
       ]
     },
@@ -1055,6 +1062,8 @@
       "@id": "https://astrabit-dev.github.io/#pigeonhole",
       "name": "Tag Ten: Number Pairs",
       "alternateName": "태그텐: 숫자 짝 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.pigeonhole",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.pigeonhole",
       "applicationCategory": "GameApplication",
       "applicationSubCategory": "Puzzle",
       "operatingSystem": "Android",
@@ -1062,7 +1071,13 @@
         "en",
         "ko"
       ],
-      "description": "A number-pair puzzle: two brass tags leave the rack together when they carry the same number or add up to ten. 180 racks across twelve routes, a daily rack at midnight and three tools. Offline, no sign-in. In review for release on Google Play.",
+      "description": "A number-pair puzzle: two brass tags leave the rack together when they carry the same number or add up to ten. 180 racks across twelve routes, a daily rack at midnight and three tools. Offline, no sign-in.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
       "publisher": {
         "@id": "https://astrabit-dev.github.io/#organization"
       },
@@ -1223,9 +1238,35 @@
         "@id": "https://astrabit-dev.github.io/#organization"
       },
       "sameAs": "https://astrabit-dev.github.io/calc-cage/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#pearlloop",
+      "name": "Pearl Loop: Masyu Logic",
+      "alternateName": "진주 루프: 마슈 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.pearlloop",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.pearlloop",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "A Masyu loop-logic puzzle: draw one closed loop through every pearl, passing white pearls straight with a turn beside them and turning at black pearls. 210 boards — 180 campaign stages across five worlds from 5×5 to 8×8 plus 30 daily loops — each proven to have exactly one answer. Three boosters, five themes, 16 awards, fully offline, no account.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/pearl-loop/"
     }
   ]
-}</script>
+}</script>"}, {
 <style>
   :root {
     color-scheme: dark;
@@ -1416,6 +1457,7 @@
   .card[data-game="laser-path"] { --glow: rgba(170, 120, 255, .22); --edge: rgba(150, 110, 255, .55); }
   .card[data-game="starlight-galaxies"] { --glow: rgba(255, 215, 107, .18); --edge: rgba(255, 215, 107, .45); }
   .card[data-game="aqua-level"] { --glow: rgba(90, 200, 255, .22); --edge: rgba(80, 180, 255, .5); }
+  .card[data-game="pearl-loop"] { --glow: rgba(111, 224, 255, .20); --edge: rgba(111, 224, 255, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -1539,11 +1581,49 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른일곱 편을 Google Play에서 내려받을 수 있고, 열 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty-seven are on Google Play today; ten more are on the way.</p>
+        <p class="ko" lang="ko">서른아홉 편을 Google Play에서 내려받을 수 있고, 아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-nine are on Google Play today; nine more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="pearl-loop">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0a0d16"/>
+              <path d="M15 15h18v18H15z" fill="none" stroke="#6fe0ff" stroke-width="2.2" stroke-linejoin="round"/>
+              <circle cx="24" cy="15" r="3.2" fill="#eef3fb"/>
+              <circle cx="24" cy="33" r="3.2" fill="#eef3fb"/>
+              <circle cx="15" cy="24" r="3.2" fill="#ffd76b"/>
+              <circle cx="33" cy="24" r="3" fill="#0a0d16" stroke="#6fe0ff" stroke-width="1.8"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">진주 루프: 마슈 논리 퍼즐</span><span class="en" lang="en">Pearl Loop: Masyu Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">진주를 지나는 하나의 닫힌 실. 흰 진주는 곧게, 검은 진주는 꺾어서.</p>
+          <p class="tagline en" lang="en">Draw one closed loop through every pearl — straight past the white, a turn at the black.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 판 · 매일 새 루프</li>
+            <li class="en" lang="en">210 boards · daily loop</li>
+            <li class="ko" lang="ko">5개 세계 5×5 → 8×8</li>
+            <li class="en" lang="en">Five worlds, 5×5 to 8×8</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.pearlloop" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="pearl-loop/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="pearl-loop/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="pearl-loop/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.pearlloop</p>
+        </article>
+
         <article class="card" data-game="dupseok">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
@@ -3498,10 +3578,12 @@
             <li class="en" lang="en">Rewind, loupe, mix</li>
             <li class="ko" lang="ko">완전 오프라인</li>
             <li class="en" lang="en">Fully offline</li>
-            <li class="ko" lang="ko">출시 준비 중</li>
-            <li class="en" lang="en">Coming soon</li>
           </ul>
           <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.pigeonhole" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a class="browse" href="pigeonhole/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="pigeonhole/privacy-ko.html" lang="ko">개인정보처리방침</a>
