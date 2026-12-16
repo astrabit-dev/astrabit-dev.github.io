@@ -293,6 +293,27 @@
           "item": {
             "@id": "https://astrabit-dev.github.io/#aqualevel"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#starlightgalaxies"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#beacongrid"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "item": {
+            "@id": "https://astrabit-dev.github.io/#calccage"
+          }
         }
       ]
     },
@@ -1050,7 +1071,7 @@
     {
       "@type": "SoftwareApplication",
       "@id": "https://astrabit-dev.github.io/#shadegrid",
-      "name": "Shade Grid: Hitori Logic",
+      "name": "Shade Grid: Hitori Puzzle",
       "alternateName": "셰이드 그리드: 히토리 논리 퍼즐",
       "url": "https://play.google.com/store/apps/details?id=com.astrabit.shadegrid",
       "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.shadegrid",
@@ -1124,6 +1145,84 @@
         "@id": "https://astrabit-dev.github.io/#organization"
       },
       "sameAs": "https://astrabit-dev.github.io/aqua-level/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#starlightgalaxies",
+      "name": "Starlight Galaxies",
+      "alternateName": "별빛 은하: 점대칭 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.starlightgalaxies",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.starlightgalaxies",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "A point-symmetry logic puzzle: the sky is cut into galaxies, each with one star, and every galaxy must mirror itself about its star. Tap a cell and its mirror image fills in with it. 210 boards — 180 campaign stages across five worlds from 5×5 to 9×9 plus 30 daily skies — each verified to have one answer. Fully offline, no account.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/starlight-galaxies/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#beacongrid",
+      "name": "Beacon Grid: Light Up Puzzle",
+      "alternateName": "비콘 그리드: 아카리 불 켜기 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.beacongrid",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.beacongrid",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "An Akari light-up puzzle: place beacons so every corridor glows, no two beacons see each other, and every numbered pillar is satisfied exactly. 210 boards — 180 campaign stages across six worlds from 5×5 to 9×9 plus 30 daily harbours — each proven to have one answer and a no-guess path. Fully offline, no account.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/beacon-grid/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://astrabit-dev.github.io/#calccage",
+      "name": "Calc Cage: Number Logic",
+      "alternateName": "캘크 케이지: 숫자 논리 퍼즐",
+      "url": "https://play.google.com/store/apps/details?id=com.astrabit.calccage",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.calccage",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Puzzle",
+      "operatingSystem": "Android",
+      "inLanguage": [
+        "en",
+        "ko"
+      ],
+      "description": "A CalcuDoku-style number logic puzzle: fill a Latin square while every cage meets its sum, difference, product or quotient. 180 campaign stages across six worlds plus 30 daily cages, each with exactly one answer. Fully offline, no account.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://astrabit-dev.github.io/#organization"
+      },
+      "sameAs": "https://astrabit-dev.github.io/calc-cage/"
     }
   ]
 }</script>
@@ -1314,6 +1413,7 @@
   .card[data-game="haetkan"] { --glow: rgba(150, 205, 190, .22); --edge: rgba(43, 103, 87, .6); }
   .card[data-game="gyeonyang"] { --glow: rgba(23, 112, 106, .24); --edge: rgba(18, 100, 92, .6); }
   .card[data-game="laser-path"] { --glow: rgba(170, 120, 255, .22); --edge: rgba(150, 110, 255, .55); }
+  .card[data-game="starlight-galaxies"] { --glow: rgba(255, 215, 107, .18); --edge: rgba(255, 215, 107, .45); }
   .card[data-game="aqua-level"] { --glow: rgba(90, 200, 255, .22); --edge: rgba(80, 180, 255, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
@@ -1438,8 +1538,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">서른다섯 편을 Google Play에서 내려받을 수 있고, 열 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Thirty-five are on Google Play today; ten more are on the way.</p>
+        <p class="ko" lang="ko">서른여섯 편을 Google Play에서 내려받을 수 있고, 아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Thirty-six are on Google Play today; nine more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -1481,6 +1581,42 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.gyeonyang</p>
+        </article>
+
+        <article class="card" data-game="starlight-galaxies">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0a0618"/>
+              <path d="M12 12h6v6h-6zM30 12h6v6h-6zM12 30h6v6h-6zM30 30h6v6h-6z" fill="none" stroke="#6f5bd6" stroke-width="1.6" opacity=".7"/>
+              <path d="M24 14l1.8 5.2L31 21l-5.2 1.8L24 28l-1.8-5.2L17 21l5.2-1.8z" fill="#ffd76b"/>
+              <circle cx="24" cy="21" r="1.6" fill="#fff8e0"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">별빛 은하: 점대칭 논리 퍼즐</span><span class="en" lang="en">Starlight Galaxies: Symmetry Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">별을 중심으로 은하가 거울처럼 대칭이 되도록 하늘을 나눠 채우는 점대칭 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Fill the sky so every galaxy mirrors itself about its star.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 판 · 매일 새 하늘</li>
+            <li class="en" lang="en">210 skies · daily galaxy</li>
+            <li class="ko" lang="ko">5개 세계 5×5 → 9×9</li>
+            <li class="en" lang="en">Five worlds, 5×5 to 9×9</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.starlightgalaxies" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="starlight-galaxies/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="starlight-galaxies/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="starlight-galaxies/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.starlightgalaxies</p>
         </article>
 
         <article class="card" data-game="laser-path">
@@ -1655,7 +1791,7 @@
               <rect x="30" y="30" width="8" height="8" rx="2" fill="#2c3446"/>
             </svg>
             <h3>
-              <span class="ko" lang="ko">셰이드 그리드: 히토리 논리 퍼즐</span><span class="en" lang="en">Shade Grid: Hitori Logic</span>
+              <span class="ko" lang="ko">셰이드 그리드: 히토리 논리 퍼즐</span><span class="en" lang="en">Shade Grid: Hitori Puzzle</span>
             </h3>
           </div>
           <p class="tagline ko" lang="ko">같은 줄에 겹친 숫자를 음영으로 지우고, 행·열마다 하나씩만 남기며, 판을 하나로 지키는 히토리 논리 퍼즐.</p>
@@ -1711,10 +1847,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="dongjitbul/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="dongjitbul/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -1754,10 +1890,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="vantage/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="vantage/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -3005,10 +3141,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="ninefold/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="ninefold/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -3085,10 +3221,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="calc-cage/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="calc-cage/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -3155,7 +3291,7 @@
               <path d="M15 15 9 9M33 15l6-6M15 33l-6 6M33 33l6 6" stroke="#3fe0c8" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
             </svg>
             <h3>
-              <span class="ko" lang="ko">비콘 그리드: 등대 논리 퍼즐</span><span class="en" lang="en">Beacon Grid: Light Logic</span>
+              <span class="ko" lang="ko">비콘 그리드: 아카리 불 켜기 퍼즐</span><span class="en" lang="en">Beacon Grid: Light Up Puzzle</span>
             </h3>
           </div>
           <p class="tagline ko" lang="ko">열린 통로에 비콘을 세워 모든 칸을 밝히고, 두 빛줄기가 마주 보지 않게, 숫자 기둥마다 맞는 개수를 채우는 아카리 논리 퍼즐.</p>
@@ -3255,10 +3391,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="byeoldam/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="byeoldam/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -3296,10 +3432,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="snowbake/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="snowbake/privacy-ko.html" lang="ko">개인정보처리방침</a>
@@ -3337,10 +3473,10 @@
             <li class="en" lang="en">Fully offline</li>
           </ul>
           <div class="card-foot">
-            <span class="play is-soon">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.calccage" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
-              <span class="ko" lang="ko">Google Play · 출시 준비 중</span><span class="en" lang="en">Google Play · Coming soon</span>
-            </span>
+              Google Play
+            </a>
             <div class="privacy-links">
               <a href="pigeonhole/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="pigeonhole/privacy-ko.html" lang="ko">개인정보처리방침</a>
