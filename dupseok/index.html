@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>덥석 — 정직한 인형뽑기 · Dupseok</title>
+<meta name="description" content="집게를 옮기고 내리면 인형에 닿는 순간 쥐어요. 놓친 이유를 숨기지 않는 오프라인 인형뽑기.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="덥석 — 정직한 인형뽑기">
+<meta property="og:description" content="집게를 옮기고 내리면 인형에 닿는 순간 쥐어요. 놓친 이유를 숨기지 않는 오프라인 인형뽑기.">
+<meta property="og:image" content="https://astrabit-dev.github.io/dupseok/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--shell:#FFF1F5;--shell2:#FFE3EC;--card:#FFFBFD;--ink:#37182B;--ink2:#663A52;--ink3:#8A5C73;--rasp:#D4306B;--rasp-ink:#A61C4B;--mint:#2E9C86;--mint-deep:#177865;--butter:#FFCF5C;--line:#E8B7CC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--shell);color:var(--ink);line-height:1.7;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--mint-deep)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.18;margin:0;letter-spacing:-.02em}
+.hero{display:grid;grid-template-columns:1.04fr .96fr;gap:34px;align-items:center;padding:46px 0 30px}
+.hero h1{font-size:clamp(64px,12vw,120px);font-weight:900;letter-spacing:-.04em}
+.hero p.lead{font-size:18px;color:var(--ink2);margin:14px 0 18px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--rasp)}
+.hero img.cover{width:100%;border:3px solid var(--line);border-radius:18px;box-shadow:8px 8px 0 rgba(55,24,43,.12);display:block;background:var(--card)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:13px 20px;font-weight:700;text-decoration:none;border:2px solid var(--mint-deep);background:var(--mint);color:#F2FFFB}
+.btn.soon{background:var(--card);color:var(--ink2);border-color:var(--line)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(26px,4.4vw,36px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px;box-shadow:4px 4px 0 rgba(55,24,43,.07)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--rasp);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--line);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(55,24,43,.09)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(22px,3.4vw,30px);line-height:1.45;margin:26px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:34px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(28px,5vw,40px);margin-bottom:6px}
+.doc h2{font-size:19px;margin:32px 0 8px;border-top:1px dashed var(--line);padding-top:16px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>오락실 · 인형뽑기 · 오프라인</span>
+      <h1>덥석</h1>
+      <p class="lead">집게를 옮기고 내리면, 인형에 닿는 순간 쥐어요. 놓치면 그 이유를 그대로 보여 줍니다 — 확률을 숨기는 집게가 아니에요.</p>
+      <div class="btnrow">
+        <span class="btn soon">Google Play — 출시 준비 중</span>
+        <a class="btn" href="#how">어떻게 노는지</a>
+      </div>
+      <p style="font-size:13px;color:var(--ink2);margin-top:12px">Android · 인터넷 없이 · 계정 없음 · 한국어 / English</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="버터 노랑 몸체와 민트 프레임의 인형뽑기 기계">
+  </div>
+
+  <section id="how">
+    <h2>세 동작이면 충분합니다</h2>
+    <p>설명서 없이 첫 뽑기에서 규칙이 읽힙니다.</p>
+    <div class="steps">
+      <div class="step"><b>1. 옮기기</b><span>화면을 좌우로 밀면 집게가 인형 무더기 위를 따라 움직입니다.</span></div>
+      <div class="step"><b>2. 내리기</b><span>버튼을 누르면 집게가 내려가고, 인형에 닿는 순간 세 뿔이 쥡니다.</span></div>
+      <div class="step"><b>3. 지키기</b><span>집게가 배출구까지 날라 줍니다. 놓치면 그 이유가 한 줄로 남아요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>정직한 집게</h2>
+    <p>뽑기의 가장 흔한 불만인 "집게가 힘을 숨긴다"를 없앤 게임입니다.</p>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>판정이 보임</h3><p>세 뿔이 인형에 닿은 자리가 쥐는 강도를 정하고, 닿는 순간 뿔이 하나씩 점등됩니다.</p></div>
+      <div class="card"><div class="n">02</div><h3>놓침에 이유가 있음</h3><p>잡는 면이 얇았는지, 옮기는 중에 미끄러졌는지, 출구에 걸렸는지 — 한 문장으로 남습니다.</p></div>
+      <div class="card"><div class="n">03</div><h3>지갑은 닫혀 있음</h3><p>코인을 사면 집게가 좋아지는 구조가 없습니다. 하루 5회, 세트 완성 보너스 3회뿐입니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>인형 12종, 세트 4개</h2>
+    <p>숲친구 · 물가친구 · 밤하늘 · 그리고 하나의 꿈. 희귀 인형은 뿔에서 살짝 몸을 피합니다.</p>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="집게가 인형 위로 이동하는 플레이 화면">
+      <img src="shot-2.jpg" alt="집게에 인형이 매달린 화면">
+      <img src="shot-3.jpg" alt="놓친 이유가 표시된 화면">
+      <img src="shot-4.jpg" alt="도감 화면">
+    </div>
+  </section>
+
+  <section>
+    <h2>솔직한 약속</h2>
+    <div class="grid">
+      <div class="card"><div class="n">OFFLINE</div><h3>인터넷 없이</h3><p>게임 전체가 앱 안에 있습니다. 비행기에서도, 데이터를 꺼 둬도 그대로.</p></div>
+      <div class="card"><div class="n">PRIVACY</div><h3>계정 없음</h3><p>로그인도 서버도 없습니다. 도감과 기록은 기기 안에만 남습니다.</p></div>
+      <div class="card"><div class="n">ADS</div><h3>광고의 선</h3><p>홈·도감의 배너, 하루가 끝난 뒤의 전면, 선택형 보상형 하나. 뽑기 중에는 없습니다.</p></div>
+    </div>
+    <p class="quote">“덥석 — 닿는 순간, 쥔다.”<small>— 만든 사람 메모</small></p>
+  </section>
+
+  <div class="en" lang="en">
+    <h2 style="font-size:24px">Dupseok — the honest claw machine</h2>
+    <p>Slide the claw over the pile, drop it, and the three prongs close the instant they touch a plushie. If the grip holds, the claw carries it to the chute; if it slips, the game says exactly why. No paid coins, no tighter claw after a purchase — five grabs a day, three more for a completed set, twelve plushies in four sets, all offline on one machine.</p>
+  </div>
+
+  <footer>
+    <div class="row">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="licences.html">폰트·라이선스</a>
+      <a href="../">Astrabit의 다른 게임</a>
+    </div>
+    <p>© 2026 Astrabit · 덥석 / Dupseok · com.astrabit.dupseok</p>
+  </footer>
+</div>
+</body>
+</html>
