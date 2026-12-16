@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>너울 — 협곡 활공 (Neoul)</title>
+<meta name="description" content="협곡을 따라 활공하며 깃문을 꿰고 깃발 자리에 내리는 한 손 비행 게임. 완전 오프라인.">
+<meta property="og:title" content="너울 — 협곡 활공 (Neoul)">
+<meta property="og:description" content="협곡을 따라 활공하며 깃문을 꿰고 깃발 자리에 내리는 한 손 비행 게임. 완전 오프라인.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astrabit-dev.github.io/neoul/index.html">
+<meta property="og:image" content="https://astrabit-dev.github.io/neoul/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:'BlackHan';src:url('fonts/BlackHan.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'PlexKR';src:url('fonts/PlexKR-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PlexKR';src:url('fonts/PlexKR-SemiBold.woff2') format('woff2');font-weight:600 700;font-display:swap}
+
+:root{--paper:#F3EAD8;--paper2:#E4D6BA;--ink:#10201F;--ink2:#3A4A47;--teal:#17706F;--teal-l:#8FC9C6;--coral:#E4572E;--coral-d:#A8340F;--line:#C9BFA6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.75;
+  font-family:'PlexKR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--teal)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.01em;font-family:'BlackHan',sans-serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:48px 0 30px}
+.hero h1{font-size:clamp(52px,10vw,96px)}
+.hero .lead{font-size:17px;color:var(--ink2);margin:14px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:3px;
+  padding:6px 12px;font-size:13px;font-weight:700;background:var(--paper);box-shadow:0 3px 0 var(--ink)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:4px;display:block;box-shadow:8px 8px 0 rgba(16,32,31,.18)}
+section{padding:34px 0;border-top:2px solid var(--ink)}
+h2{font-size:clamp(24px,4vw,32px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.card{background:#FBF5E8;border:2px solid var(--ink);border-radius:4px;padding:16px;box-shadow:0 3px 0 var(--ink)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coral-d);font-weight:800;letter-spacing:.12em;font-family:'Archivo Black',sans-serif}
+.gallery{display:flex;gap:12px;overflow-x:auto;padding:20px 2px 10px}
+.gallery img{height:480px;border:3px solid var(--ink);border-radius:4px;box-shadow:5px 5px 0 rgba(16,32,31,.16)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.step{background:#FBF5E8;border:2px solid var(--ink);border-radius:4px;padding:16px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(19px,3vw,25px);line-height:1.5;margin:22px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:16px;padding:22px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:26px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:740px;padding:40px 20px 64px}
+.doc h1{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+.doc h2{font-family:'PlexKR',sans-serif;font-weight:700;font-size:18px;margin:26px 0 6px;border-top:1px dashed var(--line);padding-top:14px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--paper2);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);
+  border-radius:4px;color:var(--ink);text-decoration:none;font-weight:700;background:#FBF5E8}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:400px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>Android · 완전 오프라인 · 한국어/English</span>
+      <h1>너울</h1>
+      <p class="lead">여름 협곡 위를 활공해 상승기류를 타고 내려옵니다.<br>
+      화면을 위아래로 끌어 기수를 조절하고, 깃문을 꿰고, 깃발 자리에 사뿐히 내리세요.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="협곡을 나는 활공기">
+  </header>
+
+  <section>
+    <h2>한 손, 위아래 하나</h2>
+    <p>버튼도 타이머도 없습니다. 끌어올리면 뜨고, 끌어내리면 빨라집니다. 내려서 번 속도를 다시 높이로 바꾸는 리듬이 이 게임의 전부입니다.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>정직한 물리</h3><p>내려간 만큼 반드시 높이로 돌려받습니다. 감으로 배우는 활공.</p></div>
+      <div class="card"><span class="n">02</span><h3>능선 바람</h3><p>절벽에 바짝 붙어 날면 뜨고, 낮은 골짜기의 상승기류가 데려갑니다.</p></div>
+      <div class="card"><span class="n">03</span><h3>부드러운 착륙</h3><p>기수를 들어 내리면 솜털 착륙. 세 번째 별은 거기서 갈립니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>협곡 12개, 날개 12종</h2>
+    <p>짧은 첫 능선에서 끝없는 지층까지. 별을 받으면 다음 협곡과 새 날개가 열립니다. 날개마다 속도·민첩·양력이 서로 반대로 움직입니다.</p>
+    <div class="gallery"><img src="shot-1.jpg" alt="너울 플레이 화면 1" loading="lazy"><img src="shot-2.jpg" alt="너울 플레이 화면 2" loading="lazy"><img src="shot-3.jpg" alt="너울 플레이 화면 3" loading="lazy"><img src="shot-4.jpg" alt="너울 플레이 화면 4" loading="lazy"></div>
+  </section>
+
+  <section>
+    <h2>이렇게 합니다</h2>
+    <div class="steps">
+      <div class="step"><b>1. 끌어올리기</b><span>기수가 들리고 속도가 줄어듭니다. 높이를 법니다.</span></div>
+      <div class="step"><b>2. 끌어내리기</b><span>빠르게 내려가며 속도를 벌어 다음 능선을 넘습니다.</span></div>
+      <div class="step"><b>3. 내리기</b><span>깃발 자리에서 기수를 들어 부드럽게 착지합니다.</span></div>
+    </div>
+    <p class="quote">"한 번의 활공은 40~80초. 잠깐 사이에 한 판."</p>
+    <p class="en">Neoul is a one-thumb canyon glide: drag up to climb, drag down to dive, thread the
+    pennant gates and flare onto the flag pad. Twelve canyons, twelve wings, no account, no connection needed.</p>
+  </section>
+
+  <footer>
+    <div class="row">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="licences.html">오픈소스·폰트 라이선스</a>
+      <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>
+    </div>
+    <div>© 2026 Astrabit · 너울 1.0.0</div>
+  </footer>
+</div>
+</body></html>
