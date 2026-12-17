@@ -955,4 +955,24 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/almadang/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/almadang/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/almadang/terms.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/almadang/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
 </urlset>

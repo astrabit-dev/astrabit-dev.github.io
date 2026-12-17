@@ -311,6 +311,9 @@
 
 ### Hanareum (한아름) — cozy flower shop
 
+- Package: com.astrabit.almadang
+- Page: https://astrabit-dev.github.io/almadang/
+
 - Package: com.astrabit.hanareum
 - Page: https://astrabit-dev.github.io/hanareum/
 - One line: a gentle corner flower shop — read the order ticket, tap the baskets to arrange the stems, pick the wrap and ribbon, and hand the bouquet over; a mismatch only costs a star, never the day.
@@ -345,7 +348,7 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang.
 
 ### Gitbaram: Canyon Glide
 - Package: com.astrabit.gitbaram

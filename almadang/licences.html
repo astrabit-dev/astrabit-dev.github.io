@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>알마당 — 오픈소스·폰트 라이선스</title>
+<meta name="description" content="알마당이 사용한 폰트와 도구의 라이선스.">
+<meta property="og:title" content="알마당 — 오픈소스·폰트 라이선스">
+<meta property="og:description" content="알마당이 사용한 폰트와 도구의 라이선스.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astrabit-dev.github.io/almadang/licences.html">
+<meta property="og:image" content="https://astrabit-dev.github.io/almadang/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:'Display';src:url('fonts/Gugi.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Hand';src:url('fonts/NanumMyeongjo.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Hand';src:url('fonts/NanumMyeongjoBold.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Num';src:url('fonts/Lora.woff2') format('woff2');font-display:swap}
+
+:root{--paper:#F3E7CE;--paper2:#EADCBB;--cream:#FBF3E1;--ink:#2A211C;--ink2:#584636;--ink3:#6F5A44;--red:#B8452F;--red-deep:#8E2B1E;--blue:#2C5A73;--gold:#C08E33;--line:#C9B189}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.75;font-family:'Hand',system-ui,'Apple SD Gothic Neo','Malgun Gothic',serif}
+a{color:var(--blue)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.01em;font-family:'Display',serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:48px 0 30px}
+.hero h1{font-size:clamp(52px,10vw,96px)}
+.hero .lead{font-size:17px;color:var(--ink2);margin:14px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;background:var(--cream)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--red)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:14px;display:block;box-shadow:8px 8px 0 rgba(42,33,28,.16)}
+section{padding:34px 0;border-top:2px solid var(--ink)}
+h2{font-size:clamp(24px,4vw,32px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.card{background:var(--cream);border:2px solid var(--ink);border-radius:10px;padding:16px;box-shadow:0 3px 0 var(--ink)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--red-deep);font-weight:800;letter-spacing:.12em;font-family:'Num',serif}
+.gallery{display:flex;gap:12px;overflow-x:auto;padding:20px 2px 10px}
+.gallery img{height:480px;border:3px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 rgba(42,33,28,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.step{background:var(--cream);border:2px solid var(--ink);border-radius:10px;padding:16px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(19px,3vw,25px);line-height:1.5;margin:22px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:16px;padding:22px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:26px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:740px;padding:40px 20px 64px}
+.doc h1{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+.doc h2{font-family:'Hand',serif;font-weight:700;font-size:18px;margin:26px 0 6px;border-top:1px dashed var(--line);padding-top:14px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--paper2);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--cream)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:400px}}
+</style>
+</head>
+<body>
+
+<div class="doc"><div class="wrap">
+  <h1>오픈소스 · 폰트 라이선스</h1>
+  <p class="small">알마당 1.0.0 · Astrabit</p>
+
+  <h2>폰트</h2>
+  <table>
+    <tr><th>폰트</th><th>쓰임</th><th>라이선스</th></tr>
+    <tr><td>구기 (Gugi)</td><td>한글 표제·워드마크</td><td>SIL Open Font License 1.1 — 상업·임베딩 허용</td></tr>
+    <tr><td>나눔명조 (Nanum Myeongjo)</td><td>한글 본문</td><td>SIL Open Font License 1.1 — 상업·임베딩 허용</td></tr>
+    <tr><td>Lora</td><td>숫자·라틴 표제</td><td>SIL Open Font License 1.1</td></tr>
+  </table>
+  <p class="small">모두 상업적 이용과 앱 내 임베딩이 허용된 라이선스이며, 게임에 쓰인 글자만 서브셋해 넣었습니다.
+  국문 폰트는 눈누(noonnu.cc)에서도 같은 파일을 받을 수 있습니다.</p>
+
+  <h2>그래픽</h2>
+  <p>알마당의 마당 그림·알·손·아이콘은 저희가 만든 그림입니다. 외부 스톡 이미지나
+  다른 게임의 리소스를 쓰지 않았습니다.</p>
+
+  <h2>소리</h2>
+  <p>던지고 집고 받는 소리는 모두 브라우저 오디오로 실시간 합성합니다. 오디오 파일을 넣지 않았으므로
+  별도의 음원 라이선스가 없습니다.</p>
+
+  <h2>오픈소스</h2>
+  <table>
+    <tr><th>구성</th><th>라이선스</th></tr>
+    <tr><td>AndroidX (core-ktx, appcompat, activity, fragment, lifecycle)</td><td>Apache License 2.0</td></tr>
+    <tr><td>Google Mobile Ads SDK (AdMob)</td><td>Google APIs Terms of Service</td></tr>
+    <tr><td>User Messaging Platform SDK (UMP)</td><td>Google APIs Terms of Service</td></tr>
+    <tr><td>Gradle, Kotlin</td><td>Apache License 2.0</td></tr>
+  </table>
+
+  <p style="margin-top:26px"><a class="back" href="index.html">← 알마당</a></p>
+</div></div>
+</body></html>
