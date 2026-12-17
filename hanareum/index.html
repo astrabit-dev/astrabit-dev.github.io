@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한아름 — 꽃다발 꽃집 (Hanareum)</title>
+<meta name="description" content="주문서대로 꽃을 꽂아 꽃다발을 완성해 손님에게 건네는, 실패 없는 꽃집 경영. 완전 오프라인.">
+<meta property="og:title" content="한아름 — 꽃다발 꽃집 (Hanareum)">
+<meta property="og:description" content="주문서대로 꽃을 꽂아 꽃다발을 완성해 손님에게 건네는, 실패 없는 꽃집 경영. 완전 오프라인.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astrabit-dev.github.io/hanareum/index.html">
+<meta property="og:image" content="https://astrabit-dev.github.io/hanareum/icon.png">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:'Display';src:url('fonts/Anemone.woff2') format('woff2');font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:'Display';src:url('fonts/YoungSerif.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Hand';src:url('fonts/Gowoonbam.woff2') format('woff2');font-display:swap;unicode-range:U+1100-11FF,U+3130-318F,U+A960-A97F,U+AC00-D7A3,U+D7B0-D7FF}
+@font-face{font-family:'Hand';src:url('fonts/Karla.woff2') format('woff2');font-display:swap}
+
+:root{--cream:#FFF6E4;--panel:#FBEFD4;--panel2:#F3E1BE;--ink:#2B2218;--ink2:#5A4A36;--pine:#2E5B4B;--brick:#A63F28;--gold:#E2A93E;--line:#D3BC92}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);line-height:1.75;
+  font-family:'Hand',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',serif}
+a{color:var(--pine)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.01em;font-family:'Display',serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:48px 0 30px}
+.hero h1{font-size:clamp(52px,10vw,96px)}
+.hero .lead{font-size:17px;color:var(--ink2);margin:14px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;
+  padding:6px 14px;font-size:13px;font-weight:700;background:var(--panel)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--brick)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:18px;display:block;box-shadow:8px 8px 0 rgba(43,34,24,.16)}
+section{padding:34px 0;border-top:2px solid var(--ink)}
+h2{font-size:clamp(24px,4vw,32px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.card{background:var(--panel);border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:0 3px 0 var(--ink)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--brick);font-weight:800;letter-spacing:.12em;font-family:'Display',serif}
+.gallery{display:flex;gap:12px;overflow-x:auto;padding:20px 2px 10px}
+.gallery img{height:480px;border:3px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 rgba(43,34,24,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.step{background:var(--panel);border:2px solid var(--ink);border-radius:16px;padding:16px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(19px,3vw,25px);line-height:1.5;margin:22px 0 0}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:16px;padding:22px 0 60px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:26px;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:740px;padding:40px 20px 64px}
+.doc h1{font-size:clamp(26px,5vw,36px);margin-bottom:6px}
+.doc h2{font-family:'Hand',serif;font-weight:700;font-size:18px;margin:26px 0 6px;border-top:1px dashed var(--line);padding-top:14px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--panel2);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);
+  border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--panel)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:400px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>Android · 완전 오프라인 · 한국어/English</span>
+      <h1>한아름</h1>
+      <p class="lead">모퉁이의 작은 꽃집을 지켜 보세요.<br>
+      주문서를 읽고, 바구니에서 꽃을 골라 꽂고, 포장지와 리본을 고른 뒤 꽃다발을 건네면 됩니다.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="꽃집 카운터와 꽃다발">
+  </header>
+
+  <section>
+    <h2>실패 없는 하루</h2>
+    <p>주문과 다르게 꽂았다면 별이 줄 뿐입니다. 어디가 다른지는 주문서의 체크 표시와 한 줄 안내가 알려 주고,
+    꽃을 다시 뽑아 고치면 그만입니다. 한 손님 앞에서 마음이 급해질 일은 없습니다.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>읽고 꽂기</h3><p>바구니를 눌러 꽃을 꽂고, 꽃다발의 꽃을 눌러 뺍니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>포장 고르기</h3><p>포장지 네 종, 리본 네 종. 주문서와 같은 것을 고르세요.</p></div>
+      <div class="card"><span class="n">03</span><h3>건네기</h3><p>포장하기를 누르면 리본이 묶이고 꽃다발이 완성됩니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 영업일, 열두 꽃다발</h2>
+    <p>하루는 손님 다섯 명, 삼 분이면 충분합니다. 영업일이 지날수록 꽃이 일곱 종까지 늘어나고,
+    매일 마지막 손님은 이름 붙은 '오늘의 꽃다발'을 주문합니다.</p>
+    <div class="gallery"><img src="shot-1.jpg" alt="한아름 플레이 화면 1" loading="lazy"><img src="shot-2.jpg" alt="한아름 플레이 화면 2" loading="lazy"><img src="shot-3.jpg" alt="한아름 플레이 화면 3" loading="lazy"><img src="shot-4.jpg" alt="한아름 플레이 화면 4" loading="lazy"></div>
+  </section>
+
+  <section>
+    <h2>가게를 채우는 코인</h2>
+    <div class="steps">
+      <div class="step"><b>고사리 화분</b><span>창가에 두면 하루가 부드러워집니다.</span></div>
+      <div class="step"><b>마른 꽃 화환</b><span>문 위에 걸어 두는 작은 자랑.</span></div>
+      <div class="step"><b>물뿌리개와 방석</b><span>소품 여섯 가지가 카운터 위에 그대로 남습니다.</span></div>
+    </div>
+    <p class="quote">"꽃을 한 아름 안고 가세요."</p>
+    <p class="en">Hanareum is a gentle flower shop game: read the ticket, tap the baskets to arrange the stems,
+    pick the wrap and ribbon, and hand the bouquet over. Twelve days, twelve keepsake bouquets, no account,
+    no connection needed.</p>
+  </section>
+
+  <footer>
+    <div class="row">
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="licences.html">오픈소스·폰트 라이선스</a>
+      <a href="mailto:astrabit.dev@gmail.com">astrabit.dev@gmail.com</a>
+    </div>
+    <div>© 2026 Astrabit · 한아름 1.0.0</div>
+  </footer>
+</div>
+</body></html>
