@@ -309,7 +309,15 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pigeonhole
 - Page: https://astrabit-dev.github.io/pigeonhole/
 
-### Dupseok: Honest Claw Machine
+### Hanareum (한아름) — cozy flower shop
+
+- Package: com.astrabit.hanareum
+- Page: https://astrabit-dev.github.io/hanareum/
+- One line: a gentle corner flower shop — read the order ticket, tap the baskets to arrange the stems, pick the wrap and ribbon, and hand the bouquet over; a mismatch only costs a star, never the day.
+- Details: twelve business days of five guests each, seven flowers unlocking one by one, four wraps and four ribbons, a keepsake Bouquet of the Day for the album, and six shop trims bought with coins that stay on the counter; banners on the home, album and trim screens, one intermission after the day closes and one optional rewarded tip, never during a guest; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+
+## Dupseok: Honest Claw Machine
 - Package: com.astrabit.dupseok
 - One line: an arcade claw machine that never hides its grip — slide, drop, and the three prongs close the moment they touch a plushie, and a miss says exactly why.
 - Details: twelve plushies in four sets, five grabs a day plus three more for a completed set; no coin purchases and no paid claw upgrades; banners on the home and collection screens, one intermission between days and one optional rewarded ad, never during a grab; fully offline, no account.
