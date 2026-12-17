@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>꽃술래 — 꽃이 피면 얼음! · Kkotsullae</title>
+<meta name="description" content="술래가 노래를 끝내고 돌아보면 얼음! 화면을 누르고 있으면 달리고, 꽃이 피기 전에 멈추는 한 손 운동장 놀이. 열두 마당, 열두 술래, 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="꽃술래 — 꽃이 피면 얼음!">
+<meta property="og:description" content="술래가 노래를 끝내고 돌아보면 얼음! 화면을 누르고 있으면 달리고, 꽃이 피기 전에 멈추는 한 손 운동장 놀이. 열두 마당, 열두 술래, 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/kkotsullae/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--paper:#EFE1C4;--paper2:#E2D0AC;--card:#F7EDD8;--board:#2E3A32;--board2:#26312A;--chalk:#F2EFE2;--ink:#24201C;--ink2:#4E473C;--ink3:#5C5445;--brick:#A8452C;--mustard:#D9A03C;--teal:#9FBFC1;--leaf:#40603F;--line:#B7A682}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--brick)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,104px);line-height:1;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--brick)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:18px;display:block;box-shadow:8px 8px 0 rgba(36,32,28,.16)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--brick);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:16px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(36,32,28,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>운동장 얼음땡 · 아케이드 · 오프라인</span>
+      <h1>꽃술래</h1>
+      <p class="lead">“무궁화 꽃이 피었습니다.” 술래가 벽을 보고 노래하는 동안 달리고, 마지막 글자가 떨어지며 돌아보면 그 순간 얼음. 화면을 누르고 있으면 달리고, 손을 떼면 미끄러지며 섭니다.</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 한 판 15~25초 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="꽃술래 홈 화면: 오후 운동장, 벽을 향해 서 있는 술래와 그 앞의 아이">
+  </div>
+
+  <section>
+    <h2>술래가 돌아보기 전에 멈추는 놀이</h2>
+    <p>규칙은 운동장에서 늘 하던 그 하나입니다. 노래하는 동안 달리고, 꽃이 피면 멈춥니다. 칠판 위의 꽃이 노래하는 동안 봉오리로 있다가, 마지막 반 초에 오므라들고, 술래가 돌아보는 순간 활짝 핍니다.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>달리기</h3><p>화면을 누르고 있으면 앞으로 달립니다. 손을 떼면 곧바로 서지 않고 조금 미끄러집니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>꽃이 핀다</h3><p>노래의 마지막 반 초에 꽃이 오므라들고 고리가 돕니다. 그때가 손을 뗄 때입니다.</p></div>
+      <div class="card"><span class="n">03</span><h3>얼음</h3><p>술래가 보는 동안 움직이면 얼음. 세 번 얼거나 술래가 셈을 다 세면 그 판이 끝납니다.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="꽃술래 플레이 화면: 노래가 칠판에 쓰이는 동안 운동장을 달리는 아이">
+      <img src="shot-2.jpg" alt="꽃술래 경고 화면: 꽃이 오므라들고 고리가 도는 순간">
+      <img src="shot-3.jpg" alt="꽃술래 결과 슬립: 별 세 개와 잡힌 횟수, 걸린 시간">
+      <img src="shot-4.jpg" alt="꽃술래 마당 목록: 열두 마당과 술래의 버릇">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 마당, 열두 술래, 열두 분필</h2>
+    <p>마당마다 버릇이 다른 술래가 한 명씩 있습니다. 앞 마당에서 별 하나를 받으면 다음 마당이 열리고, 별 세 개마다 칠판에 쓰는 분필이 하나씩 늘어납니다.</p>
+    <div class="steps">
+      <div class="step"><b>마당</b><span>첫 마당 · 은행잎 · 철봉 · 그늘 · 수도 · 장독대 · 먼지 · 종이비행기 · 노을 · 겨울 · 방학 · 마지막 마당</span></div>
+      <div class="step"><b>술래</b><span>느긋한 술래 · 재빠른 술래 · 꾀부리는 술래 · 두 번 보는 술래 · 노래가 긴 술래 · 노래가 짧은 술래 · 어깨만 돌리는 술래 · 열까지 세는 술래</span></div>
+      <div class="step"><b>별</b><span>등에 손을 대면 ★1 · 한 번도 안 잡히면 ★2 · 셈을 헛되이 쓰지 않으면 ★3 — 전부 기기에 저장</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>잡혀도 괜찮습니다</h2>
+    <p>얼음이 되면 그 자리에서 노래가 처음부터 다시 시작됩니다. 세 번 얼거나 술래가 셈을 다 세면 판이 끝나고, 원하면 숨을 고르고 이어갈 수 있습니다. 한 판이 15~25초라 버스에서 두세 판이면 충분합니다.</p>
+    <h2 style="margin-top:26px">오프라인 · 계정 없음</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서 운동장과 노래가 그대로 돌아가고, 별·기록·분필은 기기 안(localStorage)에만 남습니다. 광고는 메뉴 화면의 배너와, 판 세 번마다 한 번 나오는 전면 광고, 그리고 이어가기를 고를 때의 보상형 광고뿐입니다. 달리는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“꽃이 피면 얼음. 그 한 마디면 규칙은 다 설명됩니다.”<small>꽃술래 — 꽃이 피면 얼음!</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Kkotsullae — freeze when the flower blooms</h3>
+    <p>Hold the screen to run and let go early enough to slide to a standstill. While the seeker sings into the wall the chalk flower stays a bud; it tightens in the last half second and blooms the moment he turns. Move while he is looking and you freeze. Twelve yards, each with a seeker who has a different habit — slow, quick, faking, glancing twice, glancing three times. Three stars per yard for reaching his back, never being caught, and never wasting a count. Every three stars adds a chalk that colours the chant on the board. Falls cost nothing but a restart of the chant. Plays offline, no account, Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">꽃술래 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>꽃술래 (Kkotsullae) ・ com.astrabit.kkotsullae ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>

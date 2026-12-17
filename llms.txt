@@ -348,7 +348,7 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae.
 
 ### Gitbaram: Canyon Glide
 - Package: com.astrabit.gitbaram
@@ -363,6 +363,13 @@
 - Details: twelve ropes with their own length and wind, twelve poles unlocked by stars, three stars for a steady average balance; a net catches every fall and explains why in one line; offline with no account.
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/aseuljul/
+
+### Kkotsullae: Freeze and Go
+- Package: com.astrabit.kkotsullae
+- One line: a one-thumb freeze-tag arcade — hold to run and let go early enough to slide to a standstill before the seeker finishes his chant and turns around.
+- Details: twelve schoolyards, each with a seeker who has a different habit (slow, quick, faking a glance, glancing twice or three times); three stars for reaching his back, never being caught, and never wasting a count; every three stars adds one of twelve chalks that colours the chant written on the board; a caught player only loses the chant, not the yard; banners in the menus and an optional rewarded revive; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/kkotsullae/
 
 ## Site
 
