@@ -351,7 +351,7 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae, domino-grid.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae, domino-grid, iseultteul.
 
 ### Gitbaram: Canyon Glide
 - Package: com.astrabit.gitbaram
@@ -380,6 +380,13 @@
 - Details: 180 campaign stages across five worlds (First Tiles 3×4, Pair Garden 4×5, Number Weave 5×6, Logic Forge 6×7, Grand Dominosa 7×8) plus 30 daily grids, 210 in all; every board was generated from a complete tiling and checked by an exhaustive counter for exactly one answer, then refined until the deduction engine finishes it with forced writes alone; walls and gold anchor dominoes appear in the later worlds; three boosters (hint, check, scan), five table themes, 16 awards, daily quests and a seven-day streak; fully offline, no account.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.dominogrid
 - Page: https://astrabit-dev.github.io/domino-grid/
+
+### Iseultteul: A Bottle of Moss
+- Package: com.astrabit.iseultteul
+- One line: a quiet windowsill game about growing a tiny moss garden inside a glass jar — tune water and sunlight to each plant's band and place keepsakes to unlock some blooms.
+- Details: eight plants (haircap moss, stonecrop, maidenhair fern, clover, violet, lily of the valley, golden mushroom, selaginella) with three growth stages each; four keepsakes (pebble, twig, mossy stone, tiny lantern) that gate certain blooms; three jars (4, 5 and 6 spots) with growth bonuses; a herbarium, spores earned by harvesting with a 1–3 star care rating, daily sprout bonus; no fail state; banners in menus, an interstitial every third harvest and an optional rewarded dew spring; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/iseultteul/
 
 ## Site
 

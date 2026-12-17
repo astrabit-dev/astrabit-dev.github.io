@@ -1010,4 +1010,24 @@
     <lastmod>2026-12-18</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/iseultteul/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/iseultteul/privacy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/iseultteul/terms.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/iseultteul/licences.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
