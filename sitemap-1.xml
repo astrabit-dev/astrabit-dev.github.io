@@ -905,4 +905,54 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/dupseok/terms.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/dupseok/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/gitbaram/terms.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/gitbaram/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanareum/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanareum/terms.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanareum/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/paengpaeng/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/paengpaeng/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanareum/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>

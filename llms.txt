@@ -26,7 +26,7 @@
 - Package: com.astrabit.bip
 - One line: sweep the ground with a metal detector, dig up what was lost and give it back to its owner — a quiet excavation game.
 - Details: four fields (playground, riverside, back hill, beach) and sixteen lost items, each carrying a short story; drag a finger to sweep until the signal passes 60, dig, then return the find or leave it in the display case; gratitude becomes gear and opens new fields; one magpie companion; a banner on the home screen only, an opt-in rewarded video and an occasional interstitial, never out in a field; sound, vibration, reduced motion and screen-reader settings; fully offline.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.bip
 - Page: https://astrabit-dev.github.io/bip/
 
 ### Vantage: Skyscraper Logic
@@ -321,7 +321,7 @@
 - Package: com.astrabit.dupseok
 - One line: an arcade claw machine that never hides its grip — slide, drop, and the three prongs close the moment they touch a plushie, and a miss says exactly why.
 - Details: twelve plushies in four sets, five grabs a day plus three more for a completed set; no coin purchases and no paid claw upgrades; banners on the home and collection screens, one intermission between days and one optional rewarded ad, never during a grab; fully offline, no account.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.dupseok
 - Page: https://astrabit-dev.github.io/dupseok/
 
 ### Solstice Fire
@@ -345,7 +345,14 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum.
+
+### Gitbaram: Canyon Glide
+- Package: com.astrabit.gitbaram
+- One line: a one-thumb canyon glide — drag up to climb, drag down to dive, thread the pennant gates and flare onto the flag pad.
+- Details: twelve canyons from a short first ridge to layered cliffs, twelve wings that trade speed, agility and lift against each other; a glide lasts 40 to 80 seconds; ridge wind lifts you when you hug the cliff and valley thermals carry you when you drop low; three stars, the third decided by how softly you land; banners and an optional rewarded video, never mid-glide; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.gitbaram
+- Page: https://astrabit-dev.github.io/gitbaram/
 
 ### Paengpaeng: A Walk on the Wire
 - Package: com.astrabit.paengpaeng
