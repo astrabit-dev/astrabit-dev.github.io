@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도미노 그리드: 타일 논리 퍼즐 — 모든 도미노 짝을 한 번씩, 추측 없는 210판 | Astrabit</title>
+<meta name="description" content="이웃한 두 타일을 이어 도미노 짝을 한 번씩 놓는 도미노사(Dominosa) 논리 퍼즐, 도미노 그리드. 0–0부터 가장 큰 더블까지 모든 짝은 보드에 딱 한 번씩만. 캠페인 180판과 데일리 30판, 210판 전부 유일해 검증. 오프라인, 계정 없이.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/domino-grid/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/domino-grid/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/domino-grid/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/domino-grid/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#07120e">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="도미노 그리드: 타일 논리 퍼즐 — 모든 도미노 짝을 한 번씩. 210판, 오프라인.">
+<meta property="og:description" content="한 번 놓인 짝은 다시 나오지 않습니다. 이웃한 타일을 이어 격자를 가득 채우는 도미노사 논리 퍼즐. 210판, 추측 없음, 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/domino-grid/">
+<meta property="og:image" content="https://astrabit-dev.github.io/domino-grid/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Domino Grid: Tile Logic">
+<meta name="twitter:description" content="Every domino pair exactly once. 210 verified Dominosa grids, no guessing, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/domino-grid/shot-1.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Domino Grid: Tile Logic",
+      "alternateName": "도미노 그리드: 타일 논리 퍼즐",
+      "url": "https://astrabit-dev.github.io/domino-grid/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.dominogrid",
+      "image": "https://astrabit-dev.github.io/domino-grid/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/domino-grid/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Android",
+      "operatingSystem": "Android",
+      "genre": "Puzzle",
+      "inLanguage": ["ko", "en"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "description": "Domino Grid is Dominosa, the domino logic puzzle, for Android. Join neighbouring tiles into dominoes until the board is covered, with every pair from 0–0 to the highest double used exactly once. 210 boards — 180 campaign stages across five worlds from 3×4 to 7×8 plus 30 daily grids — each proven to have exactly one answer and solvable by forced deduction alone. Three boosters (hint, check, scan), five table themes, 16 awards and daily quests; fully offline, no account.",
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "도미노 그리드는 어떤 퍼즐인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "도미노사(Dominosa) 논리 퍼즐입니다. 격자의 숫자 타일 사이를 이어 도미노를 만들며, 0–0부터 가장 큰 더블까지 모든 짝은 보드에 딱 한 번씩만 놓입니다. 모든 타일을 빈틈없이 덮으면 격자가 완성됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "판이 몇 개이고 모두 풀 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "5개 세계의 캠페인 180판과 날짜로 열리는 데일리 30판, 모두 210판입니다. 모든 판은 생성 단계에서 정답이 정확히 하나뿐인지 확인했고, 게임 엔진이 추측 없이 전파와 반증만으로 답에 도달하는지도 검증했습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "벽과 앵커는 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "뒤쪽 세계에서 나오는 기믹입니다. 벽은 절대 이을 수 없는 막힌 경계이고, 금색 앵커 도미노는 퍼즐이 처음부터 고정해 둔 짝입니다. 지켜야 하므로 추론이 더 날카로워집니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 필요한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "도미노 그리드", "item": "https://astrabit-dev.github.io/domino-grid/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#07120e;--paper:#0c1b16;--ink:#eef5f0;--ink2:#b5c7bd;--ink3:#87998f;
+--mint:#6fdcb8;--gold:#ffd76b;--hair:#1d332b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+[data-lang="ko"] .en{display:none !important}
+[data-lang="en"] .ko{display:none !important}
+main{max-width:720px;margin:0 auto;padding:20px 18px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}
+.topbar a{color:var(--ink3);font-size:13px;text-decoration:none}
+.topbar a:hover{color:var(--ink)}
+.lang-toggle{display:inline-flex;border:1px solid var(--hair);border-radius:999px;background:transparent;
+cursor:pointer;padding:2px;gap:2px;font:inherit;font-size:12px;font-weight:600;color:var(--ink3)}
+.lang-toggle span{padding:2px 9px;border-radius:999px}
+[data-lang="ko"] .lang-toggle .t-ko,
+[data-lang="en"] .lang-toggle .t-en{background:rgba(111,220,184,.18);color:var(--ink)}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin:0 0 4px}
+h1{font-size:30px;line-height:1.25;margin:0 0 6px}
+h2{font-size:21px;margin:30px 0 10px;color:var(--mint)}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--gold);margin-top:8px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:18px 0 8px}
+.hero img{border-radius:14px}
+.lead{color:var(--ink2);margin:10px 0}
+.pill{display:inline-block;border:1px solid var(--hair);color:var(--ink2);border-radius:2px;
+padding:2px 10px;font-size:13px;text-decoration:none}
+.pill:hover{border-color:var(--mint);color:var(--ink)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.shots img{width:100%;height:auto;border-radius:8px;border:1px solid var(--hair)}
+table{width:100%;border-collapse:collapse;margin:10px 0}
+th,td{border-top:1px solid var(--hair);padding:8px 6px;text-align:left;vertical-align:top;font-size:15px}
+th{color:var(--mint);white-space:nowrap;font-weight:600}
+.q{margin:14px 0}
+.q b{display:block;font-size:15px;color:var(--mint)}
+footer{border-top:1px solid var(--hair);margin-top:40px;padding-top:14px;font-size:13px;color:var(--ink3)}
+footer a{color:var(--ink2)}
+</style>
+</head>
+<body>
+<main>
+  <nav class="topbar">
+    <a href="../">← Astrabit</a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </nav>
+  <p class="kicker">Astrabit · Android · 퍼즐</p>
+  <div class="hero">
+    <img src="icon.png" alt="도미노 그리드 앱 아이콘" width="88" height="88">
+    <div>
+      <h1><span class="ko" lang="ko">도미노 그리드: 타일 논리 퍼즐</span><span class="en" lang="en">Domino Grid: Tile Logic</span></h1>
+      <p class="kicker" style="text-transform:none;letter-spacing:0">Domino Grid — Tile Logic</p>
+    </div>
+  </div>
+  <p class="lead ko" lang="ko">이웃한 두 타일을 이어 도미노 짝을 한 번씩 놓습니다. 0–0부터 가장 큰 더블까지 모든 짝은 보드에 딱 한 번씩만. 숫자와 이미 놓인 짝이 다음 자리를 알려 줍니다 — 찍는 순간은 없고, 늘 추론만 있습니다.</p>
+  <p class="lead en" lang="en">Join two neighbouring tiles into a domino, one pair at a time. Every pair from 0–0 to the highest double appears exactly once. The numbers and the dominoes already down tell you where the next one must go — no guessing, only deduction.</p>
+
+  <p><a class="pill" href="https://play.google.com/store/apps/details?id=com.astrabit.dominogrid&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Ddomino-grid" target="_blank" rel="noopener"><span class="ko" lang="ko">Google Play에서 내려받기</span><span class="en" lang="en">Get it on Google Play</span></a></p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="도미노 그리드 첫 화면: 도미노 타일 로고와 계속하기 버튼, 별·클리어 현황, 오늘의 그리드" width="540" height="960" loading="lazy">
+    <img src="shot-2.jpg" alt="도미노 그리드 플레이 화면: 6×7 격자에 놓인 금색 도미노와 도미노 도감, 힌트·점검·스캔 버튼" width="540" height="960" loading="lazy">
+    <img src="shot-3.jpg" alt="도미노 그리드 격자 완성 화면: 세 별과 보상, 다음 스테이지 버튼" width="540" height="960" loading="lazy">
+  </div>
+
+  <h2><span class="ko" lang="ko">규칙 세 가지</span><span class="en" lang="en">Three rules</span></h2>
+  <ul>
+    <li class="ko" lang="ko">0–0부터 가장 큰 더블까지, 모든 도미노 짝은 보드에 <strong>딱 한 번씩만</strong> 놓입니다.</li>
+    <li class="en" lang="en">Every domino pair, from 0–0 to the highest double, appears on the board <strong>exactly once</strong>.</li>
+    <li class="ko" lang="ko">이웃한 두 타일 사이를 드래그하거나, 한 타일을 누른 뒤 이웃 타일을 눌러 <strong>도미노</strong>를 만듭니다. 놓은 도미노를 누르면 다시 떨어집니다.</li>
+    <li class="en" lang="en">Drag between two neighbouring tiles, or tap one and then the other, to make a <strong>domino</strong>. Tap a placed domino to break it apart again.</li>
+    <li class="ko" lang="ko">모든 타일을 남김없이 덮으면 격자가 완성됩니다. 도미노 도감은 놓은 짝을 켜고, 같은 짝이 두 번 나오면 곧바로 반짝입니다.</li>
+    <li class="en" lang="en">Cover every tile and the grid is complete. The domino codex lights up each pair you place and flashes if a pair repeats.</li>
+  </ul>
+  <p class="ko" lang="ko">되돌리기와 지우기는 언제나 공짜입니다. 연속으로 이어 붙이면 콤보 광과 불꽃이 터집니다.</p>
+  <p class="en" lang="en">Undo and clear are always free. A run of joins sets off a combo glow and a burst of sparks.</p>
+
+  <h2><span class="ko" lang="ko">무엇이 들어 있나</span><span class="en" lang="en">What is inside</span></h2>
+  <table>
+    <tr><th><span class="ko" lang="ko">판</span><span class="en" lang="en">Boards</span></th><td><span class="ko" lang="ko">5개 세계 × 36 = 캠페인 180판 + 날짜로 열리는 데일리 그리드 30판, 모두 210판.</span><span class="en" lang="en">Five worlds × 36 = 180 campaign stages plus 30 daily grids keyed to the date — 210 in all.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">월드</span><span class="en" lang="en">Worlds</span></th><td><span class="ko" lang="ko">첫 타일 3×4에서 대도미노사 7×8까지. 짝의 정원부터 숫자가 커지고, 뒤쪽 세계에는 이을 수 없는 벽과 금색 앵커 도미노가 더해집니다.</span><span class="en" lang="en">First Tiles 3×4 up to Grand Dominosa 7×8. Numbers grow from Pair Garden on, and the later worlds add walls and gold anchor dominoes.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">도구</span><span class="en" lang="en">Tools</span></th><td><span class="ko" lang="ko">힌트(논리로 확정된 도미노 하나) · 점검(정답이 될 수 없는 도미노를 표시하고 걷어내기) · 스캔(한 자리에만 들어가는 짝 표시).</span><span class="en" lang="en">Hint (places one domino that logic forces) · Check (flags and removes dominoes that cannot be in the answer) · Scan (marks a pair that fits in exactly one place).</span></td></tr>
+    <tr><th><span class="ko" lang="ko">그 밖에</span><span class="en" lang="en">And more</span></th><td><span class="ko" lang="ko">도미노 도감, 콤보, 자유로운 되돌리기와 지우기, 탁자 테마 5종(에메랄드·사파이어·아메시스트·앰버·코랄), 업적 16종, 일일 퀘스트, 7일 출석 보상.</span><span class="en" lang="en">Domino codex, combos, free undo and clear, five table themes (Emerald, Sapphire, Amethyst, Amber, Coral), 16 awards, daily quests and a seven-day streak.</span></td></tr>
+  </table>
+
+  <h2><span class="ko" lang="ko">해가 하나뿐인 판만 넣었습니다</span><span class="en" lang="en">Only boards with a single answer</span></h2>
+  <p class="ko" lang="ko">모든 판은 보드의 완전한 타일링 하나에서 출발해 짝을 흩어 놓아 만들었고, 완전 탐색으로 해의 개수를 세어 정확히 하나인 판만 남겼습니다. 게임 엔진이 전파와 반증만으로 끝까지 풀 수 있을 때까지 다듬었습니다. 엔진이 추측 없이 답에 도달했다는 것은 곧 정답이 하나뿐이라는 증명이기도 합니다. 210판 전부에 대해 그 확인을 마쳤습니다.</p>
+  <p class="en" lang="en">Every board starts from one complete tiling, scatters the pair labels over it, and keeps only the boards an exhaustive counter proves to have exactly one tiling. Then the deduction engine must finish the board with forced writes alone. A solve without guessing is also a proof that the answer is unique, and all 210 boards passed that check.</p>
+
+  <h2><span class="ko" lang="ko">오프라인, 계정 없음</span><span class="en" lang="en">Offline, no account</span></h2>
+  <p class="ko" lang="ko">게임 전체가 앱 안에 있고 기록은 기기의 저장소에만 남습니다. 계정도 로그인도 서버도 없습니다. 캠페인에는 시간을 재촉하는 타이머가 없습니다.</p>
+  <p class="en" lang="en">The whole game ships inside the app and progress stays in the device's storage. No account, no sign-in, no server. There is no timer pressing you in the campaign.</p>
+
+  <h2><span class="ko" lang="ko">자주 묻는 것</span><span class="en" lang="en">Frequently asked</span></h2>
+  <div class="q"><b><span class="ko" lang="ko">도미노 그리드는 어떻게 푸나요?</span><span class="en" lang="en">How do I play?</span></b><span class="ko" lang="ko">이웃한 두 타일을 이어 도미노를 놓습니다. 0–0부터 가장 큰 더블까지 모든 짝을 딱 한 번씩 쓰고, 모든 타일을 덮으면 격자가 완성됩니다.</span><span class="en" lang="en">Join two neighbouring tiles into a domino. Use every pair from 0–0 to the highest double exactly once, and cover every tile to complete the grid.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">벽과 앵커는 무엇인가요?</span><span class="en" lang="en">What are walls and anchors?</span></b><span class="ko" lang="ko">뒤쪽 세계에서 나오는 기믹입니다. 벽은 절대 이을 수 없는 막힌 경계이고, 금색 앵커 도미노는 퍼즐이 처음부터 고정해 둔 짝입니다. 지켜야 하므로 추론이 더 날카로워집니다.</span><span class="en" lang="en">Gimmicks from the later worlds: a wall is an edge you can never join, and a gold anchor domino is a pair the puzzle has already fixed. Keeping to them makes the deduction sharper.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">판이 몇 개인가요?</span><span class="en" lang="en">How many boards are there?</span></b><span class="ko" lang="ko">캠페인 180판과 매일 바뀌는 데일리 30판, 모두 210판이며 전부 유일해 검증을 통과했습니다.</span><span class="en" lang="en">180 campaign stages and 30 daily grids that change each day — 210 in all, every one verified to have a single answer.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">인터넷이 필요한가요?</span><span class="en" lang="en">Does it need the internet?</span></b><span class="ko" lang="ko">아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다.</span><span class="en" lang="en">No. The game is inside the app and progress stays on your device. No account, no sign-in.</span></div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a><br>
+    Astrabit · com.astrabit.dominogrid · <a href="mailto:codepanda2020@gmail.com">codepanda2020@gmail.com</a> ·
+    <a href="https://astrabit-dev.github.io/">다른 게임 보기</a>
+  </footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

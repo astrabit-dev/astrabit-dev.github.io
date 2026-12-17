@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -702,7 +702,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/byeoldam/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -871,6 +871,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://astrabit-dev.github.io/hanareum/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://astrabit-dev.github.io/dupseok/</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -902,6 +907,36 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/pearl-loop/privacy-ko.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/kkotsullae/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/kkotsullae/privacy.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/kkotsullae/terms.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/kkotsullae/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/aseuljul/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/aseuljul/privacy.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
   </url>
@@ -941,18 +976,38 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://astrabit-dev.github.io/aseuljul/</loc>
+    <loc>https://astrabit-dev.github.io/almadang/</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://astrabit-dev.github.io/aseuljul/privacy.html</loc>
+    <loc>https://astrabit-dev.github.io/almadang/privacy.html</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://astrabit-dev.github.io/hanareum/</loc>
+    <loc>https://astrabit-dev.github.io/almadang/terms.html</loc>
     <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/almadang/licences.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/domino-grid/</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/domino-grid/privacy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/domino-grid/privacy-ko.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>

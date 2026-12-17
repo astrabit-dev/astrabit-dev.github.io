@@ -292,7 +292,7 @@
 - Package: com.astrabit.byeoldam
 - One line: an idle night on a hilltop terrace — starlight gathers on its own, six brass instruments raise the rate, and sixteen constellations give the sky its names.
 - Details: six instruments with five upgrade steps each, sixteen constellations, a dawn that keeps your sky and adds a permanent bonus, a shooting star to tap for a burst; one session is one to three minutes; offline with no sign-in.
-- Status: in review for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.byeoldam
 - Page: https://astrabit-dev.github.io/byeoldam/
 
 ### Snowbake: Winter Night Market
@@ -310,15 +310,18 @@
 - Page: https://astrabit-dev.github.io/pigeonhole/
 
 ### Hanareum (한아름) — cozy flower shop
-
-- Package: com.astrabit.almadang
-- Page: https://astrabit-dev.github.io/almadang/
-
 - Package: com.astrabit.hanareum
-- Page: https://astrabit-dev.github.io/hanareum/
 - One line: a gentle corner flower shop — read the order ticket, tap the baskets to arrange the stems, pick the wrap and ribbon, and hand the bouquet over; a mismatch only costs a star, never the day.
 - Details: twelve business days of five guests each, seven flowers unlocking one by one, four wraps and four ribbons, a keepsake Bouquet of the Day for the album, and six shop trims bought with coins that stay on the counter; banners on the home, album and trim screens, one intermission after the day closes and one optional rewarded tip, never during a guest; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.hanareum
+- Page: https://astrabit-dev.github.io/hanareum/
+
+### Almadang: Five Stones
+- Package: com.astrabit.almadang
+- One line: the old game of five stones for one thumb — toss a stone, pick the ones on the ground before it lands, and catch it in the palm.
+- Details: twelve yards and twelve stone sets, from one stone four times up to four stones three times; three misses end a yard, a clean catch in the palm of the hand earns the third star, and an optional rewarded video clears one miss; fully offline, no account.
 - Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/almadang/
 
 ## Dupseok: Honest Claw Machine
 - Package: com.astrabit.dupseok
@@ -348,7 +351,7 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
 
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae.
+- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae, domino-grid.
 
 ### Gitbaram: Canyon Glide
 - Package: com.astrabit.gitbaram
@@ -370,6 +373,13 @@
 - Details: twelve schoolyards, each with a seeker who has a different habit (slow, quick, faking a glance, glancing twice or three times); three stars for reaching his back, never being caught, and never wasting a count; every three stars adds one of twelve chalks that colours the chant written on the board; a caught player only loses the chant, not the yard; banners in the menus and an optional rewarded revive; fully offline, no account.
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/kkotsullae/
+
+### Domino Grid: Tile Logic
+- Package: com.astrabit.dominogrid
+- One line: a Dominosa domino logic puzzle — join neighbouring tiles into dominoes until the whole board is covered, with every pair from 0–0 to the highest double used exactly once.
+- Details: 180 campaign stages across five worlds (First Tiles 3×4, Pair Garden 4×5, Number Weave 5×6, Logic Forge 6×7, Grand Dominosa 7×8) plus 30 daily grids, 210 in all; every board was generated from a complete tiling and checked by an exhaustive counter for exactly one answer, then refined until the deduction engine finishes it with forced writes alone; walls and gold anchor dominoes appear in the later worlds; three boosters (hint, check, scan), five table themes, 16 awards, daily quests and a seven-day streak; fully offline, no account.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.dominogrid
+- Page: https://astrabit-dev.github.io/domino-grid/
 
 ## Site
 
