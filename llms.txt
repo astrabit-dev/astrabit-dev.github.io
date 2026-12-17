@@ -354,12 +354,12 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.gitbaram
 - Page: https://astrabit-dev.github.io/gitbaram/
 
-### Paengpaeng: A Walk on the Wire
-- Package: com.astrabit.paengpaeng
+### Aseuljul: A Walk on the Wire
+- Package: com.astrabit.aseuljul
 - One line: a one-thumb tightrope arcade — drag left or right to keep a long balancing pole level on a festive wire, read the bunting for incoming gusts, and step across to the far platform.
 - Details: twelve ropes with their own length and wind, twelve poles unlocked by stars, three stars for a steady average balance; a net catches every fall and explains why in one line; offline with no account.
 - Status: in preparation for release on Google Play. No store link yet.
-- Page: https://astrabit-dev.github.io/paengpaeng/
+- Page: https://astrabit-dev.github.io/aseuljul/
 
 ## Site
 
