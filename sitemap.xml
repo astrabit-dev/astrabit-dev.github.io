@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -1029,6 +1029,11 @@
     <loc>https://astrabit-dev.github.io/iseultteul/licences.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/poly-grid/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/poly-grid/privacy.html</loc>

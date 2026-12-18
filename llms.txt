@@ -386,6 +386,20 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/iseultteul/
 
+### Gyeonyang: One-Hand Carom
+- Package: com.astrabit.gyeonyang
+- One line: a one-hand carom billiards game — pull back to aim the cue and release to roll the cue ball; touch both red balls in a single shot to score, and the next layout starts from where the cue ball stopped.
+- Details: a miss ends the run, so where you leave the cue ball is the skill; follow and draw change the cue ball's path after contact, the aiming line previews the first cushion bounce and the touch point, and points unlock a longer aim line, a cushion preview and new cues; eight daily shots in the "one point a day" mode all start from the same layout; banners on the home and result screens, an interstitial after a run and one opt-in rewarded video, never during play; fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/gyeonyang/
+
+### Poly Grid: Region Logic
+- Package: com.astrabit.polygrid
+- One line: a Fillomino polyomino number puzzle — every cell takes a number, touching cells with the same number form one area, and that area must hold exactly as many cells as its number says.
+- Details: 210 grids — 180 campaign stages across five worlds from 5×5 to 9×9 plus 30 date-seeded daily grids; every grid was generated from a legal answer, proved by two independent solvers to have exactly one solution and proved solvable without a single guess; from the fifth world some cells are punched out and clue cells carry a small gold dot; tap a number and a cell or drag to paint a run of one number, and start a drag on a filled cell to copy its number; areas tint as they grow, light up when their count matches and pulse red when oversized; three boosters (hint, check, fill), five table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/poly-grid/
+
 ## Privacy policies
 
 Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.

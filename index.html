@@ -440,6 +440,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#iseultteul"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 56,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#polygrid"
+     }
     }
    ]
   },
@@ -1822,6 +1829,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#polygrid",
+   "name": "Poly Grid: Region Logic",
+   "alternateName": "폴리 그리드: 영역 숫자 퍼즐",
+   "url": "https://astrabit-dev.github.io/poly-grid/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Puzzle",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "Poly Grid is Fillomino, the polyomino number puzzle, for Android. Every cell takes a number, cells with the same number that touch form one area, and that area must hold exactly as many cells as its number says. 210 grids — 180 campaign stages across five worlds from 5×5 to 9×9 plus 30 date-seeded daily grids — each proved to have exactly one solution by two independent solvers and solvable without a single guess. Three boosters (hint, check, fill), five table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }</script>
@@ -2021,6 +2052,7 @@
   .card[data-game="starlight-galaxies"] { --glow: rgba(255, 215, 107, .18); --edge: rgba(255, 215, 107, .45); }
   .card[data-game="aqua-level"] { --glow: rgba(90, 200, 255, .22); --edge: rgba(80, 180, 255, .5); }
   .card[data-game="pearl-loop"] { --glow: rgba(111, 224, 255, .20); --edge: rgba(111, 224, 255, .5); }
+  .card[data-game="poly-grid"] { --glow: rgba(120, 224, 176, .22); --edge: rgba(255, 215, 107, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2144,11 +2176,57 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Forty-five are on Google Play today; ten more are on the way.</p>
+        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열한 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Forty-five are on Google Play today; eleven more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="poly-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#0e362d"/>
+              <rect x="9.4" y="9.4" width="6.4" height="6.4" rx="1.6" fill="#2f7a5f"/>
+              <rect x="17" y="9.4" width="6.4" height="6.4" rx="1.6" fill="#2f7a5f"/>
+              <rect x="24.6" y="9.4" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="32.2" y="9.4" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="9.4" y="17" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="17" y="17" width="6.4" height="6.4" rx="1.6" fill="#ef8f7f"/>
+              <rect x="24.6" y="17" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="32.2" y="17" width="6.4" height="6.4" rx="1.6" fill="#3f86a6"/>
+              <rect x="9.4" y="24.6" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="17" y="24.6" width="6.4" height="6.4" rx="1.6" fill="#ef8f7f"/>
+              <rect x="24.6" y="24.6" width="6.4" height="6.4" rx="1.6" fill="#ef8f7f"/>
+              <rect x="32.2" y="24.6" width="6.4" height="6.4" rx="1.6" fill="#ef8f7f"/>
+              <rect x="9.4" y="32.2" width="6.4" height="6.4" rx="1.6" fill="#8a7238"/>
+              <rect x="17" y="32.2" width="6.4" height="6.4" rx="1.6" fill="#3f86a6"/>
+              <rect x="24.6" y="32.2" width="6.4" height="6.4" rx="1.6" fill="#2f7a5f"/>
+              <rect x="32.2" y="32.2" width="6.4" height="6.4" rx="1.6" fill="#2f7a5f"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">폴리 그리드: 영역 숫자 퍼즐</span><span class="en" lang="en">Poly Grid: Region Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">같은 숫자가 가로세로로 이어진 영역의 칸 수가 그 숫자와 정확히 같아야 하는 폴리오미노 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Every numbered area fills exactly its count — a Fillomino logic puzzle with 210 machine-checked grids.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 판 · 매일 새 격자</li>
+            <li class="en" lang="en">210 grids · daily grid</li>
+            <li class="ko" lang="ko">5개 세계 5×5 → 9×9</li>
+            <li class="en" lang="en">Five worlds, 5×5 to 9×9</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="poly-grid/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="poly-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="poly-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.polygrid</p>
+        </article>
         <article class="card" data-game="domino-grid">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">

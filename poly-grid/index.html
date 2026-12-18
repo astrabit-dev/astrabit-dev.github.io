@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폴리 그리드: 영역 숫자 퍼즐 — 규칙 하나, 추측 없는 210판 | Astrabit</title>
+<meta name="description" content="같은 숫자가 가로세로로 이어진 영역의 칸 수가 그 숫자와 정확히 같아야 하는 폴리오미노 논리 퍼즐, 폴리 그리드. 캠페인 180판과 데일리 30판, 210판 전부 정답이 하나뿐임을 두 솔버로 검증. 오프라인, 계정 없이.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/poly-grid/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/poly-grid/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/poly-grid/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/poly-grid/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#0e362d">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="폴리 그리드: 영역 숫자 퍼즐 — 규칙 하나, 추측 없이. 210판, 오프라인.">
+<meta property="og:description" content="같은 숫자가 가로세로로 이어진 영역은 정확히 그 숫자만큼의 칸을 채워야 합니다. 폴리오미노 논리 퍼즐 210판, 추측 없음, 오프라인.">
+<meta property="og:url" content="https://astrabit-dev.github.io/poly-grid/">
+<meta property="og:image" content="https://astrabit-dev.github.io/poly-grid/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Poly Grid: Region Logic">
+<meta name="twitter:description" content="One rule, pure deduction: every numbered area fills exactly its count. 210 verified Fillomino grids, no guessing, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/poly-grid/shot-1.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Poly Grid: Region Logic",
+      "alternateName": "폴리 그리드: 영역 숫자 퍼즐",
+      "url": "https://astrabit-dev.github.io/poly-grid/",
+      "image": "https://astrabit-dev.github.io/poly-grid/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/poly-grid/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Android",
+      "operatingSystem": "Android",
+      "genre": "Puzzle",
+      "inLanguage": ["ko", "en"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "description": "Poly Grid is Fillomino, the polyomino number puzzle, for Android. Every cell takes a number, cells with the same number that touch form one area, and that area must hold exactly as many cells as its number says. 210 grids — 180 campaign stages across five worlds from 5×5 to 9×9 plus 30 date-seeded daily grids — each proved to have exactly one solution by two independent solvers and solvable without a single guess. Three boosters (hint, check, fill), five table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW", "availability": "https://schema.org/PreOrder" },
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "폴리 그리드는 어떤 퍼즐인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "폴리오미노 숫자 퍼즐 '필로미노(Fillomino)'입니다. 모든 칸에 숫자가 들어가고, 가로세로로 닿은 같은 숫자는 한 영역이 되며, 그 영역의 칸 수는 정확히 그 숫자와 같아야 합니다. 4는 네 칸, 2는 두 칸, 1은 혼자입니다. 모든 영역이 자기 숫자와 맞으면 격자가 완성됩니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "판이 몇 개이고 모두 풀 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "다섯 월드의 캠페인 180판(5×5에서 9×9까지)과 날짜로 시드를 정하는 데일리 30판, 모두 210판입니다. 모든 판은 합법적인 정답에서 출발해 만들었고 독립된 두 솔버로 정답이 하나뿐임을 확인했으며, 게임 엔진이 한 번도 찍지 않고 논리만으로 끝까지 풀 수 있다는 것까지 검증했습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "부스터는 무엇이 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "힌트는 논리로 확정된 칸 하나를 채우고, 점검은 정답이 될 수 없는 칸을 표시해 지우며, 영역 채우기는 이미 결정된 한 영역을 완성합니다. 되돌리기와 지우기는 언제나 공짜입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "구멍 뚫린 격자와 금색 점은 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "다섯 번째 월드부터 일부 칸이 뚫려 격자가 불규칙한 모양이 됩니다. 숫자의 뜻은 그대로이고 추리만 더 날카로워집니다. 금색 점이 찍힌 칸은 처음부터 잠긴 단서 칸입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 필요한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "폴리 그리드", "item": "https://astrabit-dev.github.io/poly-grid/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#08160f;--paper:#0e2119;--ink:#eef5f0;--ink2:#b9cbbf;--ink3:#8aa094;
+--mint:#78e0b0;--gold:#ffd76b;--coral:#f08a7a;--hair:#1e382e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+[data-lang="ko"] .en{display:none !important}
+[data-lang="en"] .ko{display:none !important}
+main{max-width:720px;margin:0 auto;padding:20px 18px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}
+.topbar a{color:var(--ink3);font-size:13px;text-decoration:none}
+.topbar a:hover{color:var(--ink)}
+.lang-toggle{display:inline-flex;border:1px solid var(--hair);border-radius:999px;background:transparent;
+cursor:pointer;padding:2px;gap:2px;font:inherit;font-size:12px;font-weight:600;color:var(--ink3)}
+.lang-toggle span{padding:2px 9px;border-radius:999px}
+[data-lang="ko"] .lang-toggle .t-ko,
+[data-lang="en"] .lang-toggle .t-en{background:rgba(120,224,176,.18);color:var(--ink)}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin:0 0 4px}
+h1{font-size:30px;line-height:1.25;margin:0 0 6px}
+h2{font-size:21px;margin:30px 0 10px;color:var(--mint)}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--gold);margin-top:8px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:18px 0 8px}
+.hero img{border-radius:14px}
+.lead{color:var(--ink2);margin:10px 0}
+.pill{display:inline-block;border:1px solid var(--hair);color:var(--ink2);border-radius:2px;
+padding:2px 10px;font-size:13px;text-decoration:none}
+.pill:hover{border-color:var(--mint);color:var(--ink)}
+.pill-soon{border-style:dashed;color:var(--ink3);cursor:default}
+.pill-soon:hover{border-color:var(--hair);color:var(--ink3)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.shots img{width:100%;height:auto;border-radius:8px;border:1px solid var(--hair)}
+table{width:100%;border-collapse:collapse;margin:10px 0}
+th,td{border-top:1px solid var(--hair);padding:8px 6px;text-align:left;vertical-align:top;font-size:15px}
+th{color:var(--mint);white-space:nowrap;font-weight:600}
+.q{margin:14px 0}
+.q b{display:block;font-size:15px;color:var(--mint)}
+footer{border-top:1px solid var(--hair);margin-top:40px;padding-top:14px;font-size:13px;color:var(--ink3)}
+footer a{color:var(--ink2)}
+</style>
+</head>
+<body>
+<main>
+  <nav class="topbar">
+    <a href="../">← Astrabit</a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </nav>
+  <p class="kicker">Astrabit · Android · 퍼즐</p>
+  <div class="hero">
+    <img src="icon.png" alt="폴리 그리드 앱 아이콘" width="88" height="88">
+    <div>
+      <h1><span class="ko" lang="ko">폴리 그리드: 영역 숫자 퍼즐</span><span class="en" lang="en">Poly Grid: Region Logic</span></h1>
+      <p class="kicker" style="text-transform:none;letter-spacing:0">Poly Grid — Region Logic</p>
+    </div>
+  </div>
+  <p class="lead ko" lang="ko">규칙은 하나, 찍을 일은 없습니다. 모든 칸에 숫자가 들어가고, 가로세로로 닿은 같은 숫자는 한 영역이 됩니다. 그 영역의 칸 수는 정확히 그 숫자와 같아야 합니다 — 4는 네 칸, 2는 두 칸, 1은 혼자. 모든 영역이 자기 숫자와 맞으면 격자가 완성됩니다.</p>
+  <p class="lead en" lang="en">One rule, no guessing. Every cell takes a number, and cells with the same number that touch form one area. That area has to hold exactly as many cells as the number says: a 4 spread over four connected cells, a 2 over two, a 1 alone. Fill the board until every area agrees with its number and the grid closes.</p>
+
+  <p><span class="pill pill-soon"><span class="ko" lang="ko">출시 준비 중 — Google Play</span><span class="en" lang="en">Coming soon on Google Play</span></span></p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="폴리 그리드 홈 화면: 숫자 타일 로고와 이어서 하기 버튼, 별·클리어·연속 현황, 오늘의 격자와 7일 출석 보상" width="540" height="960" loading="lazy">
+    <img src="shot-2.jpg" alt="폴리 그리드 플레이 화면: 8×8 격자에 숫자가 놓이고 영역이 색으로 켜진 모습, 숫자 팔레트와 힌트·점검·영역 채우기 버튼" width="540" height="960" loading="lazy">
+    <img src="shot-3.jpg" alt="폴리 그리드 격자 완성 화면: 별 세 개와 보상 +64 코인, 다음 스테이지 버튼" width="540" height="960" loading="lazy">
+  </div>
+
+  <h2><span class="ko" lang="ko">규칙 세 가지</span><span class="en" lang="en">Three rules</span></h2>
+  <ul>
+    <li class="ko" lang="ko">모든 칸에 1부터 가장 큰 숫자까지 숫자가 들어갑니다.</li>
+    <li class="en" lang="en">Every cell takes a number, from 1 up to the largest number on the board.</li>
+    <li class="ko" lang="ko">가로세로로 닿은 같은 숫자는 <strong>한 영역</strong>이 되고, 영역의 칸 수는 그 숫자와 <strong>정확히 같아야</strong> 합니다. 4는 네 칸, 2는 두 칸, 1은 혼자입니다.</li>
+    <li class="en" lang="en">Cells with the same number that touch orthogonally form <strong>one area</strong>, and that area must hold <strong>exactly as many cells</strong> as its number: a 4 over four connected cells, a 2 over two, a 1 alone.</li>
+    <li class="ko" lang="ko">모든 영역이 자기 숫자와 맞으면 격자가 완성됩니다. 숫자를 넘긴 영역은 곧바로 붉게 맥동합니다.</li>
+    <li class="en" lang="en">When every area agrees with its number, the grid is complete. An area that grows past its number pulses red at once.</li>
+  </ul>
+  <p class="ko" lang="ko">아래 숫자 팔레트에서 숫자를 고르고 칸을 누르거나, 여러 칸을 드래그해 같은 숫자로 이어서 칠하세요. 숫자가 든 칸에서 드래그를 시작하면 지나가는 빈 칸에 그 숫자가 복사됩니다. 영역은 자라면서 색이 옅게 깔리고, 칸 수가 숫자와 맞는 순간 또렷하게 켜집니다. 영역이 완성될 때마다 연속 보너스, 불꽃, 은은한 종소리가 울립니다.</p>
+  <p class="en" lang="en">Pick a number from the palette and tap a cell, or drag across cells to paint a run of the same number. Start a drag on a filled cell to copy its number into the empty cells you pass. Areas tint themselves as they grow and light up the moment they match their number. Each closed area brings a combo, a burst of sparks and a soft chime.</p>
+
+  <h2><span class="ko" lang="ko">무엇이 들어 있나</span><span class="en" lang="en">What is inside</span></h2>
+  <table>
+    <tr><th><span class="ko" lang="ko">판</span><span class="en" lang="en">Grids</span></th><td><span class="ko" lang="ko">다섯 월드 × 36 = 캠페인 180판 + 날짜로 시드를 정하는 데일리 30판, 모두 210판.</span><span class="en" lang="en">Five worlds × 36 = 180 campaign stages plus 30 date-seeded daily grids — 210 in all.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">월드</span><span class="en" lang="en">Worlds</span></th><td><span class="ko" lang="ko">5×5 첫 보드에서 9×9 격자 현자까지. 다섯 번째 월드부터 일부 칸이 뚫려 격자가 불규칙한 모양이 됩니다 — 숫자의 뜻은 그대로, 추리는 더 날카롭게.</span><span class="en" lang="en">A 5×5 first board up to the 9×9 Grid Sage. From the fifth world some cells are punched out, so the board turns irregular — same rule, sharper deduction.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">도구</span><span class="en" lang="en">Tools</span></th><td><span class="ko" lang="ko">힌트(논리로 확정된 칸 하나) · 점검(정답이 될 수 없는 칸을 표시하고 지우기) · 영역 채우기(이미 결정된 한 영역 완성). 되돌리기와 지우기는 언제나 공짜입니다.</span><span class="en" lang="en">Hint (fills one cell that logic forces) · Check (clears the cells that cannot be in the answer) · Fill (completes one area that is already decided). Undo and erase are always free.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">그 밖에</span><span class="en" lang="en">And more</span></th><td><span class="ko" lang="ko">연속 보너스와 불꽃, 탁자 테마 5종(에메랄드에서 코랄까지), 업적 16종, 일일 퀘스트, 7일 출석 보상, 효과음·진동 설정, 한국어와 영어.</span><span class="en" lang="en">Combos and sparks, five table themes (Emerald to Coral), 16 awards, daily quests, a seven-day attendance streak, sound and vibration toggles, Korean and English.</span></td></tr>
+  </table>
+
+  <h2><span class="ko" lang="ko">정답이 하나뿐인 판만 넣었습니다</span><span class="en" lang="en">Only grids with a single answer</span></h2>
+  <p class="ko" lang="ko">모든 판은 합법적인 정답에서 출발해 만들었고, 독립된 두 솔버로 해의 개수를 세어 정확히 하나인 판만 남겼습니다. 게임 엔진이 전파와 추론만으로, 한 번도 찍지 않고 끝까지 풀 수 있을 때까지 다듬었습니다. 210판 전부에 대해 그 확인을 마쳤습니다.</p>
+  <p class="en" lang="en">Every grid was generated from a legal answer and proved by two independent solvers to have exactly one solution, then refined until the deduction engine finishes it without a single guess. All 210 grids passed that check.</p>
+
+  <h2><span class="ko" lang="ko">오프라인, 계정 없음</span><span class="en" lang="en">Offline, no account</span></h2>
+  <p class="ko" lang="ko">게임 전체가 앱 안에 있고 기록은 기기의 저장소에만 남습니다. 계정도 로그인도 서버도 없습니다. 캠페인에는 시간을 재촉하는 타이머가 없습니다 — 천천히 풀어도 격자는 그대로 있습니다.</p>
+  <p class="en" lang="en">The whole game ships inside the app and progress stays in the device's storage. No account, no sign-in, no server. There is no timer pressing you in the campaign — the grid will still be there.</p>
+
+  <h2><span class="ko" lang="ko">자주 묻는 것</span><span class="en" lang="en">Frequently asked</span></h2>
+  <div class="q"><b><span class="ko" lang="ko">폴리 그리드는 어떤 퍼즐인가요?</span><span class="en" lang="en">What kind of puzzle is Poly Grid?</span></b><span class="ko" lang="ko">폴리오미노 숫자 퍼즐 ‘필로미노(Fillomino)’입니다. 모든 칸에 숫자가 들어가고, 가로세로로 닿은 같은 숫자는 한 영역이 되며, 그 영역의 칸 수는 정확히 그 숫자와 같아야 합니다.</span><span class="en" lang="en">Poly Grid is Fillomino, the polyomino number puzzle. Every cell takes a number, touching cells with the same number form one area, and that area must hold exactly as many cells as its number says.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">판이 몇 개이고 모두 풀 수 있나요?</span><span class="en" lang="en">How many grids are there, and are they all solvable?</span></b><span class="ko" lang="ko">캠페인 180판과 날짜로 시드를 정하는 데일리 30판, 모두 210판입니다. 모든 판은 독립된 두 솔버로 정답이 하나뿐임을 확인했고, 한 번도 찍지 않고 논리만으로 풀린다는 것까지 검증했습니다.</span><span class="en" lang="en">180 campaign stages and 30 date-seeded daily grids — 210 in all. Every grid was proved by two independent solvers to have exactly one answer and was verified solvable without a single guess.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">부스터는 무엇이 있나요?</span><span class="en" lang="en">What boosters are there?</span></b><span class="ko" lang="ko">힌트는 논리로 확정된 칸 하나를 채우고, 점검은 정답이 될 수 없는 칸을 표시해 지우며, 영역 채우기는 이미 결정된 한 영역을 완성합니다. 되돌리기와 지우기는 언제나 공짜입니다.</span><span class="en" lang="en">Hint fills one cell that logic forces, Check clears the cells that cannot be in the answer, and Fill completes one area that is already decided. Undo and erase are always free.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">구멍 뚫린 격자와 금색 점은 무엇인가요?</span><span class="en" lang="en">What are the holes and gold dots?</span></b><span class="ko" lang="ko">다섯 번째 월드부터 일부 칸이 뚫려 격자가 불규칙한 모양이 됩니다. 숫자의 뜻은 그대로이고 추리만 더 날카로워집니다. 금색 점이 찍힌 칸은 처음부터 잠긴 단서 칸입니다.</span><span class="en" lang="en">From the fifth world some cells are punched out, so the board turns irregular while the numbers keep exactly the same meaning. A cell with a small gold dot is a locked clue from the start.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">인터넷이 필요한가요?</span><span class="en" lang="en">Does it need the internet?</span></b><span class="ko" lang="ko">아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다.</span><span class="en" lang="en">No. The game is inside the app and progress stays on your device. No account, no sign-in.</span></div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a><br>
+    Astrabit · com.astrabit.polygrid · <a href="mailto:codepanda2020@gmail.com">codepanda2020@gmail.com</a> ·
+    <a href="https://astrabit-dev.github.io/">다른 게임 보기</a>
+  </footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>
