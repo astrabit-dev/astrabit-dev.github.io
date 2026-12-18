@@ -323,7 +323,7 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/almadang/
 
-## Dupseok: Honest Claw Machine
+### Dupseok: Honest Claw Machine
 - Package: com.astrabit.dupseok
 - One line: an arcade claw machine that never hides its grip — slide, drop, and the three prongs close the moment they touch a plushie, and a miss says exactly why.
 - Details: twelve plushies in four sets, five grabs a day plus three more for a completed set; no coin purchases and no paid claw upgrades; banners on the home and collection screens, one intermission between days and one optional rewarded ad, never during a grab; fully offline, no account.
@@ -350,8 +350,6 @@
 - Details: 180 campaign stages across five worlds (First Thread 5x5, Cotton Route 6x6, Salt Wall 6x6 with walls, Anchor Bay 7x7 with walls and anchors, Pearl Cathedral 8x8) plus 30 daily loops, 210 in all; every board was generated from a legal loop and refined until the shipped engine finishes it by propagation and refutation, which also proves the answer unique; three boosters (hint, check, scan), five themes, 16 awards, daily quests and seven-day rewards; fully offline.
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.pearlloop
 - Page: https://astrabit-dev.github.io/pearl-loop/
-
-- Privacy policies: https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean), where slug is color-gate-jam, ring-unlock, neon-flask, prism-tangle, bolt-pop, tile-bloom, arrow-dash, glow-flow, volt-weave, firefly-garden, frost-drift, lumen-mosaic, lantern-bridge, crate-compass, ray-bounce, trace-pulse, laser-path, aqua-level, vesper-lights, chromafill, pulse-bridge, crown-grid, quadra, flipbit, tessera, halo-loop, coral-tide, sumi-rooms, ninefold, sunmoss, calc-cage, mine-grid, pearlrest, ramp-nine, byeoldam, snowbake, pigeonhole, shade-grid, pearl-loop, dupseok, bip, gitbaram, hanareum, almadang, kkotsullae, domino-grid, iseultteul.
 
 ### Gitbaram: Canyon Glide
 - Package: com.astrabit.gitbaram
@@ -387,6 +385,10 @@
 - Details: eight plants (haircap moss, stonecrop, maidenhair fern, clover, violet, lily of the valley, golden mushroom, selaginella) with three growth stages each; four keepsakes (pebble, twig, mossy stone, tiny lantern) that gate certain blooms; three jars (4, 5 and 6 spots) with growth bonuses; a herbarium, spores earned by harvesting with a 1–3 star care rating, daily sprout bonus; no fail state; banners in menus, an interstitial every third harvest and an optional rewarded dew spring; fully offline, no account.
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/iseultteul/
+
+## Privacy policies
+
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.
 
 ## Site
 

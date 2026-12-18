@@ -25,7 +25,7 @@ flipbit
 frost-drift
 glow-flow
 halo-loop
-lantern-bridge
+lantern-logic
 lumen-mosaic
 mine-grid
 neon-flask
