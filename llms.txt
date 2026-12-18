@@ -400,9 +400,16 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/poly-grid/
 
+### Geurimjaru: Shadow Play Idle RPG
+- Package: com.astrabit.geurimjaru
+- One line: a shadow-play idle RPG on a backlit paper screen — a small paper-cut swordsman walks through twelve acts on his own, cutting shadows and gathering coins.
+- Details: twelve acts from Quiet Village to Long Night's End with twelve shadow creatures and three bosses (Goblin Chief, Shadow Tiger, King of the Long Night); auto battle with no fail state; seven claps raise an encore (8 s of faster attacks and extra coins); four upgrades (blade, footwork, gat hat, drum); three boss masks for permanent bonuses; offline coins accumulate while away (up to 8 hours); daily first-clear bonus; records screen; banners outside play, an interstitial every third clear with a 90 s cooldown, and an optional rewarded encore; fully offline, no account.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/geurimjaru/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.
 
 ## Site
 
