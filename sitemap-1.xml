@@ -1070,4 +1070,24 @@
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/yurigyeol/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/yurigyeol/privacy.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/yurigyeol/terms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/yurigyeol/licences.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

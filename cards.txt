@@ -60,3 +60,4 @@ sowonyeon
 bammul
 hongsi
 slash-grid
+yurigyeol

@@ -442,9 +442,16 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/slash-grid/
 
+### Yurigyeol: Stained Glass
+- Package: com.astrabit.yurigyeol
+- One line: a calm stained glass mosaic — pick a glass jar, tap shards of the same colour on the lead lines and fill twelve windows, each gathering five to eight glasses into its own little story.
+- Details: twelve windows (Sunrise, Butterfly Garden, Whale Song, Magpie and Pine, Carp in the Pond, Moonlit Owl, Forest Deer, Hibiscus, Crane above the Clouds, Comet, Cat on the Roof, Lighthouse) unlocked with stars; empty shards show a pale ghost of their colour, wrong taps only count as slips, numbers can be shown on every shard; three stars for no slips, two for one or two, one otherwise; an opt-in rewarded video gives a light touch-up that clears slips for three stars; four moods of light (Morning, Midday, Dusk, Moonlight) opened with stars; a daily featured window paying a bonus star on its first finish; a gallery with a large view of finished windows and a records screen; banners outside the window screen, an interstitial every third completion after 60 seconds and a 90-second gap (at most three a session); fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/yurigyeol/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 
