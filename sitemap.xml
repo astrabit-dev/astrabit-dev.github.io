@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -1064,5 +1064,10 @@
     <loc>https://astrabit-dev.github.io/poly-grid/privacy-ko.html</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/slash-grid/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

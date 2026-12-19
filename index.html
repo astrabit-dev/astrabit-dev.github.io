@@ -482,6 +482,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#doheuk"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 62,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#slashgrid"
+     }
     }
    ]
   },
@@ -2008,6 +2015,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#slashgrid",
+   "name": "Slash Grid: Diagonal Logic",
+   "alternateName": "슬래시 그리드: 대각선 논리 퍼즐",
+   "url": "https://astrabit-dev.github.io/slash-grid/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Puzzle",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "Slash Grid is Gokigen Naname (Slant), the diagonal logic puzzle, for Android. Every cell takes one diagonal, a number on a corner is the exact count of diagonals that touch it, and the diagonals may never close a loop. 210 grids — 180 campaign stages across five worlds from 5×5 to 8×8 plus 30 date-seeded daily grids — each proved to have exactly one solution by two independent solvers and solvable without a single guess. Three boosters (hint, check, scan), four table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2214,6 +2245,7 @@
   .card[data-game="bammul"] { --glow: rgba(224, 145, 79, .18); --edge: rgba(242, 231, 208, .42); }
   .card[data-game="hongsi"] { --glow: rgba(232, 111, 90, .18); --edge: rgba(232, 111, 90, .45); }
   .card[data-game="doheuk"] { --glow: rgba(176, 98, 70, .20); --edge: rgba(198, 207, 182, .45); }
+  .card[data-game="slash-grid"] { --glow: rgba(95, 216, 240, .20); --edge: rgba(255, 215, 107, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2337,11 +2369,52 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열여섯 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Forty-five are on Google Play today; sixteen more are on the way.</p>
+        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열일곱 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Forty-five are on Google Play today; seventeen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="slash-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#121e33"/>
+              <g fill="#172741" stroke="#2b4a70" stroke-width=".7">
+                <rect x="10" y="10" width="8" height="8" rx="1.8"/><rect x="20" y="10" width="8" height="8" rx="1.8"/><rect x="30" y="10" width="8" height="8" rx="1.8"/>
+                <rect x="10" y="20" width="8" height="8" rx="1.8"/><rect x="20" y="20" width="8" height="8" rx="1.8"/><rect x="30" y="20" width="8" height="8" rx="1.8"/>
+                <rect x="10" y="30" width="8" height="8" rx="1.8"/><rect x="20" y="30" width="8" height="8" rx="1.8"/><rect x="30" y="30" width="8" height="8" rx="1.8"/>
+              </g>
+              <g stroke-width="1.8" stroke-linecap="round" fill="none">
+                <path d="M11.5 16.5 16.5 11.5" stroke="#5fd8f0"/><path d="M21.5 11.5 26.5 16.5" stroke="#ffd76b"/><path d="M31.5 16.5 36.5 11.5" stroke="#5fd8f0"/>
+                <path d="M11.5 26.5 16.5 21.5" stroke="#ffd76b"/><path d="M21.5 21.5 26.5 26.5" stroke="#5fd8f0"/><path d="M31.5 26.5 36.5 21.5" stroke="#ffd76b"/>
+                <path d="M11.5 36.5 16.5 31.5" stroke="#5fd8f0"/><path d="M21.5 31.5 26.5 36.5" stroke="#ffd76b"/><path d="M31.5 36.5 36.5 31.5" stroke="#5fd8f0"/>
+              </g>
+              <g fill="#ffd76b"><circle cx="9.5" cy="9.5" r="1.3"/><circle cx="38.5" cy="9.5" r="1.3"/><circle cx="9.5" cy="38.5" r="1.3"/><circle cx="38.5" cy="38.5" r="1.3"/></g>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">슬래시 그리드: 대각선 논리 퍼즐</span><span class="en" lang="en">Slash Grid: Diagonal Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">칸마다 사선 하나, 꼭짓점 숫자는 닿는 선의 수. 고리 없이 푸는 사선 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">One diagonal per cell, corner numbers count the lines that touch them — a Gokigen Naname logic puzzle with 210 machine-checked grids.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210 판 · 매일 새 격자</li>
+            <li class="en" lang="en">210 grids · daily grid</li>
+            <li class="ko" lang="ko">5개 세계 5×5 → 8×8</li>
+            <li class="en" lang="en">Five worlds, 5×5 to 8×8</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="slash-grid/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="slash-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="slash-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.slashgrid</p>
+        </article>
         <article class="card" data-game="poly-grid">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
