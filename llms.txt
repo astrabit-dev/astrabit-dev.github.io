@@ -407,6 +407,34 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/geurimjaru/
 
+### Sowonyeon: Wish Kite
+- Package: com.astrabit.sowonyeon
+- One line: a winter kite-flying game — drag a Korean shield kite from a snowy hill into a wish ring and hold it inside until the knot ties; twelve nights to the winter solstice.
+- Details: twelve nights (Above the Village, Magpie Ridge, The Wind Road, Pine Forest, Snow Squall, The Bell Tower, Moon Shadow, Constellations, The Ridge, The Frozen Pond, The Last Lantern, Winter Solstice) and five kites (Obang, Taegeuk, Plum, Celadon, Gold-leaf, unlocked with stardust); the wind pushes the kite even while you hold still, magpies cross the line and snow clouds throw lightning; touching a hazard or letting the kite sink costs one of three lanterns; a wind log of twelve cards; banners at the bottom, an occasional interstitial between nights, and an opt-in rewarded video to keep flying after a fall; fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/sowonyeon/
+
+### Bammul: Night Lake Fishing
+- Package: com.astrabit.bammul
+- One line: a quiet night-fishing game on a moonlit lake — read the shadows under the water, cast toward one, strike when the float dips and answer every pull to land twelve fish.
+- Details: twelve fish from the minnow to the moon-scale, each page recording its longest and heaviest catch; five depths, with taps higher on the screen casting deeper; fish fight through ripples rather than a bar — tap the moment a ripple reaches the float to reel in; four pieces of gear (rod, line, lantern, basket) upgraded with light scales; a daily "water light" fish worth double; banners, an interstitial every third catch with a 70-second gap, and an opt-in rewarded video; fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/bammul/
+
+### Hongsi: Paper Friend
+- Package: com.astrabit.hongsi
+- One line: a paper-craft pet game — feed, wash, play ball with and tuck in Hongsi, a little friend who lives in a room cut from layers of paper, and decorate the room with things bought with saved chestnuts.
+- Details: four care actions (feed, wash, play, sleep) and a ball game where you drag and throw and tap the floor to call Hongsi; grows through four looks from gam-al to big Hongsi and fills twelve memory cards; decorate the room by placing and moving furniture anywhere on the floor; no login and no purchases; ads shown, with ad privacy settings changeable in the game's settings; Korean and English in-game; fully offline, progress kept on the device.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/hongsi/
+
+### Doheuk: Pottery Wheel Studio
+- Package: com.astrabit.doheuk
+- One line: a quiet pottery game — shave the spinning clay wall down to a dashed outline with your fingertip and fire the piece before its moisture dries.
+- Details: twelve wares from a rice bowl to a moon jar (sabal, jongji, plate, flower pot, bell jar, onggi jar, tea bowl, vase, egg vase, maebyeong, water bottle, moon jar), each opening after one star on the previous form; stars for how close the wall sits to the dashed shape, and a crack with a one-line reason if you shave too thin; hold the pedal to speed the wheel; one vertical hand, 40 to 70 seconds a piece; records kept in localStorage; banners on the shelf, records and settings screens, one interstitial every third fired piece and an opt-in rewarded video for more water, never during play; fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/doheuk/
+
 ## Privacy policies
 
 Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave.

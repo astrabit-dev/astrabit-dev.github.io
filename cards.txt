@@ -56,3 +56,6 @@ domino-grid
 iseultteul
 poly-grid
 geurimjaru
+sowonyeon
+bammul
+hongsi
