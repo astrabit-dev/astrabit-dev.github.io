@@ -1125,4 +1125,24 @@
     <lastmod>2026-12-21</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/muttaebat/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/muttaebat/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/muttaebat/terms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/muttaebat/licences.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

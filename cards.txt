@@ -63,3 +63,4 @@ slash-grid
 yurigyeol
 bukullim
 range-grid
+muttaebat

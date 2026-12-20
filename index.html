@@ -510,6 +510,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#rangegrid"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 66,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#muttaebat"
+     }
     }
    ]
   },
@@ -2138,6 +2145,30 @@
     "@id": "https://astrabit-dev.github.io/#organization"
    },
    "sameAs": "https://astrabit-dev.github.io/range-grid/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#muttaebat",
+   "name": "Muttaebat: Tide Pool Diary",
+   "alternateName": "물때밭 — 조수 웅덩이 탐험",
+   "url": "https://astrabit-dev.github.io/muttaebat/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Casual",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A calm tide-pool field guide for a summer shore: tap rocks, seaweed, shells and sandy holes to wake the sea friends hiding underneath, fill twenty observation cards across five zones, earn a stamp for each zone, buy a Water Glass to make unfound spots shimmer, ask the Gull for the last friend, and meet Today's Tide each day. Fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2347,6 +2378,7 @@
   .card[data-game="slash-grid"] { --glow: rgba(95, 216, 240, .20); --edge: rgba(255, 215, 107, .5); }
   .card[data-game="yurigyeol"] { --glow: rgba(255, 249, 236, .20); --edge: rgba(230, 178, 60, .5); }
   .card[data-game="bukullim"] { --glow: rgba(184, 58, 38, .22); --edge: rgba(217, 164, 65, .55); }
+  .card[data-game="muttaebat"] { --glow: rgba(31, 95, 120, .24); --edge: rgba(127, 201, 204, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2470,8 +2502,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">마흔여덟 편을 Google Play에서 내려받을 수 있고, 열일곱 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Forty-eight are on Google Play today; seventeen more are on the way.</p>
+        <p class="ko" lang="ko">마흔여덟 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Forty-eight are on Google Play today; eighteen more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -2522,6 +2554,43 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.rangegrid</p>
+        </article>
+        <article class="card" data-game="muttaebat">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#1F5F78"/>
+              <ellipse cx="24" cy="29" rx="15" ry="9" fill="#7FC9CC" stroke="#172B30" stroke-width="2.2"/>
+              <ellipse cx="24" cy="28" rx="9.5" ry="5" fill="#D4EEF0"/>
+              <ellipse cx="24" cy="24.5" rx="7.5" ry="5" fill="#F2C98A" stroke="#172B30" stroke-width="2.2"/>
+              <circle cx="20.6" cy="19.6" r="1.5" fill="#172B30"/><circle cx="27.4" cy="19.6" r="1.5" fill="#172B30"/>
+              <path d="M31 24.5 q4.2 -2.6 5.2 -7.4 q2.6 1.8 1.2 5.6" fill="#F2C98A" stroke="#172B30" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M17 27 l-4.5 2.4 M17.4 29.6 l-4 3.2 M31 27 l4.5 2.4 M30.6 29.6 l4 3.2" stroke="#172B30" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="10.5" cy="10.5" r="1.4" fill="#FBFDF9"/><circle cx="37.5" cy="11" r="1.4" fill="#FBFDF9"/><circle cx="36" cy="37.5" r="1.4" fill="#F7E9BE"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">물때밭 — 조수 웅덩이 탐험</span><span class="en" lang="en">Muttaebat: Tide Pool Diary</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">썰물이 열어 준 바닷가 웅덩이에서 스무 친구를 만나는 조용한 탐험. 다섯 구역, 관찰 카드, 조수 노트, 오늘의 물때.</p>
+          <p class="tagline en" lang="en">A calm tide-pool field guide: five zones, twenty sea friends, observation cards, a daily tide and a Gull who hints.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">탐험·관찰</li>
+            <li class="en" lang="en">Exploration</li>
+            <li class="ko" lang="ko">구역 5곳 · 친구 20종 · 인장 5개</li>
+            <li class="en" lang="en">5 zones · 20 sea friends · 5 stamps</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="muttaebat/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="muttaebat/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="muttaebat/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.muttaebat</p>
         </article>
         <article class="card" data-game="slash-grid">
           <div class="card-head">
