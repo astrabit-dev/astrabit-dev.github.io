@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>레인지 그리드: 시야 논리 퍼즐 — 숫자가 보는 만큼 밝게, 추측 없는 210판 | Astrabit</title>
+<meta name="description" content="숫자가 정확히 그 수만큼의 밝은 칸을 보도록 어둠 블록을 놓는 쿠로마스(Range) 시야 논리 퍼즐 '레인지 그리드'. 캠페인 180판과 데일리 30판, 210판 전부 정답이 하나뿐임을 두 솔버로 검증. 오프라인, 계정 없이.">
+<meta name="author" content="Astrabit">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://astrabit-dev.github.io/range-grid/">
+<link rel="alternate" hreflang="ko" href="https://astrabit-dev.github.io/range-grid/">
+<link rel="alternate" hreflang="en" href="https://astrabit-dev.github.io/range-grid/">
+<link rel="alternate" hreflang="x-default" href="https://astrabit-dev.github.io/range-grid/">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta name="theme-color" content="#0b1f24">
+<link rel="icon" type="image/png" href="icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Astrabit">
+<meta property="og:title" content="레인지 그리드: 시야 논리 퍼즐 — 숫자가 보는 만큼 밝게. 210판, 오프라인.">
+<meta property="og:description" content="모든 칸은 밝은 칸이거나 어둠 블록. 숫자는 자기 자신을 포함해 위·아래·왼쪽·오른쪽으로 보이는 밝은 칸의 정확한 개수이고, 어둠 블록은 붙지 않으며 밝은 칸은 하나로 이어집니다. 추측 없는 시야 논리 퍼즐 210판.">
+<meta property="og:url" content="https://astrabit-dev.github.io/range-grid/">
+<meta property="og:image" content="https://astrabit-dev.github.io/range-grid/shot-1.jpg">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Range Grid: Sight Logic">
+<meta name="twitter:description" content="Place dark blocks so every number sees exactly its count of lit cells — 210 verified Kuromasu puzzles, no guessing, offline.">
+<meta name="twitter:image" content="https://astrabit-dev.github.io/range-grid/shot-1.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "name": "Range Grid: Sight Logic",
+      "alternateName": "레인지 그리드: 시야 논리 퍼즐",
+      "url": "https://astrabit-dev.github.io/range-grid/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.rangegrid",
+      "image": "https://astrabit-dev.github.io/range-grid/icon.png",
+      "screenshot": "https://astrabit-dev.github.io/range-grid/shot-1.jpg",
+      "applicationCategory": "GameApplication",
+      "gamePlatform": "Android",
+      "operatingSystem": "Android",
+      "genre": "Puzzle",
+      "inLanguage": ["ko", "en"],
+      "playMode": "SinglePlayer",
+      "numberOfPlayers": { "@type": "QuantitativeValue", "value": 1 },
+      "description": "Range Grid is Kuromasu (Range), the sight-logic puzzle, for Android. Every cell is either lit or a dark block: a numbered cell is always lit, its number is the exact count of lit cells it sees up, down, left and right — itself included — until a dark block or the edge stops the view, dark blocks never touch orthogonally, and all lit cells form one connected group. 210 boards — 180 campaign stages across six worlds from 5×5 to 8×8 plus 30 date-seeded daily grids — each generated from a legal answer, proved to have exactly one solution by two independent solvers and solvable without a single guess. From the third world gold-rimmed fixed dark anchors join the board. Tapping a number sweeps its sight rays across the grid with live sight and range readouts. Three boosters (hint, check, sight scan), six table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW", "availability": "https://schema.org/InStock" },
+      "publisher": { "@type": "Organization", "name": "Astrabit", "url": "https://astrabit-dev.github.io/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "레인지 그리드는 어떤 퍼즐인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "시야 논리 퍼즐 '쿠로마스(Kuromasu, Range)'입니다. 모든 칸은 밝은 칸이거나 어둠 블록입니다. 숫자 칸은 항상 밝은 칸이고, 그 숫자는 자기 자신을 포함해 어둠 블록이나 가장자리에 막히기 전까지 위·아래·왼쪽·오른쪽으로 보이는 밝은 칸의 정확한 개수입니다. 어둠 블록끼리는 가로세로로 붙을 수 없고, 모든 밝은 칸은 하나로 이어져야 합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "판이 몇 개이고 모두 풀 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "여섯 월드의 캠페인 180판(5×5에서 8×8까지)과 날짜로 시드를 정하는 데일리 30판, 모두 210판입니다. 모든 판은 합법적인 정답에서 출발해 만들었고 두 독립 솔버로 정답이 하나뿐임을 확인했으며, 한 번도 찍지 않고 논리만으로 끝까지 풀 수 있다는 것까지 검증했습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "부스터는 무엇이 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "힌트는 논리로 확정된 한 수를 이유와 함께 적용하고, 점검은 잘못 놓은 표시를 모두 지우며, 시야 스캔은 선택한 숫자가 시야 방향으로 확정하는 칸을 채웁니다. 되돌리기와 지우기는 언제나 공짜입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "금색 고정 앵커와 자동 밝은 칸 표시는 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "세 번째 월드부터 금색 테두리의 어둠 블록이 함께 놓입니다. 퍼즐이 고정한 '어둠 앵커'라 지울 수 없고, 시야에도 그대로 계산됩니다. 자동 밝은 칸 표시를 켜면 어둠 블록과 맞닿아 절대 어두워질 수 없는 칸에 작은 점이 찍힙니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 필요한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Astrabit", "item": "https://astrabit-dev.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "레인지 그리드", "item": "https://astrabit-dev.github.io/range-grid/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#07161a;--paper:#0d2228;--ink:#eef7f5;--ink2:#b3cdc9;--ink3:#83a09c;
+--mint:#6fe3c0;--cyan:#5fd8f0;--gold:#ffd76b;--coral:#f08a7a;--hair:#1c3b41}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+[data-lang="ko"] .en{display:none !important}
+[data-lang="en"] .ko{display:none !important}
+main{max-width:720px;margin:0 auto;padding:20px 18px 40px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px}
+.topbar a{color:var(--ink3);font-size:13px;text-decoration:none}
+.topbar a:hover{color:var(--ink)}
+.lang-toggle{display:inline-flex;border:1px solid var(--hair);border-radius:999px;background:transparent;
+cursor:pointer;padding:2px;gap:2px;font:inherit;font-size:12px;font-weight:600;color:var(--ink3)}
+.lang-toggle span{padding:2px 9px;border-radius:999px}
+[data-lang="ko"] .lang-toggle .t-ko,
+[data-lang="en"] .lang-toggle .t-en{background:rgba(111,227,192,.18);color:var(--ink)}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin:0 0 4px}
+h1{font-size:30px;line-height:1.25;margin:0 0 6px}
+h2{font-size:21px;margin:30px 0 10px;color:var(--mint)}
+h2::after{content:"";display:block;width:44px;height:3px;background:var(--gold);margin-top:8px}
+.hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:18px 0 8px}
+.hero img{border-radius:14px}
+.lead{color:var(--ink2);margin:10px 0}
+.pill{display:inline-block;border:1px solid var(--hair);color:var(--ink2);border-radius:2px;
+padding:2px 10px;font-size:13px;text-decoration:none}
+.pill:hover{border-color:var(--mint);color:var(--ink)}
+.pill-soon{border-style:dashed;color:var(--ink3);cursor:default}
+.pill-soon:hover{border-color:var(--hair);color:var(--ink3)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.shots img{width:100%;height:auto;border-radius:8px;border:1px solid var(--hair)}
+table{width:100%;border-collapse:collapse;margin:10px 0}
+th,td{border-top:1px solid var(--hair);padding:8px 6px;text-align:left;vertical-align:top;font-size:15px}
+th{color:var(--mint);white-space:nowrap;font-weight:600}
+.q{margin:14px 0}
+.q b{display:block;font-size:15px;color:var(--mint)}
+footer{border-top:1px solid var(--hair);margin-top:40px;padding-top:14px;font-size:13px;color:var(--ink3)}
+footer a{color:var(--ink2)}
+</style>
+</head>
+<body>
+<main>
+  <nav class="topbar">
+    <a href="../">← Astrabit</a>
+    <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Language / 언어">
+      <span class="t-ko">KO</span><span class="t-en">EN</span>
+    </button>
+  </nav>
+  <p class="kicker">Astrabit · Android · 퍼즐</p>
+  <div class="hero">
+    <img src="icon.png" alt="레인지 그리드 앱 아이콘" width="88" height="88">
+    <div>
+      <h1><span class="ko" lang="ko">레인지 그리드: 시야 논리 퍼즐</span><span class="en" lang="en">Range Grid: Sight Logic</span></h1>
+      <p class="kicker" style="text-transform:none;letter-spacing:0">Range Grid — Sight Logic</p>
+    </div>
+  </div>
+  <p class="lead ko" lang="ko">숫자가 정확히 그 수만큼의 밝은 칸을 보도록 어둠 블록을 놓으세요. 모든 칸은 밝은 칸이거나 어둠 블록입니다. 숫자 칸은 항상 밝은 칸이고, 그 숫자는 자기 자신을 포함해 어둠 블록이나 가장자리에 막히기 전까지 위·아래·왼쪽·오른쪽으로 보이는 밝은 칸의 정확한 개수입니다. 어둠 블록끼리는 붙을 수 없고, 모든 밝은 칸은 하나로 이어져야 합니다.</p>
+  <p class="lead en" lang="en">Place dark blocks so every number sees exactly its count of lit cells. Every cell is either lit or a dark block. A numbered cell is always lit, and its number is the exact count of lit cells it can see up, down, left and right — itself included — until a dark block or the edge gets in the way. Dark blocks never touch, and all lit cells must join into one connected group.</p>
+
+  <p><a class="pill" href="https://play.google.com/store/apps/details?id=com.astrabit.rangegrid&amp;referrer=utm_source%3Dastrabit_web%26utm_medium%3Dreferral%26utm_campaign%3Drangegrid" target="_blank" rel="noopener"><span class="ko" lang="ko">Google Play에서 내려받기</span><span class="en" lang="en">Get it on Google Play</span></a></p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="레인지 그리드 홈 화면: 숫자와 금색 앵커가 놓인 격자 로고와 이어서 하기 버튼, 별·클리어·연속 현황, 오늘의 챌린지와 7일 출석 보상" width="540" height="960" loading="lazy">
+    <img src="shot-2.jpg" alt="레인지 그리드 플레이 화면: 7×7 격자에서 11 숫자 칸의 시야 광선이 가로세로로 뻗고 '시야 8 · 범위 8–11 · 목표 11' 상태가 표시된 모습, 밝은 칸·어둠 블록·비우기 모드와 힌트·점검·시야 스캔 버튼" width="540" height="960" loading="lazy">
+    <img src="shot-3.jpg" alt="레인지 그리드 격자 완성 화면: 별 세 개와 모든 숫자가 제 시야와 맞았다는 문구, 보상 +64 코인, 홈·다음 스테이지 버튼" width="540" height="960" loading="lazy">
+  </div>
+
+  <h2><span class="ko" lang="ko">규칙 세 가지</span><span class="en" lang="en">Three rules</span></h2>
+  <ul>
+    <li class="ko" lang="ko">모든 칸은 밝은 칸이거나 어둠 블록입니다. 숫자 칸은 항상 밝은 칸입니다.</li>
+    <li class="en" lang="en">Every cell is either lit or a dark block. A numbered cell is always lit.</li>
+    <li class="ko" lang="ko">숫자는 자기 자신을 포함해, 어둠 블록이나 가장자리에 막히기 전까지 위·아래·왼쪽·오른쪽으로 보이는 밝은 칸의 <strong>정확한 개수</strong>입니다.</li>
+    <li class="en" lang="en">A number is the <strong>exact count</strong> of lit cells it sees up, down, left and right — itself included — until a dark block or the edge stops the view.</li>
+    <li class="ko" lang="ko">어둠 블록끼리는 가로세로로 <strong>붙을 수 없고</strong>, 모든 밝은 칸은 <strong>하나로 이어져야</strong> 합니다. 규칙을 어기면 칸이 빨갛게 번쩍입니다.</li>
+    <li class="en" lang="en">Dark blocks may <strong>never touch</strong> orthogonally, and all lit cells must form <strong>one connected group</strong>. Broken rules flash red on the guilty cells.</li>
+  </ul>
+  <p class="ko" lang="ko">아래에서 밝은 칸 · · 어둠 블록 ■ · 비우기 × 중 하나를 고른 뒤 칸을 누르거나 드래그해 표시합니다. 같은 표시를 다시 누르면 지워지고, 숫자 칸과 금색 테두리의 고정 앵커는 바꿀 수 없습니다. 숫자 칸을 누르거나 가리키면 시야 광선이 격자 위를 훑고, 상태 줄에 지금 확보된 시야와 최소–최대 범위, 필요한 숫자를 보여 줍니다 — 만족하면 에메랄드, 확정할 수 있으면 청록, 불가능하면 코랄입니다. 숫자가 차례로 만족될 때마다 연속 보너스가 쌓이고, 네 번이 넘으면 피버 타임이 터집니다.</p>
+  <p class="en" lang="en">Pick Light ·, Dark ■ or Erase × below and tap or drag across cells to mark them; tap the same mark again to clear it, while numbered cells and gold-rimmed fixed anchors cannot be changed. Tap or hover a number and its sight rays sweep the board while the status line shows the sight it holds so far, its min–max range and the number it needs — emerald when satisfied, cyan when currently exact or forced, coral when impossible. Every clue that settles adds to a combo, and at four a fever rush takes over.</p>
+
+  <h2><span class="ko" lang="ko">무엇이 들어 있나</span><span class="en" lang="en">What is inside</span></h2>
+  <table>
+    <tr><th><span class="ko" lang="ko">판</span><span class="en" lang="en">Puzzles</span></th><td><span class="ko" lang="ko">여섯 월드 × 30 = 캠페인 180판 + 날짜로 시드를 정하는 데일리 30판, 모두 210판.</span><span class="en" lang="en">Six worlds × 30 = 180 campaign stages plus 30 date-seeded daily grids — 210 in all.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">월드</span><span class="en" lang="en">Worlds</span></th><td><span class="ko" lang="ko">첫 시야(5×5) · 그림자 모서리(6×6) · 닻 내린 어둠(6×6) · 광선 길(7×7) · 깊은 시선(8×8) · 시야의 달인(8×8). 세 번째 월드부터 금색 테두리의 고정 어둠 앵커가 함께 놓여 힌트이자 제약이 됩니다.</span><span class="en" lang="en">First Light (5×5) · Shadow Corners (6×6) · Anchored Dark (6×6) · Beam Lanes (7×7) · Deep Sight (8×8) · Sight Master (8×8). From the third world gold-rimmed fixed dark anchors join the board as a guide and a constraint.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">도구</span><span class="en" lang="en">Tools</span></th><td><span class="ko" lang="ko">힌트(논리로 확정된 한 수를 이유와 함께 적용) · 점검(잘못 놓은 표시를 모두 지움) · 시야 스캔(선택한 숫자가 시야 방향으로 확정하는 칸을 채움). 규칙 경고와 자동 밝은 칸 표시는 설정에서 켜고 끕니다. 되돌리기와 지우기는 언제나 공짜입니다.</span><span class="en" lang="en">Hint (applies one move that logic forces, with its reason) · Check (clears every wrong mark) · Sight Scan (fills what the selected clue already forces along its sight lines). Rule warnings and auto-light hints can be toggled in settings. Undo and erase are always free.</span></td></tr>
+    <tr><th><span class="ko" lang="ko">그 밖에</span><span class="en" lang="en">And more</span></th><td><span class="ko" lang="ko">콤보와 피버 타임, 탁자 테마 6종(에메랄드에서 서리까지), 업적 16종, 일일 퀘스트, 7일 출석 보상, 효과음·진동 설정, 한국어와 영어.</span><span class="en" lang="en">Combos and a fever rush, six table themes (Emerald to Frost), 16 awards, daily quests, a seven-day attendance streak, sound and vibration toggles, Korean and English.</span></td></tr>
+  </table>
+
+  <h2><span class="ko" lang="ko">정답이 하나뿐인 판만 넣었습니다</span><span class="en" lang="en">Only grids with a single answer</span></h2>
+  <p class="ko" lang="ko">모든 판은 합법적인 정답에서 출발해 만들었고, 독립된 두 솔버로 해의 개수를 세어 정확히 하나인 판만 남겼습니다. 게임 엔진이 전파와 추론만으로, 한 번도 찍지 않고 끝까지 풀 수 있을 때까지 다듬었습니다. 210판 전부에 대해 그 확인을 마쳤습니다.</p>
+  <p class="en" lang="en">Every grid was generated from a legal answer and proved by two independent solvers to have exactly one solution, then refined until the deduction engine finishes it without a single guess. All 210 grids passed that check.</p>
+
+  <h2><span class="ko" lang="ko">오프라인, 계정 없음</span><span class="en" lang="en">Offline, no account</span></h2>
+  <p class="ko" lang="ko">게임 전체가 앱 안에 있고 기록은 기기의 저장소에만 남습니다. 계정도 로그인도 서버도 없습니다. 캠페인에는 시간을 재촉하는 타이머가 없습니다 — 천천히 풀어도 격자는 그대로 있습니다.</p>
+  <p class="en" lang="en">The whole game ships inside the app and progress stays in the device's storage. No account, no sign-in, no server. There is no timer pressing you in the campaign — the grid will still be there.</p>
+
+  <h2><span class="ko" lang="ko">자주 묻는 것</span><span class="en" lang="en">Frequently asked</span></h2>
+  <div class="q"><b><span class="ko" lang="ko">레인지 그리드는 어떤 퍼즐인가요?</span><span class="en" lang="en">What kind of puzzle is Range Grid?</span></b><span class="ko" lang="ko">시야 논리 퍼즐 ‘쿠로마스(Kuromasu, Range)’입니다. 모든 칸은 밝은 칸이거나 어둠 블록이고, 숫자 칸은 항상 밝은 칸이며, 그 숫자는 자기 자신을 포함해 어둠 블록이나 가장자리에 막히기 전까지 위·아래·왼쪽·오른쪽으로 보이는 밝은 칸의 정확한 개수입니다.</span><span class="en" lang="en">Range Grid is Kuromasu (Range), the sight-logic puzzle. Every cell is either lit or a dark block, a numbered cell is always lit, and its number is the exact count of lit cells it sees up, down, left and right — itself included — until a dark block or the edge stops the view.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">판이 몇 개이고 모두 풀 수 있나요?</span><span class="en" lang="en">How many grids are there, and are they all solvable?</span></b><span class="ko" lang="ko">캠페인 180판과 날짜로 시드를 정하는 데일리 30판, 모두 210판입니다. 모든 판은 독립된 두 솔버로 정답이 하나뿐임을 확인했고, 한 번도 찍지 않고 논리만으로 풀린다는 것까지 검증했습니다.</span><span class="en" lang="en">180 campaign stages and 30 date-seeded daily grids — 210 in all. Every grid was proved by two independent solvers to have exactly one answer and was verified solvable without a single guess.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">부스터는 무엇이 있나요?</span><span class="en" lang="en">What boosters are there?</span></b><span class="ko" lang="ko">힌트는 논리로 확정된 한 수를 이유와 함께 적용하고, 점검은 잘못 놓은 표시를 모두 지우며, 시야 스캔은 선택한 숫자가 시야 방향으로 확정하는 칸을 채웁니다. 되돌리기와 지우기는 언제나 공짜입니다.</span><span class="en" lang="en">Hint applies one move that logic forces with its reason, Check clears every wrong mark on the board, and Sight Scan fills what the selected clue already forces along its sight lines. Undo and erase are always free.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">금색 고정 앵커와 자동 밝은 칸 표시는 무엇인가요?</span><span class="en" lang="en">What are the gold anchors and auto-light hints?</span></b><span class="ko" lang="ko">세 번째 월드부터 금색 테두리의 어둠 블록이 함께 놓입니다. 퍼즐이 고정한 ‘어둠 앵커’라 지울 수 없고, 시야에도 그대로 계산됩니다. 자동 밝은 칸 표시를 켜면 어둠 블록과 맞닿아 절대 어두워질 수 없는 칸에 작은 점이 찍힙니다.</span><span class="en" lang="en">From the third world, some dark blocks are drawn with a gold rim. They are fixed by the puzzle, cannot be erased, and count towards every sight line. With auto-light hints on, cells that touch a dark block — and so can never be dark — carry a small dot.</span></div>
+  <div class="q"><b><span class="ko" lang="ko">인터넷이 필요한가요?</span><span class="en" lang="en">Does it need the internet?</span></b><span class="ko" lang="ko">아닙니다. 게임 전체가 앱 안에 있고 기록은 기기에만 저장됩니다. 계정도 로그인도 없습니다.</span><span class="en" lang="en">No. The game is inside the app and progress stays on your device. No account, no sign-in.</span></div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="privacy-ko.html">개인정보처리방침</a><br>
+    Astrabit · com.astrabit.rangegrid · <a href="mailto:codepanda2020@gmail.com">codepanda2020@gmail.com</a> ·
+    <a href="https://astrabit-dev.github.io/">다른 게임 보기</a>
+  </footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    function apply(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang);
+    }
+    try {
+      var saved = localStorage.getItem('astrabit.lang');
+      if (saved === 'en' || saved === 'ko') apply(saved);
+    } catch (e) {}
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-lang') === 'en' ? 'ko' : 'en';
+      apply(next);
+      try { localStorage.setItem('astrabit.lang', next); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

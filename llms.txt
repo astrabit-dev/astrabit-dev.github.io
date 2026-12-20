@@ -397,7 +397,7 @@
 - Package: com.astrabit.polygrid
 - One line: a Fillomino polyomino number puzzle — every cell takes a number, touching cells with the same number form one area, and that area must hold exactly as many cells as its number says.
 - Details: 210 grids — 180 campaign stages across five worlds from 5×5 to 9×9 plus 30 date-seeded daily grids; every grid was generated from a legal answer, proved by two independent solvers to have exactly one solution and proved solvable without a single guess; from the fifth world some cells are punched out and clue cells carry a small gold dot; tap a number and a cell or drag to paint a run of one number, and start a drag on a filled cell to copy its number; areas tint as they grow, light up when their count matches and pulse red when oversized; three boosters (hint, check, fill), five table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.polygrid
 - Page: https://astrabit-dev.github.io/poly-grid/
 
 ### Geurimjaru: Shadow Play Idle RPG
@@ -439,8 +439,15 @@
 - Package: com.astrabit.slashgrid
 - One line: a diagonal logic puzzle (Gokigen Naname / Slant) — every cell holds a '/' or a '\' slash, a number on a corner is the exact count of slashes that touch it, and the slashes may never close a loop.
 - Details: 210 stages — 180 campaign stages over five worlds (5×5 First Slash, 6×6 Crossed Lines, 7×7 Golden Anchors, 8×8 Loop Trap, 8×8 Diagonal Master) plus 30 date-seeded daily grids; every stage was generated from a legal acyclic answer, proved by two independent solvers to have exactly one solution and proved solvable by pure deduction with no guess; gold anchor diagonals join from the third world and are fixed in place as a guide and a constraint; tap a cell to cycle empty → / → \ → empty or use the mode keys and drag to paint; corner numbers light gold when the count matches and turn red when overfilled, and a closed loop flashes red; three boosters (hint, check, scan), four table themes, 16 awards, daily quests and a seven-day attendance streak; fully offline, no account, Korean and English.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.slashgrid
 - Page: https://astrabit-dev.github.io/slash-grid/
+
+### Range Grid: Sight Logic
+- Package: com.astrabit.rangegrid
+- One line: a sight-logic puzzle (Kuromasu / Range) — every cell is lit or a dark block, a numbered cell is always lit and its number is the exact count of lit cells it sees up, down, left and right — itself included — until a dark block or the edge stops the view; dark blocks never touch orthogonally, and all lit cells form one connected group.
+- Details: 210 stages — 180 campaign stages over six worlds (5×5 First Light, 6×6 Shadow Corners, 6×6 Anchored Dark, 7×7 Beam Lanes, 8×8 Deep Sight, 8×8 Sight Master) plus 30 date-seeded daily grids; every stage was generated from a legal answer, proved by two independent solvers (a propagation backtracker and OR-Tools CP-SAT) to have exactly one solution and proved solvable without a single guess; gold-rimmed fixed dark anchors join from the third world (one anchor in world 3, two in worlds 4–5, three in world 6) and cannot be erased; tap or hover a number to sweep its sight rays across the board with live sight and min–max range readouts (emerald when satisfied, cyan when exact or forced, coral when impossible) and broken rules flash red; three mark modes (light, dark, erase) with drag painting; three boosters (hint, check, sight scan), six table themes (Emerald, Sapphire, Amethyst, Amber, Coral, Frost), 16 awards, daily quests and a seven-day attendance streak; rule warnings and auto-light hints in settings; fully offline, no account, Korean and English.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.rangegrid
+- Page: https://astrabit-dev.github.io/range-grid/
 
 ### Yurigyeol: Stained Glass
 - Package: com.astrabit.yurigyeol
@@ -458,7 +465,7 @@
 
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 

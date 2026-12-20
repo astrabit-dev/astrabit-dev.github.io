@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -1052,7 +1052,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/poly-grid/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1067,7 +1067,7 @@
   </url>
   <url>
     <loc>https://astrabit-dev.github.io/slash-grid/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1109,5 +1109,20 @@
     <loc>https://astrabit-dev.github.io/bukullim/licences.html</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/range-grid/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/range-grid/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/range-grid/privacy-ko.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>
