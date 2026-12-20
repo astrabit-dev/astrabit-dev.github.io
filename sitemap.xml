@@ -1090,4 +1090,24 @@
     <lastmod>2026-12-20</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bukullim/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bukullim/privacy.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bukullim/terms.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/bukullim/licences.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

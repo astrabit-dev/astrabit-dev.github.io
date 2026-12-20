@@ -449,9 +449,16 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/yurigyeol/
 
+### Bukullim: Korean Drum Rhythm
+- Package: com.astrabit.bukullim
+- One line: a Korean percussion rhythm game — kkwaenggwari (small gong), janggu (hourglass drum), buk (barrel drum) and jing (large gong) fall down four lanes in a hanok courtyard at dusk; strike each instrument as it reaches the line.
+- Details: twelve jangdan — Slow Drum (76 BPM), Semachi (100, 3-beat), Gutgeori (112), Jungmori (88), Jajinmori (132), Jungjungmori (120), Eonmori (118, 5-beat), Dodeuri (96, 6-beat), Taryeong (116), Hwimori (156), Byeoldalgeori (140) and Pangut (168) — each with 39 to 130 notes and lasting 26 to 47 seconds; Perfect within 50 ms and Good within 110 ms, accuracy is (perfect + 0.6 x good) / notes, three stars at 90% and two at 65%, no fail state; a stray tap only counts as an extra hit; twelve pieces and four stage moods (Morning Yard 0, Dusk Yard 6, Moonlit Yard 15, Festival Yard 27) open with stars; a daily jangdan pays one bonus star on its first finish; an opt-in rewarded video gives a fine-tune that turns every note Perfect for three stars; all instrument sounds are synthesised in the app with no audio files; banners outside play, an interstitial every third completion after 60 seconds and a 90-second gap (at most three a session); fully offline, no account, Korean and English.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/bukullim/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 

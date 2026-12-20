@@ -496,6 +496,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#yurigyeol"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 64,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#bukullim"
+     }
     }
    ]
   },
@@ -2070,6 +2077,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#bukullim",
+   "name": "Bukullim: Korean Drum Rhythm",
+   "alternateName": "북울림 — 국악 타악기 리듬",
+   "url": "https://astrabit-dev.github.io/bukullim/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Music",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A Korean percussion rhythm game set in a hanok courtyard at dusk: kkwaenggwari, janggu, buk and jing fall down four lanes and you strike each instrument as it reaches the line. Twelve jangdan from Slow Drum to Pangut, three stars by accuracy, four stage moods, a daily jangdan bonus, an opt-in rewarded fine-tune and fully offline play; no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2278,6 +2309,7 @@
   .card[data-game="doheuk"] { --glow: rgba(176, 98, 70, .20); --edge: rgba(198, 207, 182, .45); }
   .card[data-game="slash-grid"] { --glow: rgba(95, 216, 240, .20); --edge: rgba(255, 215, 107, .5); }
   .card[data-game="yurigyeol"] { --glow: rgba(255, 249, 236, .20); --edge: rgba(230, 178, 60, .5); }
+  .card[data-game="bukullim"] { --glow: rgba(184, 58, 38, .22); --edge: rgba(217, 164, 65, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2401,8 +2433,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Forty-five are on Google Play today; eighteen more are on the way.</p>
+        <p class="ko" lang="ko">마흔다섯 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Forty-five are on Google Play today; nineteen more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -4971,6 +5003,42 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.yurigyeol</p>
+        </article>
+        <article class="card" data-game="bukullim">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#1E3A5F"/>
+              <circle cx="24" cy="21" r="11.5" fill="#B83A26" stroke="#1F1A14" stroke-width="2.4"/>
+              <circle cx="24" cy="21" r="8.6" fill="#FFF3D6" stroke="#1F1A14" stroke-width="1.8"/>
+              <path d="M24 14.2 l1.9 4 4.4.5 -3.2 3 1 4.3 -4.1-2.3 -4.1 2.3 1-4.3 -3.2-3 4.4-.5z" fill="#B83A26"/>
+              <path d="M14.5 37 L33.5 32.6 M14.5 32.6 L33.5 37" stroke="#F4E9D2" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="9.6" cy="9.6" r="1.5" fill="#D9A441"/><circle cx="38.4" cy="9.6" r="1.5" fill="#D9A441"/>
+              <circle cx="9.6" cy="38.4" r="1.5" fill="#2F6B58"/><circle cx="38.4" cy="38.4" r="1.5" fill="#B83A26"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">북울림 — 국악 타악기 리듬</span><span class="en" lang="en">Bukullim: Korean Drum Rhythm</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">꽹과리·장구·북·징 네 악기로 열두 장단을 잇는 민화 리듬 마당. 무대 공기와 오늘의 장단.</p>
+          <p class="tagline en" lang="en">A Korean percussion rhythm game: four instruments, twelve jangdan, four stage moods and a daily rhythm.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">리듬·음악</li>
+            <li class="en" lang="en">Music rhythm</li>
+            <li class="ko" lang="ko">장단 12종 · 무대 공기 4종</li>
+            <li class="en" lang="en">12 jangdan · 4 stage moods</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="bukullim/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="bukullim/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="bukullim/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.bukullim</p>
         </article>
   </section>
 
