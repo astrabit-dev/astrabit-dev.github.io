@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>물때밭 — 조수 웅덩이 탐험 · Muttaebat</title>
+<meta name="description" content="썰물이 열어 준 바닷가 웅덩이에서 스무 친구를 만나는 조용한 탐험. 다섯 구역, 관찰 카드, 조수 노트, 오늘의 물때. 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="물때밭 — 조수 웅덩이 탐험">
+<meta property="og:description" content="썰물이 열어 준 바닷가 웅덩이에서 스무 친구를 만나는 조용한 탐험. 다섯 구역, 관찰 카드, 조수 노트, 오늘의 물때. 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/muttaebat/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#E6F0EC;--card:#FBFDF9;--card2:#EDF5F1;--ink:#172B30;--ink2:#3D565C;--ink3:#4D686F;--sea:#1F5F78;--seaDeep:#154557;--seaSoft:#CFE5EA;--coral:#B8503A;--coralDeep:#8F3A28;--coralSoft:#F6DCD2;--sun:#7A5A0E;--sunSoft:#F7E9BE;--line:#6C8A8D}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--seaDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral)}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:20px;display:block;box-shadow:8px 8px 0 rgba(23,43,48,.14)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coralDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:18px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(23,43,48,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>조수 웅덩이 탐험 · 힐링 · 오프라인</span>
+      <h1>물때밭</h1>
+      <p class="lead">썰물이 빠지면 작은 바다가 열립니다. 여름 한낮의 바닷가, 조수 웅덩이를 따라 걸으며 돌과 해초 아래 숨어 있는 친구들을 만나 보세요. 스무 친구가 한 칸씩 조수 노트에 채워집니다.</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 하루 3~5분 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="물때밭: 여름 한낮의 조수 웅덩이와 작은 갯집">
+  </div>
+
+  <section>
+    <h2>돌을 들추면, 작은 바다가 톡</h2>
+    <p>모래톱·조약돌 여울·갯바위 웅덩이·파도 너머·바깥 물때 — 다섯 구역에서 스무 친구를 찾습니다. 잘못 눌러도 잃는 것이 없고, 시간에 쫓기지 않아요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>숨은 자리를 콕</h3><p>돌, 해초, 조개껍데기, 모래 구멍을 누르면 아래에 숨어 있던 친구가 물보라와 함께 나와요. 다시 누르면 또 만나서 조각을 한 개 줍니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>관찰 카드와 조수 노트</h3><p>처음 만난 친구는 이름·크기·두 가지 이야기가 담긴 관찰 카드로 기록됩니다. 구역의 네 친구를 모두 만나면 인장이 찍히고 다음 구역이 열려요.</p></div>
+      <div class="card"><span class="n">03</span><h3>물안경과 갈매기</h3><p>모은 조수 조각으로 물안경을 들이면 찾지 못한 자리가 반짝입니다. 마지막 한 친구가 남았을 땐 갈매기에게 물어볼 수 있어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="물때밭 플레이 화면: 모래톱에서 달랑게와 쏙을 만난 순간">
+      <img src="shot-2.jpg" alt="물때밭 관찰 카드: 새로 만난 친구 맛조개">
+      <img src="shot-3.jpg" alt="물때밭 구역 완성 슬립과 인장">
+      <img src="shot-4.jpg" alt="물때밭 조수 노트: 스무 친구의 자리">
+    </div>
+  </section>
+
+  <section>
+    <h2>다섯 구역, 스무 친구</h2>
+    <p>모래톱(달랑게·쏙·맛조개·보리새우), 조약돌 여울(뿔소라·말미잘·불가사리·망둥어), 갯바위 웅덩이(전복·해삼·문어·성게), 파도 너머(도다리·우렁쉥이·소라게·갯민숭이), 바깥 물때(해마·바다거북·복어·가오리).</p>
+    <div class="steps">
+      <div class="step"><b>오늘의 물때</b><span>하루에 한 구역이 오늘의 물때. 그곳에서 처음 만나는 친구는 조수 조각을 더 줍니다.</span></div>
+      <div class="step"><b>구역 인장</b><span>구역의 네 친구를 다 만나면 인장과 조각 +2. 다음 구역이 열립니다.</span></div>
+      <div class="step"><b>기록</b><span>찾은 생물, 인장, 다시 만남, 빈 자리, 오늘의 물때, 보낸 시간이 한눈에 남습니다.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>천천히, 오프라인으로</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 웅덩이를 그대로 살펴볼 수 있고, 조수 노트·조각·인장·설정은 기기 안(localStorage)에만 남습니다. 광고는 웅덩이 밖 화면의 배너, 구역을 세 번 완성할 때마다 한 번 나오는 전면 광고(90초 쿨다운, 시작 60초 뒤부터 최대 3회), 그리고 갈매기에게 물을 때 직접 보는 보상형 광고뿐입니다. 웅덩이를 살피는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“물이 빠지면, 작은 바다가 열려요.”<small>물때밭 — 조수 웅덩이 탐험</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Muttaebat — Tide Pool Diary</h3>
+    <p>A calm tide-pool field guide for a summer shore. Tap rocks, seaweed, shells and sandy holes to wake the friend hiding underneath; each first meeting fills an observation card in your tide notes. Five zones hold twenty sea friends: meet all four in a zone to earn its stamp and open the next, buy a Water Glass with tide tokens to make unfound spots shimmer, and ask the Gull when only one friend is left. A different zone is Today's Tide each day. No account, no server: everything is stored on the device and the game runs fully offline. Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">물때밭 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>물때밭 (Muttaebat) ・ com.astrabit.muttaebat ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>
