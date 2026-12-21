@@ -491,9 +491,16 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/noreutpan/
 
+### Jebidol: Lake Stone Skipping
+- Package: com.astrabit.jebidol
+- One line: a calm one-thumb stone skipping arcade at a misty dawn lake — lock the angle and the power on the golden bands, then send a pebble skipping across the water.
+- Details: two sweeping gauges (angle 10°–34°, power 10–100) with golden bands and a dotted trajectory preview; a steep or weak throw dives with a plop and costs one of three chances; every water touch counts a skip (10 points) plus 2 points per metre, golden releases add bonus points and matching both is a Double Golden throw; twelve pebbles with their own glide and heft (gray stone, quartz, striped slate, basalt, sandstone, jade, mossy, shell-print, ochre, sea glass, moonlit, swallow stone) unlock as total skips grow and can be chosen in the Pebble Pouch; six ranks from Shore Rookie to Jebidol Master; a banner outside the lake screen, an interstitial after every third finished round (60 s session, 90 s gap, at most three a session) and an opt-in rewarded extra throw once per round on the result slip; stored on the device, plays fully offline, no account; Korean and English interface.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/jebidol/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, noreutpan, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, noreutpan, jebidol, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 

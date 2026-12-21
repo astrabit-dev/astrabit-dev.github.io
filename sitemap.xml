@@ -1205,4 +1205,24 @@
     <lastmod>2026-12-21</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jebidol/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jebidol/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jebidol/terms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jebidol/licences.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

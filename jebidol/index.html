@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제비돌 — 호수 물수제비 · Jebidol</title>
+<meta name="description" content="노란 띠에서 각도와 힘을 맞춰 조약돌을 튕기는 새벽 호수 물수제비 아케이드. 조약돌 12종 주머니, 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="제비돌 — 호수 물수제비">
+<meta property="og:description" content="노란 띠에서 각도와 힘을 맞춰 조약돌을 튕기는 새벽 호수 물수제비 아케이드. 조약돌 12종 주머니, 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/jebidol/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F5EEE4;--card:#FFFBF2;--card2:#E9EFEF;--ink:#1E2E3A;--ink2:#3E5564;--ink3:#556B78;--coral:#B84B33;--coralDeep:#7E301D;--coralSoft:#F8DDD2;--teal:#2F6E75;--tealDeep:#1D4C52;--tealSoft:#D5E8E8;--gold:#B0780F;--goldDeep:#6B4704;--goldSoft:#F8E6B4;--line:#6F838B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--tealDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:20px;display:block;box-shadow:8px 8px 0 rgba(30,46,58,.14)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coralDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:18px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(30,46,58,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>무료 · 세로 한 손 · 오프라인</span>
+      <h1>제비돌</h1>
+      <p class="lead">새벽 호수, 돌이 제비처럼 튀는 순간. 노란 띠에 맞춰 각도와 힘을 정하고, 조약돌을 물 위로 통통통 튕겨 보세요.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="새벽 호수 말뚝 위에 앉은 제비와 물 위를 튀는 조약돌">
+  </header>
+
+  <section>
+    <h2>노란 띠에서, 두 번의 탭</h2>
+    <p>각도 게이지와 힘 게이지가 좌우로 오가요. 노란 띠 안에서 멈추면 황금 각도·황금 힘, 둘 다 맞히면 쌍황금!</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>각도 멈춰!</h3><p>10°에서 34° 사이를 오가는 바늘을 노란 띠에서 멈춰요. 점선이 날아갈 궤적을 미리 보여 줘요.</p></div>
+      <div class="card"><span class="n">02</span><h3>힘 멈춰!</h3><p>10에서 100까지 오가는 두 번째 바늘도 노란 띠에서. 낮게 깔고 힘 있게 던질수록 오래, 멀리 튀어요.</p></div>
+      <div class="card"><span class="n">03</span><h3>통통통!</h3><p>물에 닿을 때마다 1번씩 튕김. 두 번 이하로 튕기고 가라앉으면 ‘풍덩’으로 기회가 하나 줄어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>실제 화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="제비돌 각도 게이지 화면: 노란 띠와 점선 궤적">
+      <img src="shot-2.jpg" alt="제비돌 힘 게이지와 궤적 미리보기">
+      <img src="shot-3.jpg" alt="제비돌 물수제비 비행 장면: 물결 고리와 쌍황금">
+      <img src="shot-4.jpg" alt="제비돌 결과 슬립: 새 최고 점수 312점">
+    </div>
+  </section>
+
+  <section>
+    <h2>조약돌 12종, 기회 3번</h2>
+    <p>납작 회색돌부터 제비무늬 돌까지 열두 조약돌이 각자의 미끄러짐과 묵직함을 가져요. 총 튕긴 횟수가 쌓이면 새 돌이 차례로 열린답니다.</p>
+    <div class="steps">
+      <div class="step"><b>황금 손놀림</b><span>황금 각도는 더 오래 튀게, 황금 힘은 더 멀리 날아가게 해요. 둘 다 맞히면 보너스 +20점.</span></div>
+      <div class="step"><b>조약돌 주머니</b><span>얇고 납작한 돌은 오래 튀고, 묵직한 돌은 멀리 날아가요. 주머니에서 다음 돌을 골라요.</span></div>
+      <div class="step"><b>기록과 등급</b><span>최고 점수·최고 튕김·최고 거리·총 튕김이 기록되고, 물가 새내기에서 제비돌 명인까지 등급이 올라요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>광고와 개인정보</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 조약돌을 그대로 튕길 수 있고, 기록·주머니·설정은 기기 안(localStorage)에만 남습니다. 광고는 호수 화면 밖 화면의 배너, 한 판을 세 번 마칠 때마다 한 번 나오는 전면 광고(세션 60초 뒤부터, 90초 쿨다운, 세션 최대 3회), 그리고 결과 슬립에서 원할 때만 직접 누르는 보상형 광고(한 번 더 던지기)뿐입니다. 돌을 튕기는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“새벽 호수, 돌이 제비처럼 튀는 순간.”<small>제비돌 — 호수 물수제비</small></p>
+  </section>
+
+  <section>
+    <div class="en">
+      <h3>Jebidol — Lake Stone Skipping</h3>
+      <p>Stone skipping at dawn: a calm, one-thumb arcade. Lock your angle on the golden band, lock your power on the next golden band, and send a pebble skimming across a misty lake. Every touch counts as a skip; shallow, brisk throws keep the pebble hopping longest, and a steep or weak throw dives straight in for a plop. Three chances per round, twelve collectible pebbles with their own glide and heft, six ranks, records and an optional rewarded extra throw. No account, no server: everything stays on your device and the game runs completely offline. Korean and English interface.</p>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">제비돌 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>제비돌 (Jebidol) ・ com.astrabit.jebidol ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>
