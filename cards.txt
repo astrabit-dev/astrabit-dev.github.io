@@ -68,3 +68,4 @@ beoltteurak
 uchebaguni
 noreutpan
 jebidol
+thermo-grid

@@ -545,6 +545,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#jebidol"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 71,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#thermogrid"
+     }
     }
    ]
   },
@@ -2278,7 +2285,8 @@
    "@id": "https://astrabit-dev.github.io/#jebidol",
    "name": "Jebidol: Lake Stone Skipping",
    "alternateName": "제비돌 — 호수 물수제비",
-   "url": "https://astrabit-dev.github.io/jebidol/",
+   "url": "https://play.google.com/store/apps/details?id=com.astrabit.jebidol",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.jebidol",
    "applicationCategory": "GameApplication",
    "applicationSubCategory": "Arcade",
    "operatingSystem": "Android",
@@ -2291,11 +2299,38 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "KRW",
-    "availability": "https://schema.org/PreOrder"
+    "availability": "https://schema.org/InStock"
    },
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
-   }
+   },
+   "sameAs": "https://astrabit-dev.github.io/jebidol/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#thermogrid",
+   "name": "Thermo Grid: Mercury Logic",
+   "alternateName": "써모 그리드: 온도계 논리 퍼즐",
+   "url": "https://play.google.com/store/apps/details?id=com.astrabit.thermogrid",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.thermogrid",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Puzzle",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "Thermo Grid is Thermometers, the pure deduction puzzle, for Android. The board is split into glass thermometer tubes: a tube fills only as one continuous column from its bulb, so no cell can fill beyond an empty one, and row and column clues give the exact count of mercury cells in each line. 210 boards — 180 campaign stages across six worlds from 5×5 to 8×8 plus 30 date-seeded daily challenges — each generated from a legal answer and proved by two independent solvers to have exactly one solution and solvable without a guess. From world 3 golden locked mercury cannot be emptied; from world 4 pre-sealed caps and U-bent tubes appear. Three boosters (hint, check, line scan), six lab themes, 16 achievements, daily quests and a seven-day attendance streak; fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   },
+   "sameAs": "https://astrabit-dev.github.io/thermo-grid/"
   }
  ]
 }
@@ -2510,6 +2545,7 @@
   .card[data-game="uchebaguni"] { --glow: rgba(27, 94, 115, .24); --edge: rgba(209, 72, 51, .5); }
   .card[data-game="noreutpan"] { --glow: rgba(196, 68, 44, .22); --edge: rgba(242, 174, 46, .55); }
   .card[data-game="jebidol"] { --glow: rgba(47, 110, 117, .24); --edge: rgba(248, 230, 180, .60); }
+  .card[data-game="thermo-grid"] { --glow: rgba(255, 111, 127, .22); --edge: rgba(255, 189, 92, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2633,11 +2669,59 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰한 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty-one are on Google Play today; nineteen more are on the way.</p>
+        <p class="ko" lang="ko">쉰세 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty-three are on Google Play today; eighteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="thermo-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#19152e"/>
+              <rect x="8" y="8" width="7" height="7" rx="2" fill="#ff6f7f"/>
+              <rect x="17" y="8" width="7" height="7" rx="2" fill="#ff6f7f"/>
+              <rect x="26" y="8" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="35" y="8" width="5" height="7" rx="2" fill="#2a2548"/>
+              <rect x="8" y="17" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="17" y="17" width="7" height="7" rx="2" fill="#ffbd5c"/>
+              <rect x="26" y="17" width="7" height="7" rx="2" fill="#ffbd5c"/>
+              <rect x="35" y="17" width="5" height="7" rx="2" fill="#2a2548"/>
+              <rect x="8" y="26" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="17" y="26" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="26" y="26" width="7" height="7" rx="2" fill="#ff6f7f"/>
+              <rect x="35" y="26" width="5" height="7" rx="2" fill="#ff6f7f"/>
+              <rect x="8" y="35" width="7" height="7" rx="2" fill="#ff6f7f"/>
+              <rect x="17" y="35" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="26" y="35" width="7" height="7" rx="2" fill="#2a2548"/>
+              <rect x="35" y="35" width="5" height="7" rx="2" fill="#ffbd5c"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">써모 그리드: 온도계 논리 퍼즐</span><span class="en" lang="en">Thermo Grid: Mercury Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">구근부터 수은을 채워 모든 행과 열 힌트를 정확히 맞히는 온도계(Thermometers) 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Fill thermometers from the bulb to match every row and column clue — a Thermometers logic puzzle with 210 machine-checked boards.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210판 · 데일리 30판</li>
+            <li class="en" lang="en">210 boards · 30 daily</li>
+            <li class="ko" lang="ko">월드 6개 5×5 → 8×8</li>
+            <li class="en" lang="en">Six worlds, 5×5 to 8×8</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.thermogrid&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dhome%26utm_campaign%3Dthermo-grid" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="thermo-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="thermo-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="thermo-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.thermogrid</p>
+        </article>
         <article class="card" data-game="range-grid">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
@@ -2748,12 +2832,14 @@
             <li class="en" lang="en">12 pebbles · 3 chances</li>
             <li class="ko" lang="ko">완전 오프라인</li>
             <li class="en" lang="en">Fully offline</li>
-            <li class="ko" lang="ko">출시 준비 중</li>
-            <li class="en" lang="en">Coming soon</li>
           </ul>
           <div class="card-foot">
-            <a class="browse" href="jebidol/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.jebidol&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dhome%26utm_campaign%3Djebidol" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
             <div class="privacy-links">
+              <a href="jebidol/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="jebidol/privacy.html" lang="ko">개인정보처리방침</a>
               <a href="jebidol/privacy.html" lang="en">Privacy Policy</a>
             </div>
