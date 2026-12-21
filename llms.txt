@@ -477,9 +477,16 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.beoltteurak
 - Page: https://astrabit-dev.github.io/beoltteurak/
 
+### Uchebaguni: Calm Mail Sorting
+- Package: com.astrabit.uchebaguni
+- One line: a calm one-thumb mail sorting game in a rainy village post office — read the stamp on the letter in your hand, tap the matching hole on the 3x3 sorting board and watch the basket fill up.
+- Details: four houses (coral Alley House, deep teal River House, mustard Zelkova House, plum Hill House) shown by colour, emblem and name; twelve short days of nine letters each (day 1 uses two houses, days 2–3 three houses, from day 4 all four houses with express letters); miss taps bounce back with the matching holes glowing — no timer and no fail screen; up to three stars a day, stars unlock the next days, twelve postage stamps for the Stamp Album (umbrella, bicycle, teacup, cat, bird, lantern, persimmon, kite, paper boat, apple, moon, flower); Today's Address and a postie rank from New Postie to Post Office Master; a banner outside the board, a soft interstitial after every third completed basket (60 s session, 90 s gap, at most three a session) and an opt-in rewarded video ("Lend a wing", up to three letters); all stored on the device, plays fully offline, no account; Korean and English interface.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/uchebaguni/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 

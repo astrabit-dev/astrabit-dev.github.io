@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우체바구니 — 편지 분류소 · Uchebaguni</title>
+<meta name="description" content="손 편지를 같은 주소 칸에 눌러 넣어 3×3 분류판을 채우고 우표를 모으는 한 손 정리·분류 캐주얼. 열두 날, 우표 열두 장. 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="우체바구니 — 편지 분류소">
+<meta property="og:description" content="손 편지를 같은 주소 칸에 눌러 넣어 3×3 분류판을 채우고 우표를 모으는 한 손 정리·분류 캐주얼. 열두 날, 우표 열두 장. 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/uchebaguni/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F4EAD5;--card:#FFF9EC;--card2:#F6EEDC;--ink:#1E2A30;--ink2:#44565C;--ink3:#596B70;--leaf:#1B5E73;--leafDeep:#10404F;--leafSoft:#D2E5EA;--honey:#8B5E06;--honeyDeep:#6B4905;--honeySoft:#F6E4B4;--berry:#8F2C1D;--berryDeep:#6E2115;--berrySoft:#F7D8CD;--line:#84836F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--leafDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--honey);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:20px;display:block;box-shadow:8px 8px 0 rgba(42,43,33,.14)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--honey);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:18px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(42,43,33,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>정리·분류 캐주얼 · 힐링 · 오프라인</span>
+      <h1>우체바구니</h1>
+      <p class="lead">비 오는 오후, 작은 마을 우체국에 편지가 모입니다. 손에 든 편지의 우표를 보고 3×3 분류판의 같은 주소 칸을 콕 누르면 편지가 '탁' 날아가 앉아요. 아홉 통을 다 넣으면 바구니가 꽉 차고, 새 우표가 한 장 붙습니다. 열두 날이면 우표첩이 완성돼요.</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 하루 3~5분 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="우체바구니: 비 오는 오후 우체국, 코랄 모자를 쓴 까치 우체부와 빈 3×3 분류판">
+  </div>
+
+  <section>
+    <h2>같은 주소 칸에, 편지를 탁</h2>
+    <p>코랄빛 모자를 쓴 까치 우체부가 창구 뒤에 서 있고, 분류판에는 아홉 개의 빈 칸이 기다립니다. 네 동네 — 골목집, 강가집, 느티집, 언덕집 — 중 손 편지의 우표와 같은 칸을 누르면 봉투가 날아가 앉아요. 시간 제한도, 실패 화면도 없습니다.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>주소 읽기</h3><p>편지마다 네 동네 중 한 곳의 우표가 붙어 있어요. 분류판의 빈 칸에도 같은 그림과 이름이 적혀 있습니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>눌러서 넣기</h3><p>맞는 빈 칸을 누르면 편지가 날아가 '탁' 앉아요. 하루에 아홉 통, 다 넣으면 바구니가 꽉 차요.</p></div>
+      <div class="card"><span class="n">03</span><h3>엇갈려도 괜찮아요</h3><p>다른 칸을 누르면 편지는 그대로 돌아오고 맞는 칸이 잠깐 반짝여요. 잃는 것은 없고 별만 아쉬워요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="우체바구니 플레이 화면: 3×3 분류판에 손 편지 카드가 놓인 모습">
+      <img src="shot-2.jpg" alt="우체바구니 결과 슬립: 별 세 개와 새 우산 우표">
+      <img src="shot-3.jpg" alt="우체바구니 우표첩: 동네 네 곳과 열두 날 우표">
+      <img src="shot-4.jpg" alt="우체바구니 기록 화면: 분류한 편지와 채운 바구니">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 날, 열두 장 우표</h2>
+    <p>1일차는 두 동네로 시작해 4일차부터 네 동네와 노란 테두리의 '빨리 편지'가 나와요. 하루를 마치면 엇갈림에 따라 별 1~3개, 별을 모으면 다음 날짜가 열리고, 날마다 우산·자전거·찻잔·고양이·새·등불·감·연·종이배·사과·달·꽃 우표가 우표첩에 한 장씩 붙습니다.</p>
+    <div class="steps">
+      <div class="step"><b>오늘의 주소</b><span>날마다 한 동네가 오늘의 주소로 골라져요. 그 주소로 가는 편지에는 금빛 우표가 붙고 결과에 통수가 남습니다.</span></div>
+      <div class="step"><b>손 하나 보태기</b><span>남은 편지가 여러 통일 때, 원할 때만 보는 보상형 광고로 까치의 날개가 편지 최대 세 통을 대신 넣어요.</span></div>
+      <div class="step"><b>기록과 우체부 등급</b><span>분류한 편지, 채운 바구니, 모은 별, 최고 손맛, 오늘의 주소 편지가 기록에 남고 새내기 우체부에서 우체국 명인까지 등급이 올라요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>천천히, 오프라인으로</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 분류판을 그대로 채울 수 있고, 별·우표·설정은 기기 안(localStorage)에만 남습니다. 광고는 분류판 밖 화면의 배너, 바구니를 세 번 채울 때마다 한 번 나오는 전면 광고(90초 쿨다운, 시작 60초 뒤부터 세션 최대 3회), 그리고 원할 때만 직접 보는 보상형 광고(손 하나 보태기)뿐입니다. 편지를 분류하는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“같은 주소 칸에 편지를 탁 — 바구니가 차곡차곡.”<small>우체바구니 — 편지 분류소</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Uchebaguni — Calm Mail Sorting</h3>
+    <p>A calm one-thumb mail sorting game in a rainy little post office. Read the stamp on the letter in your hand, tap the matching hole on the 3x3 sorting board and watch the whole basket fill up. Four houses — Alley, River, Zelkova and Hill — twelve short days, and one postage stamp for the Stamp Album each day: umbrella, bicycle, teacup, cat, bird, lantern, persimmon, kite, paper boat, apple, moon and flower. A wrong tap just bounces back; there is no timer and no fail screen. No account, no server: everything is stored on the device and the game runs fully offline. Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">우체바구니 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>우체바구니 (Uchebaguni) ・ com.astrabit.uchebaguni ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>

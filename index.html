@@ -524,6 +524,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#beoltteurak"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 68,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#uchebaguni"
+     }
     }
    ]
   },
@@ -2202,6 +2209,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#uchebaguni",
+   "name": "Uchebaguni: Calm Mail Sorting",
+   "alternateName": "우체바구니 — 편지 분류소",
+   "url": "https://astrabit-dev.github.io/uchebaguni/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Casual",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A calm one-thumb mail sorting game in a rainy village post office: read the stamp on the letter in your hand, tap the matching hole on the 3x3 sorting board and watch the basket fill up. Four houses, twelve short days and twelve collectible stamps; a wrong tap just bounces back, with no timer and no fail screen. Fully offline.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2413,6 +2444,7 @@
   .card[data-game="bukullim"] { --glow: rgba(184, 58, 38, .22); --edge: rgba(217, 164, 65, .55); }
   .card[data-game="muttaebat"] { --glow: rgba(31, 95, 120, .24); --edge: rgba(127, 201, 204, .55); }
   .card[data-game="beoltteurak"] { --glow: rgba(233, 169, 30, .22); --edge: rgba(242, 182, 48, .55); }
+  .card[data-game="uchebaguni"] { --glow: rgba(27, 94, 115, .24); --edge: rgba(209, 72, 51, .5); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2536,8 +2568,8 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰 편을 Google Play에서 내려받을 수 있고, 열일곱 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty are on Google Play today; seventeen more are on the way.</p>
+        <p class="ko" lang="ko">쉰 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty are on Google Play today; eighteen more are on the way.</p>
       </div>
 
       <div class="cards">
@@ -2627,6 +2659,41 @@
             </div>
           </div>
           <p class="pkg">com.astrabit.muttaebat</p>
+        </article>
+        <article class="card" data-game="uchebaguni">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#1B5E73"/>
+              <rect x="11" y="15" width="26" height="19" rx="2.5" fill="#FFF9EC" stroke="#1E2A30" stroke-width="2.2"/>
+              <path d="M12.5 17.5 L24 26 L35.5 17.5" fill="none" stroke="#1E2A30" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="24" cy="26.5" r="4.6" fill="#D14833" stroke="#1E2A30" stroke-width="1.6"/>
+              <circle cx="35.5" cy="12.5" r="2.4" fill="#D9A32B" stroke="#1E2A30" stroke-width="1.3"/>
+              <path d="M12 36.5 h24" stroke="#D2E5EA" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 3"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">우체바구니 — 편지 분류소</span><span class="en" lang="en">Uchebaguni: Calm Mail Sorting</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">손에 든 편지의 우표를 보고 3×3 분류판의 같은 주소 칸을 눌러 '탁' 넣는 한 손 정리·분류 캐주얼. 열두 날, 우표 열두 장.</p>
+          <p class="tagline en" lang="en">A calm one-thumb mail sorting game: tap the matching hole on a 3×3 board, fill twelve days, collect twelve stamps — risograph print, rainy afternoon post office.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">정리·분류 캐주얼</li>
+            <li class="en" lang="en">Sorting casual</li>
+            <li class="ko" lang="ko">열두 날 · 우표 12장 · 3×3 분류판</li>
+            <li class="en" lang="en">12 days · 12 stamps · 3×3 board</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="uchebaguni/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="uchebaguni/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="uchebaguni/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.uchebaguni</p>
         </article>
         <article class="card" data-game="beoltteurak">
           <div class="card-head">

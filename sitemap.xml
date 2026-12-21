@@ -1165,4 +1165,24 @@
     <lastmod>2026-12-21</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/uchebaguni/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/uchebaguni/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/uchebaguni/terms.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/uchebaguni/licences.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
