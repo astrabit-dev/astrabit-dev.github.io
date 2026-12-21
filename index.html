@@ -552,6 +552,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#thermogrid"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 72,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#chorokseonban"
+     }
     }
    ]
   },
@@ -2331,6 +2338,30 @@
     "@id": "https://astrabit-dev.github.io/#organization"
    },
    "sameAs": "https://astrabit-dev.github.io/thermo-grid/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#chorokseonban",
+   "name": "Chorokseonban: Succulent Shelf",
+   "alternateName": "초록선반 — 다육 온실",
+   "url": "https://astrabit-dev.github.io/chorokseonban/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Simulation",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A sunlit greenhouse succulent shelf: water little pots tap by tap, bloom twelve succulents, harvest them into pots and decorate your own two-tier display shelf with four toggleable props. Green Dex, daily bloom bonus, six ranks, fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2546,6 +2577,7 @@
   .card[data-game="noreutpan"] { --glow: rgba(196, 68, 44, .22); --edge: rgba(242, 174, 46, .55); }
   .card[data-game="jebidol"] { --glow: rgba(47, 110, 117, .24); --edge: rgba(248, 230, 180, .60); }
   .card[data-game="thermo-grid"] { --glow: rgba(255, 111, 127, .22); --edge: rgba(255, 189, 92, .55); }
+  .card[data-game="chorokseonban"] { --glow: rgba(61, 124, 85, .24); --edge: rgba(186, 64, 110, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2669,11 +2701,48 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰세 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty-three are on Google Play today; eighteen more are on the way.</p>
+        <p class="ko" lang="ko">쉰네 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty-four are on Google Play today; nineteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="chorokseonban">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#EEF5EF"/>
+              <path d="M15 34h18l-2.6-10H17.6z" fill="#C0633F"/>
+              <rect x="14" y="31.4" width="20" height="3.6" rx="1.6" fill="#D98A68"/>
+              <path d="M24 24c-5.6-.4-9.2-3.6-9.6-8 5.2-.2 8.6 2.2 9.6 8z" fill="#3D7C55"/>
+              <path d="M24 24c5.6-.4 9.2-3.6 9.6-8-5.2-.2-8.6 2.2-9.6 8z" fill="#245239"/>
+              <path d="M24 24c-.4-5.4 1.4-9.4 4.4-11.6 1.8 3.8 1 8.4-4.4 11.6z" fill="#5FA077"/>
+              <circle cx="24" cy="15.6" r="3" fill="#BA406E"/>
+              <circle cx="24" cy="15.6" r="1.1" fill="#F8EBC0"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">초록선반 — 다육 온실</span><span class="en" lang="en">Chorokseonban: Succulent Shelf</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">햇살 드는 온실에서 작은 화분에 물을 주고, 꽃 피운 다육 12종을 모아 나만의 전시 선반을 꾸미는 힐링 수집 게임.</p>
+          <p class="tagline en" lang="en">A sunlit greenhouse shelf where little pots bloom: water twelve succulents, harvest their blooms and arrange your own two-tier display shelf. Fully offline, one thumb.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">다육 수집·선반 꾸미기</li>
+            <li class="en" lang="en">Succulent collecting &amp; shelf decorating</li>
+            <li class="ko" lang="ko">다육 12종 · 선반 8칸 · 소품 4종</li>
+            <li class="en" lang="en">12 succulents · 8 shelf spots · 4 props</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="chorokseonban/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="chorokseonban/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="chorokseonban/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.chorokseonban</p>
+        </article>
         <article class="card" data-game="thermo-grid">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
