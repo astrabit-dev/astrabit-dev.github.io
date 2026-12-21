@@ -64,3 +64,4 @@ yurigyeol
 bukullim
 range-grid
 muttaebat
+beoltteurak

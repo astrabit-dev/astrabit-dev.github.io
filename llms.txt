@@ -470,9 +470,16 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.muttaebat
 - Page: https://astrabit-dev.github.io/muttaebat/
 
+### Beoltteurak: Honey Farm Tycoon
+- Package: com.astrabit.beoltteurak
+- One line: a calm one-thumb honey farm tycoon — tap beehives to send honey drops to the pot, hand jars of honey to the animal guests at the stall, and spend coins on flower beds, more hives, faster nectar and a larger honey pot.
+- Details: four flower beds with their own honey — clover (4 drops → 5 coins a jar), wildflower (6 → 10), lavender (9 → 18), buckwheat (12 → 28); up to three beehives (12 drops each, 0.6 drops a second base), nectar flow five levels (+25% each) and honey pot five sizes (20/32/48/70/100 drops); regular guests are a hedgehog (clover), squirrel (wildflower), rabbit (lavender) and bear cub (buckwheat); one honey each day is Today's Honey and pays double; honey stand ranks from Seedling Stand to Golden Honey by jars sold; a soft-interstitial every sixth served guest after 60 seconds with a 90-second gap (at most three a session), banners only outside the yard, and an opt-in rewarded video that fills the honey pot; everything is stored on the device and the game runs fully offline, no account needed; Korean and English interface.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/beoltteurak/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 

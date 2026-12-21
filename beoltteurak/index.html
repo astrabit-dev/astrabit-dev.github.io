@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>벌뜨락 — 꿀 농장 경영 · Beoltteurak</title>
+<meta name="description" content="벌통에서 꿀을 모아 손님께 건네고, 꽃밭과 벌통을 늘려 가꾸는 한 손 꿀 농장 경영. 꽃밭 네 곳, 벌통 세 개, 오늘의 꿀 두 배. 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="벌뜨락 — 꿀 농장 경영">
+<meta property="og:description" content="벌통에서 꿀을 모아 손님께 건네고, 꽃밭과 벌통을 늘려 가꾸는 한 손 꿀 농장 경영. 꽃밭 네 곳, 벌통 세 개, 오늘의 꿀 두 배. 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/beoltteurak/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F7F1DE;--card:#FFFBF0;--card2:#F4EDDA;--ink:#2A2B21;--ink2:#555743;--ink3:#66674F;--leaf:#3E6B3F;--leafDeep:#2C4E2E;--leafSoft:#DCEAD2;--honey:#8A5A0B;--honeyDeep:#6B4508;--honeySoft:#F7E3A8;--berry:#A64B2A;--berryDeep:#7E3519;--berrySoft:#F5DCCB;--line:#8F8C6C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--leafDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--honey);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:20px;display:block;box-shadow:8px 8px 0 rgba(42,43,33,.14)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--honey);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:18px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(42,43,33,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>양봉 경영 · 힐링 · 오프라인</span>
+      <h1>벌뜨락</h1>
+      <p class="lead">봄 햇살이 내려앉은 작은 뜨락에서 꿀 농장을 시작해 보세요. 벌통에 꿀이 차오르면 눌러서 꿀단지로 옮기고, 찾아온 손님에게 꿀단지를 건네고, 번 동전으로 꽃밭과 벌통을 늘려요. 뜨락이 점점 꿀로 가득 차 갑니다.</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 하루 3~5분 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="벌뜨락: 봄날 들꽃 뜨락의 벌통 세 개와 꽃밭 네 곳, 꿀 노점">
+  </div>
+
+  <section>
+    <h2>벌통을 누르면, 꿀이 뚝뚝</h2>
+    <p>토끼풀밭에서 시작해 들꽃밭, 라벤더밭, 메밀밭까지 — 꽃밭 네 곳과 벌통 세 개를 채우면 뜨락이 완성됩니다. 실패도 시간 제한도 없고, 잠깐 다녀가도 벌들이 꿀을 모아 둬요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>꿀 받기</h3><p>벌통에 꿀이 차오르면 벌통을 콕 눌러요. 꿀 방울이 노점의 꿀단지로 날아가고, 게이지가 차오릅니다.</p></div>
+      <div class="card"><span class="n">02</span><h3>손님 응대</h3><p>고슴도치, 다람쥐, 토끼, 아기곰이 노점 앞에 찾아와요. 원하는 꿀단지를 건네면 동전이 들어옵니다.</p></div>
+      <div class="card"><span class="n">03</span><h3>뜨락 넓히기</h3><p>새 꽃밭을 심고, 벌통을 놓고, 꿀샘을 빠르게, 꿀단지를 넉넉하게 키워요. 꽃밭마다 꿀이 다르고 값도 달라요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="벌뜨락 플레이 화면: 벌통을 눌러 꿀을 받는 순간">
+      <img src="shot-2.jpg" alt="벌뜨락 플레이 화면: 손님에게 꿀단지를 건네려는 순간">
+      <img src="shot-3.jpg" alt="벌뜨락 뜨락 살림: 꽃밭과 벌통 늘리기">
+      <img src="shot-4.jpg" alt="벌뜨락 완성된 뜨락: 꽃밭 네 곳과 벌통 세 개">
+    </div>
+  </section>
+
+  <section>
+    <h2>꽃밭 네 곳, 벌통 세 개</h2>
+    <p>토끼풀꿀(4방울 → 5동전) · 들꽃꿀(6 → 10) · 라벤더꿀(9 → 18) · 메밀꿀(12 → 28). 벌통은 세 개까지 놓을 수 있고, 꿀샘은 다섯 번 빠르게, 꿀단지는 네 번 크게 키울 수 있어요.</p>
+    <div class="steps">
+      <div class="step"><b>오늘의 꿀</b><span>날마다 하나를 골라, 그 꿀을 드리면 동전을 두 배로 받습니다.</span></div>
+      <div class="step"><b>꿀집 등급</b><span>판 꿀단지가 쌓이면 뜨락의 간판이 풀씨 꿀집에서 황금꿀 꿀집까지 올라갑니다.</span></div>
+      <div class="step"><b>기록과 꿀도감</b><span>꽃밭과 꿀, 단골 손님 이야기와 판 단지·맞이한 손님·보낸 시간이 한눈에 남습니다.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>천천히, 오프라인으로</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 뜨락을 그대로 가꿀 수 있고, 동전·꽃밭·벌통·설정은 기기 안(localStorage)에만 남습니다. 광고는 뜨락 밖 화면의 배너, 손님을 여섯 번 맞이할 때마다 한 번 나오는 전면 광고(90초 쿨다운, 시작 60초 뒤부터 최대 3회), 그리고 원할 때만 직접 보는 보상형 광고(꿀단지 채우기)뿐입니다. 뜨락을 돌보는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“벌통을 누르면, 꿀이 뚝뚝 떨어져요.”<small>벌뜨락 — 꿀 농장 경영</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Beoltteurak — Honey Farm Tycoon</h3>
+    <p>A calm one-thumb honey farm tycoon in a spring meadow. Tap a beehive to send honey drops into your pot, hand jars of honey to the animal guests at your stall (hedgehog, squirrel, rabbit, bear cub) and spend the coins on new flower beds, more hives, faster nectar and a larger honey pot. Four beds give four honeys — clover, wildflower, lavender and buckwheat — and one honey each day is Today's Honey, paying double. No account, no server: everything is stored on the device and the game runs fully offline. Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">벌뜨락 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>벌뜨락 (Beoltteurak) ・ com.astrabit.beoltteurak ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>
