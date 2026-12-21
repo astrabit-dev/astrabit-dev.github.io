@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>노릇판 — 부침개 뒤집기 · Noreutpan</title>
+<meta name="description" content="노란 구간에서 뒤집어 부침개를 노릇하게 굽는 한 손 타이밍 아케이드. 부침개 12종 전 도감, 불 세기 6단계, 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="노릇판 — 부침개 뒤집기">
+<meta property="og:description" content="노란 구간에서 뒤집어 부침개를 노릇하게 굽는 한 손 타이밍 아케이드. 부침개 12종 전 도감, 불 세기 6단계, 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/noreutpan/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F1EFDC;--card:#FCFAEA;--card2:#ECECD8;--ink:#2A2B1E;--ink2:#4E523E;--ink3:#646A50;--tomato:#C4442C;--tomatoDeep:#8A2C1A;--tomatoSoft:#F6D6CB;--sage:#4F7A43;--sageDeep:#2F5127;--sageSoft:#DCE8CE;--amber:#B0740D;--amberDeep:#6D4705;--amberSoft:#F7E4B0;--line:#86856A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--sageDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--tomato);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:20px;display:block;box-shadow:8px 8px 0 rgba(42,43,30,.14)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--tomatoDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:18px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(42,43,30,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:18px}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="chip"><i class="dot"></i>요리 · 타이밍 아케이드 · 한 손 · 오프라인</span>
+      <h1>노릇판</h1>
+      <p class="lead">지글지글 달군 무쇠 부침판에 부침개 한 장. 고리를 따라 도는 바늘이 노란 구간에 들어오는 순간, 화면 아래 [뒤집기]를 콕 누르면 부침개가 통통 뒤집혀 노릇하게 앉아요. 완벽 구간에서 뒤집으면 점수와 콤보가 쌓이고, 양면을 모두 완벽하게 뒤집으면 보너스까지!</p>
+      <p class="lead" style="font-size:15px">세로 한 손 · 한 판 3~5분 · 계정 없음 · 인터넷 없이 동작</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="노릇판: 점토로 빚은 부엌, 곰 요리사와 부침개가 올라간 무쇠 부침판">
+  </div>
+
+  <section>
+    <h2>노란 구간에서, 뒤집기</h2>
+    <p>부침판 둘레의 고리를 따라 바늘이 시계처럼 돌아요. 노란 구간에 들어오면 [뒤집기], 가운데 밝은 '완벽' 구간이면 콤보가 이어져요. 한 장에 앞면과 뒷면, 두 번을 뒤집어 접시에 담아요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>고리 보기</h3><p>바늘이 노란 구간에 들어오는 순간을 겨냥해요. 불 세기가 오를수록 바늘이 빨라지고 구간이 좁아져요.</p></div>
+      <div class="card"><span class="n">02</span><h3>뒤집기</h3><p>앞면을 뒤집으면 노릇한 면이 위로 오고, 이제 뒷면을 구워요. 양면 모두 완벽하면 '양면 완벽' +10점!</p></div>
+      <div class="card"><span class="n">03</span><h3>탔어요!</h3><p>너무 늦게 뒤집거나 손을 놓으면 탐. 불씨(하트) 하나를 잃어요. 세 개가 다 꺼지면 한 판이 끝나요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="노릇판 플레이 화면: 해물파전과 부침판 둘레의 노란 타이밍 고리">
+      <img src="shot-2.jpg" alt="노릇판 뒤집기 순간: 부침개가 공중에서 돌아 떠오르는 모습">
+      <img src="shot-3.jpg" alt="노릇판 결과 슬립: 86점 새 최고 점수와 불씨 되살리기">
+      <img src="shot-4.jpg" alt="노릇판 전 도감: 부추전·감자전·김치전 등 12종 카드">
+    </div>
+  </section>
+
+  <section>
+    <h2>부침개 12종, 불 세기 6단계</h2>
+    <p>부추전·감자전·김치전·호박전·해물파전·깻잎전·새우전·고추전·배추전·표고전·굴전·꽃전. 부침개를 네 장 구워 낼 때마다 불 세기가 한 단계씩 올라가고, 처음 구워 낸 부침개는 전 도감에 짧은 이야기와 함께 한 칸이 채워져요.</p>
+    <div class="steps">
+      <div class="step"><b>완벽과 콤보</b><span>완벽 구간에서 뒤집으면 10점에 콤보마다 +2점(최대 +10). 콤보는 완벽에서만 이어져요.</span></div>
+      <div class="step"><b>불씨 되살리기</b><span>한 판이 끝난 결과 슬립에서 원할 때만 보는 보상형 광고로 불씨 1개를 되살려 이어서 부칠 수 있어요(한 판에 한 번).</span></div>
+      <div class="step"><b>기록과 등급</b><span>최고 점수, 구운 전, 완벽한 뒤집기, 최고 콤보, 가장 뜨거운 불이 기록에 남고 새내기 불꾼에서 노릇 대가까지 등급이 올라요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>한 손으로, 오프라인으로</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 부침개를 그대로 뒤집을 수 있고, 기록·도감·설정은 기기 안(localStorage)에만 남습니다. 광고는 부침판 밖 화면의 배너, 한 판을 세 번 마칠 때마다 한 번 나오는 전면 광고(세션 60초 뒤부터, 90초 쿨다운, 세션 최대 3회), 그리고 결과 슬립에서 원할 때만 직접 누르는 보상형 광고(불씨 되살리기)뿐입니다. 부침개를 뒤집는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“뒤집는 순간, 노릇하게 — 부침개 한 장에 담긴 3분.”<small>노릇판 — 부침개 뒤집기</small></p>
+  </section>
+
+  <div class="en">
+    <h3>Noreutpan — Golden Jeon Flip</h3>
+    <p>Flip at the golden moment — a one-thumb timing arcade about frying Korean jeon on a clay kitchen diorama. Watch the ring around the cast-iron pan; when the needle enters the golden band, tap Flip. Hit the bright core for a perfect flip, cook both sides golden, and collect twelve jeon — chive, potato, kimchi, zucchini, seafood scallion, perilla leaf, shrimp, chili, napa cabbage, shiitake, oyster and flower — in the Jeon Dex. Every four jeon the heat rises, up to six levels. Three hearts per round; a burnt jeon costs one. No account, no server: everything is stored on the device and the game runs completely offline. Korean and English interface.</p>
+  </div>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">노릇판 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">오픈소스 · 폰트 라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>노릇판 (Noreutpan) ・ com.astrabit.noreutpan ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body></html>

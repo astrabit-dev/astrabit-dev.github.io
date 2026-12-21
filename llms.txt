@@ -484,9 +484,16 @@
 - Play: https://play.google.com/store/apps/details?id=com.astrabit.uchebaguni
 - Page: https://astrabit-dev.github.io/uchebaguni/
 
+### Noreutpan: Golden Jeon Flip
+- Package: com.astrabit.noreutpan
+- One line: a one-thumb timing arcade about frying Korean jeon on a clay kitchen diorama — flip the jeon the instant the needle enters the golden band around the pan and cook both sides golden.
+- Details: twelve jeon (chive, potato, kimchi, zucchini, seafood scallion, perilla leaf, shrimp, chili, napa cabbage, shiitake, oyster, flower) join the Jeon Dex as you fry them; per side a perfect flip scores 10 plus 2 per combo step (up to +10), a good flip 5, an early pale flip 1, and a late or forgotten flip burns and costs one of three hearts; every four jeon fried raises the heat level (up to 6) with a faster needle and narrower band; a double-perfect bonus of +10; a banner outside the pan screen, a soft interstitial after every third finished round (60 s session, 90 s gap, at most three a session) and an opt-in rewarded video ("Restore a heart", once per round on the result slip); all stored on the device, plays fully offline, no account; Korean and English interface.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/noreutpan/
+
 ## Privacy policies
 
-Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
+Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, noreutpan, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
 
 ## Site
 
