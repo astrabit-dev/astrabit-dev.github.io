@@ -467,7 +467,7 @@
 - Package: com.astrabit.muttaebat
 - One line: a calm tide-pool field guide — tap rocks, seaweed, shells and sandy holes on a summer shore and meet the sea friends hiding underneath.
 - Details: five zones (Sandflat 0, Pebble Shallows 4, Rock Pool 8, Wave Shelf 12, Outer Tide 16 species) with four friends each and two empty spots that give a token — twenty Korean sea friends in all (dalangge, ssok, matjogae, borisaeu; ppulsora, malmijal, bulgasari, mangdungeo; jeonbok, haesam, munneo, seongge; dodari, ureongseung, soragye, gaetminsungi; haema, badageobuk, bogeo, gaori); first meetings fill an observation card with two facts in the tide notes, repeated taps give one tide token, and a new friend gives three (plus two in Today's Tide's zone once a day); meeting all four friends in a zone earns a stamp, two tokens and the next zone; ten tokens buy a Water Glass that makes unfound spots shimmer; an opt-in rewarded video lets the Gull point out the last missing friend; banners outside the pool, an interstitial every third zone completion after 60 seconds and a 90-second gap (at most three a session); everything is stored on the device and the game runs fully offline, no account needed; Korean and English interface.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.muttaebat
 - Page: https://astrabit-dev.github.io/muttaebat/
 
 ## Privacy policies
