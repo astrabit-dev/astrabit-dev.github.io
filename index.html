@@ -566,6 +566,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#bunpiltap"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 74,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#tapagrid"
+     }
     }
    ]
   },
@@ -2377,7 +2384,8 @@
    "@id": "https://astrabit-dev.github.io/#bunpiltap",
    "name": "Bunpiltap: Chalk Tower RPG",
    "alternateName": "분필탑 — 칠판 주사위 모험",
-   "url": "https://astrabit-dev.github.io/bunpiltap/",
+   "url": "https://play.google.com/store/apps/details?id=com.astrabit.bunpiltap",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.bunpiltap",
    "applicationCategory": "GameApplication",
    "applicationSubCategory": "RPG",
    "operatingSystem": "Android",
@@ -2390,11 +2398,38 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "KRW",
-    "availability": "https://schema.org/PreOrder"
+    "availability": "https://schema.org/InStock"
    },
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
-   }
+   },
+   "sameAs": "https://astrabit-dev.github.io/bunpiltap/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#tapagrid",
+   "name": "Tapa Grid: Wall Logic",
+   "alternateName": "타파 그리드: 벽면 논리 퍼즐",
+   "url": "https://play.google.com/store/apps/details?id=com.astrabit.tapagrid",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.tapagrid",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Puzzle",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "Tapa Grid is Tapa, the pure deduction puzzle, for Android. Clue cells hold one to four digits that give the lengths of consecutive wall runs among their eight neighbours in ring order; clue cells can never be walls, no 2×2 square may be all wall, and every wall cell must connect orthogonally into one region. 210 boards — 180 campaign stages across six worlds from 5×5 to 8×8 plus 30 date-seeded daily challenges — each generated from a legal answer and proved by two independent solvers to have exactly one solution and solvable without a guess. Tap a cell to cycle empty, wall and × mark, or drag with the Wall, Mark and Erase tools; clues light gold-green when satisfied and pulse red when they no longer fit; 2×2 blocks and broken walls are flagged live. Three boosters (hint, check, clue scan), six masonry themes, 16 achievements, daily quests and a seven-day attendance streak; fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   },
+   "sameAs": "https://astrabit-dev.github.io/tapa-grid/"
   }
  ]
 }
@@ -2612,6 +2647,7 @@
   .card[data-game="thermo-grid"] { --glow: rgba(255, 111, 127, .22); --edge: rgba(255, 189, 92, .55); }
   .card[data-game="bunpiltap"] { --glow: rgba(242, 207, 99, .22); --edge: rgba(244, 167, 185, .55); }
   .card[data-game="chorokseonban"] { --glow: rgba(61, 124, 85, .24); --edge: rgba(186, 64, 110, .55); }
+  .card[data-game="tapa-grid"] { --glow: rgba(242, 184, 75, .22); --edge: rgba(233, 178, 74, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2735,11 +2771,61 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰네 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty-four are on Google Play today; nineteen more are on the way.</p>
+        <p class="ko" lang="ko">쉰여섯 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty-six are on Google Play today; eighteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="tapa-grid">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#2A1D0C"/>
+              <rect x="8" y="8" width="7.5" height="7.5" rx="2" fill="#E9B24A"/>
+              <rect x="17" y="8" width="7.5" height="7.5" rx="2" fill="#E9B24A"/>
+              <rect x="26" y="8" width="7.5" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="34" y="8" width="6" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="8" y="17" width="7.5" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="17" y="17" width="7.5" height="7.5" rx="2" fill="#1A1108" stroke="#F2CF63" stroke-width="1"/>
+              <rect x="26" y="17" width="7.5" height="7.5" rx="2" fill="#E9B24A"/>
+              <rect x="34" y="17" width="6" height="7.5" rx="2" fill="#E9B24A"/>
+              <rect x="8" y="26" width="7.5" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="17" y="26" width="7.5" height="7.5" rx="2" fill="#E9B24A"/>
+              <rect x="26" y="26" width="7.5" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="34" y="26" width="6" height="7.5" rx="2" fill="#3A2A14"/>
+              <rect x="8" y="34" width="7.5" height="6" rx="2" fill="#3A2A14"/>
+              <rect x="17" y="34" width="7.5" height="6" rx="2" fill="#E9B24A"/>
+              <rect x="26" y="34" width="7.5" height="6" rx="2" fill="#3A2A14"/>
+              <rect x="34" y="34" width="6" height="6" rx="2" fill="#3A2A14"/>
+              <circle cx="20.75" cy="20.75" r="1.4" fill="#F2CF63"/>
+              <path d="M27 36.5 l2.2 2.2 M29.2 36.5 l-2.2 2.2" stroke="#F6EFDC" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">타파 그리드: 벽면 논리 퍼즐</span><span class="en" lang="en">Tapa Grid: Wall Logic</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">단서 주변의 연속 벽 길이를 맞히고 모든 벽을 하나로 잇는 타파(Tapa) 논리 퍼즐.</p>
+          <p class="tagline en" lang="en">Shade the wall runs around every clue and join every wall into one region — a Tapa logic puzzle with 210 machine-checked boards.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">210판 · 데일리 30판</li>
+            <li class="en" lang="en">210 boards · 30 daily</li>
+            <li class="ko" lang="ko">월드 6개 5×5 → 8×8</li>
+            <li class="en" lang="en">Six worlds, 5×5 to 8×8</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+          </ul>
+          <div class="card-foot">
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.tapagrid&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dhome%26utm_campaign%3Dtapa-grid" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
+            <div class="privacy-links">
+              <a href="tapa-grid/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+              <a href="tapa-grid/privacy-ko.html" lang="ko">개인정보처리방침</a>
+              <a href="tapa-grid/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.tapagrid</p>
+        </article>
         <article class="card" data-game="chorokseonban">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
@@ -2804,12 +2890,14 @@
             <li class="en" lang="en">12 monsters · 16 relics · 12 dice</li>
             <li class="ko" lang="ko">완전 오프라인</li>
             <li class="en" lang="en">Fully offline</li>
-            <li class="ko" lang="ko">출시 준비 중</li>
-            <li class="en" lang="en">Coming soon</li>
           </ul>
           <div class="card-foot">
-            <a class="browse" href="bunpiltap/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <a class="play" href="https://play.google.com/store/apps/details?id=com.astrabit.bunpiltap&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dhome%26utm_campaign%3Dbunpiltap" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.2v17.6c0 .6.7 1 1.2.7l13.5-8.8c.5-.3.5-1 0-1.3L5.2 2.5C4.7 2.2 4 2.6 4 3.2z" fill="currentColor"/></svg>
+              Google Play
+            </a>
             <div class="privacy-links">
+              <a href="bunpiltap/" class="more"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
               <a href="bunpiltap/privacy.html" lang="ko">개인정보처리방침</a>
               <a href="bunpiltap/privacy.html" lang="en">Privacy Policy</a>
             </div>
