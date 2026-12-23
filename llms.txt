@@ -530,7 +530,7 @@
 - Package: com.astrabit.bangasori
 - One line: a cozy idle clicker in a sunlit rice-cake mill — thump the stone mortar, finish twelve rice cakes, hire sparrow pounders and let the steamer gather rice while you are away.
 - Details: in the mill a white rabbit swings a wooden mallet over a stone mortar; tap the mortar or [Thump! Pound rice] for one pound (the first 30 pounds each day give double rice; every fifth consecutive pound within 1.5 s lands on the beat for 1.5x); rice accumulates and twelve cakes unlock at 10/30/70/140/260/450/750/1200/1900/3000/4700/7200 total (Injeolmi, Bean Injeolmi, Mugwort Cake, Garaetteok, Baekseolgi, Gyeongdan, Sireutteok, Yaksik, Duteoptteok, Jeungpyeon, Chapssaltteok, Songpyeon), each adding +6% to all rice gains; [Mill upgrades] raise the mortar (Lv.1-15, +1 per hand pound), mallet (Lv.1-10, +0.5 rice per pounder per second), up to six sparrow pounders and the steamer (2 to 7 hours of away charge, handed over in a welcome slip); an opt-in rewarded [A steamer of rice] gives 45 pounds of rice at once with a two-minute rest; a banner outside the mill screen, an interstitial after every third finished cake (60 s session, 90 s gap, at most three a session); a cake dex of twelve cards, ten records and six ranks from Mill Apprentice to Grand Mill Master; stored on the device, plays fully offline, no account; Korean and English interface.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.bangasori
 - Page: https://astrabit-dev.github.io/bangasori/
 
 ### Yeonnippgreen: Pond Mini Golf
