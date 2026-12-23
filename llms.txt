@@ -533,6 +533,13 @@
 - Status: in preparation for release on Google Play. No store link yet.
 - Page: https://astrabit-dev.github.io/bangasori/
 
+### Yeonnippgreen: Pond Mini Golf
+- Package: com.astrabit.yeonnippgreen
+- One line: pull back, release and roll a dewdrop across twelve lily-pad holes on a summer pond.
+- Details: a woodcut-print summer pond with a lotus-leaf green, a dewdrop ball and a tiny pink flag; drag back from the drop and release to set direction and power; 12 holes, par 42, with lotus bud, blossom, pebble and seedpod bumpers that bounce, log walls that ask for bank shots, a pebble bank that slows the drop and dark water holes that cost one penalty stroke; up to three stars per hole and 36 stars open twelve dewdrops (Dewdrop, Pearl, Peach, Petal, Frogspawn, Sky, Clay, Sunset, Seedpod, Moonlit, Golden, Rainbow); best round, per-hole records and five ranks from Leaf Sprout to Pond King; a banner outside the green, an interstitial after every third hole (60 s session, 90 s gap, at most three a session) and an opt-in rewarded [Undo last stroke] once per hole; stored on the device, plays fully offline, no account; Korean and English interface.
+- Status: in preparation for release on Google Play. No store link yet.
+- Page: https://astrabit-dev.github.io/yeonnippgreen/
+
 ## Privacy policies
 
 Each game's privacy policy is at https://astrabit-dev.github.io/{slug}/privacy.html (English) and /privacy-ko.html (Korean). The slug is one of: almadang, aqua-level, arrow-dash, aseuljul, bammul, beacon-grid, beoltteurak, bip, bolt-pop, bukullim, byeoldam, calc-cage, chromafill, color-gate-jam, coral-tide, crate-compass, crown-grid, cubby, doheuk, domino-grid, dongjitbul, dupseok, firefly-garden, flipbit, frost-drift, geurimjaru, gitbaram, glow-flow, gyeonyang, haetkan, halo-loop, hanareum, hongsi, iseultteul, kkotsullae, lantern-bridge, laser-path, lumen-mosaic, mine-grid, muttaebat, neon-flask, ninefold, noreutpan, jebidol, chorokseonban, bangasori, bunpiltap, pearl-loop, pearlrest, pigeonhole, poly-grid, prism-tangle, pulse-bridge, quadra, range-grid, ramp-nine, ray-bounce, ring-unlock, shade-grid, slash-grid, snowbake, sonar-fleet, sowonyeon, starlight-galaxies, sumi-rooms, sunmoss, tentwise, tessera, tapa-grid, thermo-grid, tile-bloom, trace-pulse, uchebaguni, vantage, vesper-lights, volt-weave, yurigyeol.
