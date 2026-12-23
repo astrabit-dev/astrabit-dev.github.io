@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>째깍탑 — 시계탑 오르기 · Jjaekkak Tap</title>
+<meta name="description" content="좌우 버튼으로 시계탑을 한 계단씩 올라 종을 울리고 시계 친구 12명을 깨우는 째깍 액션. 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="째깍탑 — 시계탑 오르기">
+<meta property="og:description" content="좌우 버튼으로 시계탑을 한 계단씩 올라 종을 울리고 시계 친구 12명을 깨우는 째깍 액션. 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/jjaekkaktap/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F5EBD8;--card:#FFFBF0;--card2:#F6EBD5;--ink:#2B2118;--ink2:#523F30;--ink3:#6B5745;--brass:#B07A1E;--brassDeep:#6F4A0C;--brassSoft:#F4E3B4;--ox:#9A2F2A;--oxDeep:#6A1D1A;--oxSoft:#F3D9D2;--teal:#256B64;--tealDeep:#184C46;--indigo:#2E4A7A;--indigoDeep:#1E3257;--indigoSoft:#D9E2F2;--line:#9A8468}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(176,122,30,.14) 1.4px,transparent 1.5px),radial-gradient(rgba(43,33,24,.05) 1.1px,transparent 1.2px);background-size:22px 22px,22px 22px;background-position:0 0,11px 11px}
+a{color:var(--oxDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,112px);line-height:1.05;color:var(--ink);letter-spacing:.01em}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--ox);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:24px;display:block;box-shadow:8px 8px 0 rgba(176,122,30,.22)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,33,24,.12)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--ox);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:22px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,33,24,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,33,24,.12)}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.friends{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.friends li{border:2px solid var(--ink);border-radius:999px;background:var(--card);padding:5px 13px;font-size:13.5px;font-weight:700}
+.friends li b{color:var(--brassDeep);margin-right:6px}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>무료 · 세로 한 손 · 오프라인</span>
+      <h1>째깍탑</h1>
+      <p class="lead">째깍째깍, 종소리까지 한 계단씩. 낡은 시계탑을 한 손으로 오르며 종을 울리고 열두 시계 친구를 깨우는 째깍 액션.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="시계공 작업대 위에 선 태엽 쥐와 벽시계, 톱니와 등잔이 있는 따뜻한 시계탑 방">
+  </header>
+
+  <section>
+    <h2>째깍 — 다음 발판이 있는 쪽을 누르면 한 계단</h2>
+    <p>화면 아래 왼쪽·오른쪽 버튼을 누르거나 시계탑 화면의 같은 반쪽을 톡 두드리면, 태엽이 달린 쥐가 다음 황동 발판으로 폴짝 뛰어오릅니다. 시계탑 입구에서 꼭대기 열두 시 큰 종까지 아흔여섯 걸음, 여덟 걸음마다 종이 달린 발판이 기다려요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>좌우를 읽는 한 손 점프</h3><p>다음 발판이 왼쪽인지 오른쪽인지 보고 그쪽을 누르면 끝. 짧고 또렷한 스프링 점프와 또각 착지, 1.6초 안에 다섯 번 이어 오르면 다섯 번째가 <b>째깍! ×2</b>.</p></div>
+      <div class="card"><span class="n">02</span><h3>반짝일 때 잡는 진자·승강 발판</h3><p>3층부터는 사슬에 매달린 진자 발판과 승강 발판이 나와요. 반짝일 때 누르면 잡히고, 아니면 한 칸 미끄러져요. 실패해도 끝나지 않고 시간 제한도 없어요.</p></div>
+      <div class="card"><span class="n">03</span><h3>시계 친구 열두 명과 도감</h3><p>1시 톱니참새부터 12시 종지기곰까지, 종을 울릴 때마다 친구가 하나씩 깨어나요. 도감에서 [함께 오르기]로 고르면 다음 점프부터 옆에 따라와요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>실제 화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="째깍탑 입구에서 첫 발판으로 뛰어오르는 태엽 쥐">
+      <img src="shot-2.jpg" alt="5연속 보너스 순간: 째깍! ×2 와 +4 톱니">
+      <img src="shot-3.jpg" alt="3층 진자 발판이 반짝일 때의 힌트 지금이에요! 오른쪽 발판을 잡아요">
+      <img src="shot-4.jpg" alt="2시 종을 울려 깨어난 진자고양이 슬립">
+    </div>
+  </section>
+
+  <section>
+    <h2>째깍 소리, 열두 시계 친구</h2>
+    <p>한 층은 여덟 걸음, 여덟 번째 발판에는 작은 황동 종이 달려 있어요. 착지하면 종이 울리고 소리 물결이 퍼지며 시계 친구가 한 명씩 깨어납니다.</p>
+    <ul class="friends">
+      <li><b>1시</b>톱니참새</li><li><b>2시</b>진자고양이</li><li><b>3시</b>모래시계토끼</li><li><b>4시</b>자명종수탉</li>
+      <li><b>5시</b>태엽개구리</li><li><b>6시</b>뻐꾸기</li><li><b>7시</b>황동사슴</li><li><b>8시</b>저울부엉이</li>
+      <li><b>9시</b>톱니거북</li><li><b>10시</b>열쇠다람쥐</li><li><b>11시</b>종벌</li><li><b>12시</b>종지기곰</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>오늘의 태엽 · 연속 · 태엽 감기 · 기록</h2>
+    <div class="steps">
+      <div class="step"><b>오늘의 태엽과 5연속</b><span>매일 첫 스물다섯 걸음은 톱니 두 배! 홈의 '오늘의 태엽' 카드에 남은 걸음이 보여요. 1.6초 안에 다섯 번 이어 오르면 다섯 번째에 콤보 두 배가 겹쳐요.</span></div>
+      <div class="step"><b>원할 때만 [태엽 감기]</b><span>짧은 보상형 광고를 끝까지 보면 태엽이 감겨 여덟 걸음을 대신 올라 줘요. 종을 만나면 친구 슬립 뒤에 남은 걸음을 마저 오르고, 다음 태엽 감기까지는 120초 쉬어요.</span></div>
+      <div class="step"><b>여섯 등급과 기록</b><span>째깍 견습생, 톱니 친구, 태엽 수집가, 시계탑 산책자, 째깍 달인, 시계탑의 주인. 기록 화면에는 높이·걸음·연속·친구·톱니·오늘 오른 걸음이 남아요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>광고와 개인정보</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 시계탑을 그대로 오를 수 있고, 걸음·톱니·친구·설정은 기기 안(localStorage)에만 남습니다. 광고는 시계탑 화면 밖의 배너, 종을 두 번째 울렸을 때부터 가끔 나올 수 있는 전면 광고(세션 60초 뒤부터, 90초 간격, 세션 최대 3회), 그리고 원할 때만 누르는 보상형 광고(태엽 감기)뿐입니다. 시계탑을 오르는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“째깍째깍, 종소리까지 한 계단씩.”<small>째깍탑 — 시계탑 오르기</small></p>
+  </section>
+
+  <section>
+    <div class="en">
+      <h3>Jjaekkak Tap — Clockwork Climb</h3>
+      <p>A one-thumb arcade climbing game inside an old clock tower: tap left or right to spring from ledge to ledge, ring the hour bell on every eighth step and wake twelve clockwork friends from the Gear Sparrow at one to the Bell Bear at twelve. From the third floor some platforms swing on a chain or ride a lift — catch them while they glow; a miss only slips you one ledge. The first twenty-five steps each day give double gears, every fifth jump in a row triggers a tick-tock bonus, and an optional short video [Wind up] climbs eight steps for you. Pick a friend in the clock friends album to hop along beside you, grow from Tick Rookie to Keeper of the Tower, and read it all back on the records page. Synthesised tick-tock and brass bell sounds, haptics, reduce-motion, Korean and English interface, no account, and everything stored on your device.</p>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">째깍탑 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>째깍탑 (Jjaekkak Tap) ・ com.astrabit.jjaekkaktap ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>
