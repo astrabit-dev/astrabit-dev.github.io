@@ -573,6 +573,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#tapagrid"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 75,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#bangasori"
+     }
     }
    ]
   },
@@ -2430,6 +2437,30 @@
     "@id": "https://astrabit-dev.github.io/#organization"
    },
    "sameAs": "https://astrabit-dev.github.io/tapa-grid/"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#bangasori",
+   "name": "Bangasori: Rice Cake Mill",
+   "alternateName": "방아소리 — 떡방아 클리커",
+   "url": "https://astrabit-dev.github.io/bangasori/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Simulation",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A cozy idle clicker in a sunlit village rice-cake mill: thump the stone mortar, land on the beat for bonuses, finish twelve rice cakes, hire up to six sparrow pounders and let the steamer gather rice while you are away. Cake dex, records, six ranks, fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2581,6 +2612,7 @@
   .card:hover { transform: translateY(-3px); border-color: var(--edge); box-shadow: 0 18px 44px rgba(3, 0, 14, .55); }
   .card > * { position: relative; }
   .card[data-game="neon-flask"] { --glow: rgba(111, 224, 255, .22); --edge: rgba(111, 224, 255, .45); }
+  .card[data-game="bangasori"] { --glow: rgba(184, 85, 42, .24); --edge: rgba(85, 123, 63, .55); }
   .card[data-game="ring-unlock"] { --glow: rgba(255, 196, 107, .2); --edge: rgba(255, 196, 107, .45); }
   .card[data-game="color-gate-jam"] { --glow: rgba(107, 255, 184, .18); --edge: rgba(107, 255, 184, .45); }
   .card[data-game="volt-weave"] { --glow: rgba(167, 123, 255, .2); --edge: rgba(167, 123, 255, .45); }
@@ -2771,11 +2803,49 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰여섯 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty-six are on Google Play today; eighteen more are on the way.</p>
+        <p class="ko" lang="ko">쉰여섯 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty-six are on Google Play today; nineteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="bangasori">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="9" fill="#F7EFDD"/>
+              <path d="M12 35h24l-3.4-11H15.4z" fill="#B9B2A2" stroke="#33261B" stroke-width="1.6" stroke-linejoin="round"/>
+              <ellipse cx="24" cy="25.6" rx="9" ry="3.1" fill="#FFF9EC" stroke="#33261B" stroke-width="1.4"/>
+              <rect x="21.2" y="7.6" width="5.6" height="3.6" rx="1.4" fill="#9A6B3C" stroke="#33261B" stroke-width="1.2"/>
+              <rect x="22.6" y="10" width="2.8" height="13" rx="1.2" fill="#8A5A32" stroke="#33261B" stroke-width="1.2"/>
+              <path d="M33 15c-2.6-2.6-4.4-5.4-4.4-8.2 2.2 1.2 3.8 3.6 4.4 8.2z" fill="#FFFBF0" stroke="#33261B" stroke-width="1.3"/>
+              <path d="M35.4 15.2c-.4-3.2.2-6 1.8-8.2 1.6 2.6 1.4 5.4 1.8 8.2" fill="#FFFBF0" stroke="#33261B" stroke-width="1.3" stroke-linejoin="round"/>
+              <circle cx="35.4" cy="18.6" r="3.2" fill="#FFFBF0" stroke="#33261B" stroke-width="1.3"/>
+              <path d="M14 35c.6-1.4 1.8-2.2 3.2-2.2M18.6 35c.6-1.4 1.8-2.2 3.2-2.2" stroke="#FFFBF0" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">방아소리 — 떡방아 클리커</span><span class="en" lang="en">Bangasori: Rice Cake Mill</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">햇살 드는 떡방아간에서 절구를 쿵쿵 찧어 떡 12가지를 완성하고, 참새 방아꾼과 함께 방아간을 키우는 힐링 방치 클리커.</p>
+          <p class="tagline en" lang="en">A sunlit village rice-cake mill: thump the stone mortar, finish twelve rice cakes, hire sparrow pounders and let the steamer gather rice while you are away. A cozy idle clicker, fully offline, one thumb.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">방치형 · 클리커</li>
+            <li class="en" lang="en">Idle clicker</li>
+            <li class="ko" lang="ko">떡 12종 · 방아꾼 6명 · 살림 4종</li>
+            <li class="en" lang="en">12 rice cakes · 6 pounders · 4 upgrades</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="bangasori/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="bangasori/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="bangasori/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.bangasori</p>
+        </article>
         <article class="card" data-game="tapa-grid">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">

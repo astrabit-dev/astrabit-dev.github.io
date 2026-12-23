@@ -72,3 +72,4 @@ thermo-grid
 chorokseonban
 bunpiltap
 tapa-grid
+bangasori
