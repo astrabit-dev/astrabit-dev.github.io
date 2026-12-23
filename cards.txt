@@ -74,3 +74,4 @@ bunpiltap
 tapa-grid
 bangasori
 yeonnippgreen
+jjondeukmallang

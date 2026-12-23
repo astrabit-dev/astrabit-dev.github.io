@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>쫀득말랑 — 말랑이 도감 · Jjondeuk Mallang</title>
+<meta name="description" content="말랑이를 꾹꾹 눌러 콤보를 터뜨리고 말랑이 12종을 모으는 촉감 힐링 게임. 계정 없이 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="쫀득말랑 — 말랑이 도감">
+<meta property="og:description" content="말랑이를 꾹꾹 눌러 콤보를 터뜨리고 말랑이 12종을 모으는 촉감 힐링 게임. 계정 없이 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/jjondeukmallang/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#FFF4F8;--card:#FFFFFF;--card2:#FCEFF6;--ink:#3A2B44;--ink2:#5B4867;--ink3:#7A6786;--berry:#C93A76;--berryDeep:#99265A;--berrySoft:#FFDFEB;--mint:#197D63;--mintDeep:#166A53;--mintSoft:#D6F3E9;--lilac:#6A4FC4;--lilacDeep:#4D3899;--lilacSoft:#EAE2FF;--butter:#A86F00;--butterDeep:#7C5000;--butterSoft:#FFEFC2;--line:#9C7C90}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+a{color:var(--berryDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(60px,12vw,116px);line-height:1.05;color:var(--ink)}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--berry);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:24px;display:block;box-shadow:8px 8px 0 rgba(201,58,118,.16)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(58,43,68,.10)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--lilacDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:22px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(58,43,68,.12)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(58,43,68,.10)}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>무료 · 세로 한 손 · 오프라인</span>
+      <h1>쫀득말랑</h1>
+      <p class="lead">꾹 누를수록 말랑해지는 손맛 도감. 파스텔 책상 위 말랑이 토이를 꾹꾹 눌러 열두 가지 스퀴시를 모아 보세요.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="파스텔 책상 위 아크릴 단상에 앉은 하얀 모찌곰 말랑이">
+  </header>
+
+  <section>
+    <h2>꾹 — 누르면 말랑이가 탱글하게 돌아와요</h2>
+    <p>말랑이를 누르거나 [꾹! 누르기]를 누르면 말랑이가 납작하게 눌렸다가 젤리처럼 되돌아와요. 젤리 방울이 톡톡 튀고, 누를수록 말랑이 쌓여 새 말랑이가 진열대로 와요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>꾹! 스쿼시 손맛</h3><p>누르면 말랑이가 스쿼시&amp;스트레치로 탱글하게 변형돼요. 1.3초 안에 다섯 번 이어서 누르면 다섯 번째가 1.5배 쫀득 보너스!</p></div>
+      <div class="card"><span class="n">02</span><h3>오토 피젯과 자리 비운 사이</h3><p>오토 피젯을 두면 저절로 말랑이를 눌러요. 앱을 꺼 둔 사이에도 충전 팩 단계에 따라 2~7시간까지 말랑이 충전돼요.</p></div>
+      <div class="card"><span class="n">03</span><h3>말랑이 도감 열두 가지</h3><p>모찌곰에서 별사탕까지. 새 말랑이가 올 때마다 도감 카드가 열리고 모든 말랑 획득이 6%씩 커져요. 타이머도 실패도 없어요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>실제 화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="쫀득말랑 말랑이 방 화면: 아크릴 단상 위 모찌곰을 꾹 누르는 순간">
+      <img src="shot-2.jpg" alt="쫀득말랑 젤리토끼 콤보 순간: 쫀득 보너스와 젤리 방울">
+      <img src="shot-3.jpg" alt="쫀득말랑 말랑이 도감: 모은 말랑이 카드 열두 칸">
+      <img src="shot-4.jpg" alt="쫀득말랑 손맛 살림: 쫀득 손가락·쫀득 젤리·오토 피젯·충전 팩 업그레이드">
+    </div>
+  </section>
+
+  <section>
+    <h2>쫀득 손가락·쫀득 젤리·오토 피젯·충전 팩, 손맛 살림</h2>
+    <p>말랑을 모아 네 가지 살림을 키워요. 쫀득 손가락은 한 번에 누르는 힘을, 쫀득 젤리는 오토 피젯의 속도를, 오토 피젯은 친구 수를, 충전 팩은 자리 비운 사이의 충전 시간을 늘려 줘요.</p>
+    <div class="steps">
+      <div class="step"><b>말랑이 갈아 끼우기</b><span>도감에서 모은 카드를 누르면 그 말랑이로 갈아 끼워 단상에서 직접 눌러 볼 수 있어요.</span></div>
+      <div class="step"><b>오늘의 쫀득과 콤보</b><span>매일 첫 25번은 말랑이 두 배! 1.3초 안에 다섯 번째 누르면 쫀득 보너스로 1.5배를 받아요.</span></div>
+      <div class="step"><b>말랑 팩과 등급</b><span>원할 때 보는 보상형 광고로 말랑 팩을 받고, 도감을 채우며 말랑 새내기에서 말랑 큐레이터까지 여섯 등급을 올라요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>광고와 개인정보</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 말랑이를 그대로 누를 수 있고, 말랑·살림·도감·설정은 기기 안(localStorage)에만 남습니다. 광고는 말랑이 방 밖 화면의 배너, 새 말랑이가 3번째 올 때마다 한 번 나올 수 있는 전면 광고(세션 60초 뒤부터, 90초 간격, 세션 최대 3회), 그리고 원할 때만 누르는 보상형 광고(말랑 팩)뿐입니다. 말랑이를 누르는 동안에는 광고가 없습니다.</p>
+    <p class="quote">“꾹 누를수록 말랑해지는 손맛 도감.”<small>쫀득말랑 — 말랑이 도감</small></p>
+  </section>
+
+  <section>
+    <div class="en">
+      <h3>Jjondeuk Mallang — Squishy Dex</h3>
+      <p>A soft squishy clicker on a pastel desk shelf: press a glossy squishy, watch it squash and stretch like soft silicone, and collect twelve chewy desk toys. Press five times in a row for a 1.5x chewy bonus, spend squishies on the chewy finger, chewy jelly, auto fidgets and charger pack, and let auto fidgets keep squishing for up to 7 hours while you are away. Tap any unlocked dex card to swap that toy onto the acrylic podium. Twelve toys from Mochi Bear to Star Candy, each adding +6% to every gain; six ranks, a records page, synthesized poing sounds, Korean and English interface, no account, and everything stored on your device.</p>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">쫀득말랑 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>쫀득말랑 (Jjondeuk Mallang) ・ com.astrabit.jjondeukmallang ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>

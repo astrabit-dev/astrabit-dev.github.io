@@ -1335,4 +1335,24 @@
     <lastmod>2026-12-23</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jjondeukmallang/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jjondeukmallang/privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jjondeukmallang/terms.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/jjondeukmallang/licences.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
