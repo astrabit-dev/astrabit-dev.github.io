@@ -19,7 +19,10 @@
   "offers": {
     "@type": "Offer",
     "price": "0",
-    "priceCurrency": "KRW"
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
   },
-  "description": "A one-thumb winter arcade: throw snowballs at snow spirits, smash the ones flying at the fire, and keep it burning for twelve nights."
+  "description": "A one-thumb winter arcade: throw snowballs at snow spirits, smash the ones flying at the fire, and keep it burning for twelve nights.",
+  "url": "https://astrabit-dev.github.io/dongjitbul/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.dongjitbul"
 }

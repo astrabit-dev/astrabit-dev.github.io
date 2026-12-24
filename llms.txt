@@ -236,7 +236,7 @@
 - Package: com.astrabit.ninefold
 - One line: fill every run of open cells so its sum matches the clue, never repeating a digit inside a run; 180 boards across twelve volumes plus a daily board.
 - Details: 5x5 warm-ups to 9x9, three tools (settle one cell, clear a line, check) and six inks; every board is machine-checked before it ships and the game verifies the rules rather than a hidden answer; fully offline, no account.
-- Status: in review for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.ninefold
 - Page: https://astrabit-dev.github.io/ninefold/
 
 ### Sunmoss: Mirror Puzzle
@@ -334,7 +334,7 @@
 - Package: com.astrabit.dongjitbul
 - One line: a one-thumb winter arcade — throw snowballs at the snow spirits pelting the village fire, smash the ones in the air, and keep it burning for twelve nights.
 - Details: drag to aim and release to throw along the arc your finger draws, tap a flying snowball to shatter it and warm the fire; four snow spirits across twelve nights to the solstice; offline with no account.
-- Status: in review for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.dongjitbul
 - Page: https://astrabit-dev.github.io/dongjitbul/
 
 ### Sumi Rooms: Shikaku Logic
@@ -418,21 +418,21 @@
 - Package: com.astrabit.bammul
 - One line: a quiet night-fishing game on a moonlit lake — read the shadows under the water, cast toward one, strike when the float dips and answer every pull to land twelve fish.
 - Details: twelve fish from the minnow to the moon-scale, each page recording its longest and heaviest catch; five depths, with taps higher on the screen casting deeper; fish fight through ripples rather than a bar — tap the moment a ripple reaches the float to reel in; four pieces of gear (rod, line, lantern, basket) upgraded with light scales; a daily "water light" fish worth double; banners, an interstitial every third catch with a 70-second gap, and an opt-in rewarded video; fully offline, no account, Korean and English.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.bammul
 - Page: https://astrabit-dev.github.io/bammul/
 
 ### Hongsi: Paper Friend
 - Package: com.astrabit.hongsi
 - One line: a paper-craft pet game — feed, wash, play ball with and tuck in Hongsi, a little friend who lives in a room cut from layers of paper, and decorate the room with things bought with saved chestnuts.
 - Details: four care actions (feed, wash, play, sleep) and a ball game where you drag and throw and tap the floor to call Hongsi; grows through four looks from gam-al to big Hongsi and fills twelve memory cards; decorate the room by placing and moving furniture anywhere on the floor; no login and no purchases; ads shown, with ad privacy settings changeable in the game's settings; Korean and English in-game; fully offline, progress kept on the device.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.hongsi
 - Page: https://astrabit-dev.github.io/hongsi/
 
 ### Doheuk: Pottery Wheel Studio
 - Package: com.astrabit.doheuk
 - One line: a quiet pottery game — shave the spinning clay wall down to a dashed outline with your fingertip and fire the piece before its moisture dries.
 - Details: twelve wares from a rice bowl to a moon jar (sabal, jongji, plate, flower pot, bell jar, onggi jar, tea bowl, vase, egg vase, maebyeong, water bottle, moon jar), each opening after one star on the previous form; stars for how close the wall sits to the dashed shape, and a crack with a one-line reason if you shave too thin; hold the pedal to speed the wheel; one vertical hand, 40 to 70 seconds a piece; records kept in localStorage; banners on the shelf, records and settings screens, one interstitial every third fired piece and an opt-in rewarded video for more water, never during play; fully offline, no account, Korean and English.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.doheuk
 - Page: https://astrabit-dev.github.io/doheuk/
 
 ### Slash Grid: Diagonal Logic

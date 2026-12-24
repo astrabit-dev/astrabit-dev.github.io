@@ -6,6 +6,7 @@
   "applicationCategory": "GameApplication",
   "operatingSystem": "Android",
   "url": "https://astrabit-dev.github.io/hongsi/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.hongsi",
   "image": "https://astrabit-dev.github.io/hongsi/feature.jpg",
   "publisher": {
     "@type": "Organization",
@@ -18,6 +19,7 @@
   "offers": {
     "@type": "Offer",
     "price": "0",
-    "priceCurrency": "KRW"
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
   }
 }
