@@ -601,6 +601,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#jjaekkaktap"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 79,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#baneulgom"
+     }
     }
    ]
   },
@@ -2556,6 +2563,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#baneulgom",
+   "name": "Baneulgom: Plush Mending Shop",
+   "alternateName": "바늘곰 — 인형 수선 공방",
+   "url": "https://astrabit-dev.github.io/baneulgom/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Simulation",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A cozy stop-motion wool-felt plush repair shop: pick the right tool (needle, button jar, fluff, brush) and tap each glowing mending spot on a plush toy, earn spools of thread, upgrade four shop tools, and fill the plush dex with twelve felt friends from Honey to Hoot. A wrong tool only shows a gentle hint; there is no timer and no fail screen. The first toy finished each day gives double spools. Fully offline, no account.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2778,6 +2809,7 @@
   .card[data-game="chorokseonban"] { --glow: rgba(61, 124, 85, .24); --edge: rgba(186, 64, 110, .55); }
   .card[data-game="tapa-grid"] { --glow: rgba(242, 184, 75, .22); --edge: rgba(233, 178, 74, .55); }
   .card[data-game="jjaekkaktap"] { --glow: rgba(176, 122, 30, .24); --edge: rgba(154, 47, 42, .55); }
+  .card[data-game="baneulgom"] { --glow: rgba(179, 122, 18, .24); --edge: rgba(189, 79, 58, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2901,11 +2933,53 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">쉰일곱 편을 Google Play에서 내려받을 수 있고, 스물한 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Fifty-seven are on Google Play today; twenty-one more are on the way.</p>
+        <p class="ko" lang="ko">쉰일곱 편을 Google Play에서 내려받을 수 있고, 스물두 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Fifty-seven are on Google Play today; twenty-two more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="baneulgom">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#F9E7B9"/>
+              <circle cx="14" cy="14" r="6.4" fill="#D9A46A" stroke="#3A2A1E" stroke-width="1.8"/>
+              <circle cx="34" cy="14" r="6.4" fill="#D9A46A" stroke="#3A2A1E" stroke-width="1.8"/>
+              <circle cx="24" cy="27" r="13.4" fill="#D9A46A" stroke="#3A2A1E" stroke-width="1.8"/>
+              <ellipse cx="24" cy="31.5" rx="6.4" ry="5" fill="#FFFBF2" stroke="#3A2A1E" stroke-width="1.4"/>
+              <ellipse cx="24" cy="29.4" rx="2.2" ry="1.7" fill="#3A2A1E"/>
+              <circle cx="18.4" cy="23.4" r="1.9" fill="#3A2A1E"/>
+              <circle cx="29.6" cy="23.4" r="1.9" fill="#3A2A1E"/>
+              <circle cx="18.4" cy="23.4" r="5" fill="none" stroke="#7E5314" stroke-width="1.3"/>
+              <circle cx="29.6" cy="23.4" r="5" fill="none" stroke="#7E5314" stroke-width="1.3"/>
+              <path d="M23.4 23.4h1.2" stroke="#7E5314" stroke-width="1.3" fill="none"/>
+              <path d="M33 38l5.4 5.4" stroke="#BD4F3A" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="31.6" cy="36.6" r="1.8" fill="#BD4F3A" stroke="#3A2A1E" stroke-width="1"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">바늘곰 — 인형 수선 공방</span><span class="en" lang="en">Baneulgom: Plush Mending Shop</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">도구를 골라 톡 누르면 터진 솜과 떨어진 단추를 고쳐 주는 펠트 인형 수선 공방. 가게 살림 네 가지와 수선 도감 열두 친구, 오늘의 첫 수선 두 배까지.</p>
+          <p class="tagline en" lang="en">A cozy stop-motion felt workshop: pick the right tool, tap each mending spot on a plush toy, spend spools on four shop tools and fill the plush dex with twelve felt friends. No timer, no fail screen.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">경영 · 타이쿤</li>
+            <li class="en" lang="en">Cozy management</li>
+            <li class="ko" lang="ko">펠트 인형 12종 · 도구 4종 · 6등급</li>
+            <li class="en" lang="en">12 plush toys · 4 tools · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="baneulgom/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="baneulgom/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="baneulgom/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.baneulgom</p>
+        </article>
         <article class="card" data-game="jjaekkaktap">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
