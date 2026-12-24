@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오픈소스 · 폰트 라이선스 — 산수첩 · Sansucheop</title>
+<meta name="description" content="산수첩이 사용하는 글꼴과 오픈소스 라이선스.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="오픈소스 · 폰트 라이선스 — 산수첩 · Sansucheop">
+<meta property="og:description" content="산수첩이 사용하는 글꼴과 오픈소스 라이선스.">
+<meta property="og:image" content="https://astrabit-dev.github.io/sansucheop/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F4EDDD;--card:#FBF6EA;--card2:#EFE5D0;--ink:#2B2924;--ink2:#4A463E;--ink3:#666156;--red:#B4402F;--redDeep:#8A2C1F;--redSoft:#F3DAD1;--ochre:#A97B2A;--ochreDeep:#7E5A1C;--ochreSoft:#F2E4BE;--jade:#4F7A6A;--jadeDeep:#2F5A4B;--jadeSoft:#D8E6DC;--indigo:#3F5B7A;--indigoDeep:#2A415C;--indigoSoft:#DAE3EE;--line:#8C8270}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(140,120,80,.14) 1.3px,transparent 1.4px),radial-gradient(rgba(43,41,36,.045) 1.1px,transparent 1.2px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
+a{color:var(--redDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,112px);line-height:1.05;color:var(--ink);letter-spacing:.02em}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--red);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:24px;display:block;box-shadow:8px 8px 0 rgba(169,123,42,.22)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,41,36,.12)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--red);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:22px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,41,36,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,41,36,.12)}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.friends{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.friends li{border:2px solid var(--ink);border-radius:999px;background:var(--card);padding:5px 13px;font-size:13.5px;font-weight:700}
+.friends li b{color:var(--ochreDeep);margin-right:6px}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--ink);border-radius:12px;display:block;background:var(--card)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="doc doc-body">
+<div class="wrap">
+  <a class="back" href="./">← 산수첩 홈</a>
+  <h1>오픈소스 · 폰트 라이선스</h1>
+  <p class="small">산수첩이 사용하는 외부 소프트웨어와 글꼴입니다.</p>
+  <table>
+    <tr><th>이름</th><th>용도</th><th>라이선스</th></tr>
+    <tr><td>고운바탕 (Gowun Batang)</td><td>워드마크 · 제목 · 버튼 · 캔버스 글자 · 숫자</td><td>SIL Open Font License 1.1 (눈누 · Google Fonts)</td></tr>
+    <tr><td>NanumSquareRound (나눔스퀘어라운드)</td><td>본문 · 힌트 · 라벨</td><td>SIL Open Font License 1.1 (네이버 · 눈누)</td></tr>
+    <tr><td>Noto Sans JP</td><td>스토어 스크린샷 일본어 캡션(앱 내 미탑재)</td><td>SIL Open Font License 1.1 (Google Fonts)</td></tr>
+    <tr><td>AndroidX (Core, AppCompat, Activity, Fragment, Lifecycle)</td><td>Android 화면 구성</td><td>Apache License 2.0</td></tr>
+    <tr><td>Kotlin</td><td>Android 앱 코드</td><td>Apache License 2.0</td></tr>
+    <tr><td>Google Mobile Ads SDK · UMP SDK</td><td>광고 게재 · 개인정보 동의</td><td>Google APIs Terms of Service</td></tr>
+  </table>
+  <p>게임의 그림(수묵 산수 두루마리 마스터 장면, 홈 장면, 산령 묵묵 8포즈, 칸 아이콘 6종, 풍경 카드 12장, 아이콘, 피처 그래픽)은 Astrabit이 제작 과정에서 직접 생성·가공한 자산이며, 다른 작품에서 가져온 이미지가 없습니다. 모든 소리는 앱 안에서 실시간으로 합성하며 오디오 파일을 포함하지 않습니다.</p>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">산수첩 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>산수첩 (Sansucheop) ・ com.astrabit.sansucheop ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>

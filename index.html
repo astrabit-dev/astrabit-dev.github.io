@@ -608,6 +608,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#baneulgom"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 80,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#sansucheop"
+     }
     }
    ]
   },
@@ -2597,6 +2604,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#sansucheop",
+   "name": "Sansucheop: Ink Mountain Walk",
+   "alternateName": "산수첩 — 수묵 산길 탐험",
+   "url": "https://astrabit-dev.github.io/sansucheop/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Adventure",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A quiet ink-wash mountain ramble across a hanging scroll: tap a neighbouring square of a five-by-seven mist map, lift the fog, let a pavilion flag the nearest scenic spot and stamp twelve hand-painted ink mountain landscapes into your book. Spend ink on a brush, inkstone, scroll and seal; the first outing each day earns double ink. Fully offline, no account, Korean and English.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2820,6 +2851,7 @@
   .card[data-game="tapa-grid"] { --glow: rgba(242, 184, 75, .22); --edge: rgba(233, 178, 74, .55); }
   .card[data-game="jjaekkaktap"] { --glow: rgba(176, 122, 30, .24); --edge: rgba(154, 47, 42, .55); }
   .card[data-game="baneulgom"] { --glow: rgba(179, 122, 18, .24); --edge: rgba(189, 79, 58, .55); }
+  .card[data-game="sansucheop"] { --glow: rgba(63, 91, 122, .22); --edge: rgba(180, 64, 47, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2943,11 +2975,52 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 열일곱 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Sixty-two are on Google Play today; seventeen more are on the way.</p>
+        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Sixty-two are on Google Play today; eighteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="sansucheop">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#F2E4BE"/>
+              <path d="M8 32c5-9 9-12 14-7 3-7 7-10 12-4 3 2 5 6 6 11z" fill="#B9CDBE" stroke="#2B2924" stroke-width="1.6"/>
+              <path d="M13 41c9-5 17-4 23-11" fill="none" stroke="#8C8270" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="24" cy="25" r="8.4" fill="#FBF6EA" stroke="#2B2924" stroke-width="1.8"/>
+              <path d="M13 20 24 10l11 10z" fill="#4A463E" stroke="#2B2924" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M22 11c0-3 2-5 4-5-1 2-1 4 0 5" fill="#2B2924"/>
+              <circle cx="21" cy="26" r="1.3" fill="#2B2924"/>
+              <circle cx="27" cy="26" r="1.3" fill="#2B2924"/>
+              <circle cx="17.6" cy="28.4" r="1.9" fill="#B4402F"/>
+              <circle cx="30.4" cy="28.4" r="1.9" fill="#B4402F"/>
+              <path d="M22.4 28.6q1.6 1.4 3.2 0" fill="none" stroke="#2B2924" stroke-width="1.3" stroke-linecap="round"/>
+              <path d="M18 33.6q6 2.6 12 0" fill="none" stroke="#8A2C1F" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">산수첩 — 수묵 산길 탐험</span><span class="en" lang="en">Sansucheop: Ink Mountain Walk</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">안개 낀 수묵 산수 두루마리를 한 칸씩 걸어 명소 세 곳을 찾고 열두 산 풍경을 완첩하는 코지 탐험. 정자에 오르면 표가 꽂히고, 문방구 네 가지로 더 멀리 걸어요.</p>
+          <p class="tagline en" lang="en">A quiet ink-wash mountain ramble: tap a neighbouring square, lift the fog, let a pavilion flag the nearest scenic spot and stamp twelve hand-painted landscapes into your book.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">탐험 · 어드벤처</li>
+            <li class="en" lang="en">Cozy exploration</li>
+            <li class="ko" lang="ko">열두 산 · 풍경 카드 12장 · 6등급</li>
+            <li class="en" lang="en">12 mountains · 12 cards · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="sansucheop/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="sansucheop/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="sansucheop/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.sansucheop</p>
+        </article>
         <article class="card" data-game="baneulgom">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산수첩 — 수묵 산길 탐험 · Sansucheop</title>
+<meta name="description" content="안개 낀 수묵 산수 두루마리를 한 칸씩 걸어 명소를 찾고 열두 산 풍경을 완첩하는 힐링 탐험 게임.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="산수첩 — 수묵 산길 탐험">
+<meta property="og:description" content="안개 낀 수묵 산수 두루마리를 한 칸씩 걸어 명소를 찾고 열두 산 풍경을 완첩하는 힐링 탐험 게임.">
+<meta property="og:image" content="https://astrabit-dev.github.io/sansucheop/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F4EDDD;--card:#FBF6EA;--card2:#EFE5D0;--ink:#2B2924;--ink2:#4A463E;--ink3:#666156;--red:#B4402F;--redDeep:#8A2C1F;--redSoft:#F3DAD1;--ochre:#A97B2A;--ochreDeep:#7E5A1C;--ochreSoft:#F2E4BE;--jade:#4F7A6A;--jadeDeep:#2F5A4B;--jadeSoft:#D8E6DC;--indigo:#3F5B7A;--indigoDeep:#2A415C;--indigoSoft:#DAE3EE;--line:#8C8270}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(140,120,80,.14) 1.3px,transparent 1.4px),radial-gradient(rgba(43,41,36,.045) 1.1px,transparent 1.2px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
+a{color:var(--redDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,112px);line-height:1.05;color:var(--ink);letter-spacing:.02em}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--red);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:24px;display:block;box-shadow:8px 8px 0 rgba(169,123,42,.22)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,41,36,.12)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--red);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:22px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,41,36,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(43,41,36,.12)}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.friends{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.friends li{border:2px solid var(--ink);border-radius:999px;background:var(--card);padding:5px 13px;font-size:13.5px;font-weight:700}
+.friends li b{color:var(--ochreDeep);margin-right:6px}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--ink);border-radius:12px;display:block;background:var(--card)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>무료 · 세로 한 손 · 오프라인</span>
+      <h1>산수첩</h1>
+      <p class="lead">안개 너머 풍경을 한 걸음씩. 이웃한 칸을 누르면 안개가 걷히고, 정자에 오르면 명소에 표가 꽂히는 수묵 산수 두루마리 산책.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="수묵 산수 두루마리 속 바위 위에 앉아 큰 붓을 든 크림색 산령 묵묵">
+  </header>
+
+  <section>
+    <h2>이웃한 칸을 누르면, 안개가 걷혀요</h2>
+    <p>다섯 칸 너비, 일곱 칸 높이의 안개 지도 위를 산령 '묵묵'이 한 걸음씩 걷습니다. 한 칸이 한 걸음이에요. 산길은 먹 1, 소나무와 바위는 2, 맑은 샘은 3을 주고, 정자에 오르면 주변을 둘러보며 가장 가까운 명소에 주홍 표를 꽂아 줍니다. 산마다 숨은 명소 세 곳을 모두 찾아 밟으면 그 산이 풍경첩에 완첩돼요. 시간 제한도 실패 화면도 없어요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>안개 지도 걷기</h3><p>밟은 칸은 환히, 옆 칸은 안개 너머로 보여요. 어느 갈림길로 갈지, 정자를 먼저 밟을지가 탐험의 길을 바꿔요. 걸음이 닳으면 잠시 쉬었다가 다시 나서면 돼요.</p></div>
+      <div class="card"><span class="n">02</span><h3>문방구 네 가지</h3><p>먹으로 붓(한 나들이 걸음 +2), 벼루(모든 먹 +10%), 족자(명소 거리·시작 주변 밝힘·명소 표), 인장(명소 먹 +2)을 좋게 해요. 한 나들이에 명소 셋을 다 찾으면 보너스, 오늘의 첫 나들이는 먹 두 배.</p></div>
+      <div class="card"><span class="n">03</span><h3>열두 산 풍경 카드</h3><p>안개 고개, 샘터 골짜기, 진달래 능선, 새소리 숲, 소나무 길, 폭포 바위, 구름다리, 너럭바위 쉼터, 단풍 계곡, 억새 언덕, 저녁 노을봉, 두루마리 끝. 손그림 같은 수묵 담채 열두 장이 풍경첩에 차곡차곡 쌓여요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>실제 화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="안개 지도 첫 화면: 다섯 곱하기 일곱 개의 안개 칸, 아래 칸 묵묵, 이웃한 세 칸의 점선 테두리">
+      <img src="shot-2.jpg" alt="명소 발견 순간: 묵묵이 두 팔을 들고 주홍 고리와 +24 먹이 떠오르는 화면">
+      <img src="shot-3.jpg" alt="풍경첩: 완첩한 산의 수묵 풍경 카드와 완첩 인장, 잠긴 카드">
+      <img src="shot-4.jpg" alt="문방구: 붓, 벼루, 족자, 인장 업그레이드 목록">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 산, 열두 장의 수묵 풍경</h2>
+    <p>모든 그림은 미색 한지 위 먹선과 담채로 그렸습니다. 청록·황토·주홍이 한 팔레트예요. 카드 한 장은 명소 세 곳을 찾아 완첩할 때마다 풍경첩에 들어옵니다.</p>
+    <div class="cards-strip">
+      <figure><img src="card-mistpass.jpg" alt="안개 고개 풍경 카드"><figcaption>안개 고개</figcaption></figure>
+      <figure><img src="card-springhollow.jpg" alt="샘터 골짜기 풍경 카드"><figcaption>샘터 골짜기</figcaption></figure>
+      <figure><img src="card-azaleas.jpg" alt="진달래 능선 풍경 카드"><figcaption>진달래 능선</figcaption></figure>
+      <figure><img src="card-birdsong.jpg" alt="새소리 숲 풍경 카드"><figcaption>새소리 숲</figcaption></figure>
+      <figure><img src="card-pinetrail.jpg" alt="소나무 길 풍경 카드"><figcaption>소나무 길</figcaption></figure>
+      <figure><img src="card-fallsrock.jpg" alt="폭포 바위 풍경 카드"><figcaption>폭포 바위</figcaption></figure>
+      <figure><img src="card-cloudbridge.jpg" alt="구름다리 풍경 카드"><figcaption>구름다리</figcaption></figure>
+      <figure><img src="card-flatrock.jpg" alt="너럭바위 쉼터 풍경 카드"><figcaption>너럭바위 쉼터</figcaption></figure>
+      <figure><img src="card-maplevalley.jpg" alt="단풍 계곡 풍경 카드"><figcaption>단풍 계곡</figcaption></figure>
+      <figure><img src="card-silvergrass.jpg" alt="억새 언덕 풍경 카드"><figcaption>억새 언덕</figcaption></figure>
+      <figure><img src="card-sunsetpeak.jpg" alt="저녁 노을봉 풍경 카드"><figcaption>저녁 노을봉</figcaption></figure>
+      <figure><img src="card-scrollend.jpg" alt="두루마리 끝 풍경 카드"><figcaption>두루마리 끝</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>오늘의 첫 나들이 · 옛길 다시 걷기 · 기록</h2>
+    <div class="steps">
+      <div class="step"><b>오늘의 첫 나들이는 먹 두 배</b><span>그날 처음 떠나는 나들이의 모든 먹이 두 배가 돼요. 홈의 '오늘의 첫 나들이' 카드에 남은 횟수가 보여요.</span></div>
+      <div class="step"><b>완첩한 산은 옛길로 다시</b><span>열두 산을 완첩한 뒤에도 풍경첩에서 산을 골라 다시 걸을 수 있어요. 옛길 산책의 먹은 절반이지만 문방구를 끝까지 올릴 수 있어요.</span></div>
+      <div class="step"><b>원할 때만 [먹 한 접시]</b><span>짧은 보상형 광고를 끝까지 보면 먹 스무 개를 받아요. 다음 접시까지는 120초 쉬어요. 전면 광고는 산을 세 번 완첩할 때마다 가끔(세션 60초 뒤, 90초 간격, 세션 최대 3회) 나오고, 배너는 안개 지도 화면 밖에서만 보여요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>광고와 개인정보</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 두루마리를 그대로 걸을 수 있고, 먹·풍경첩·문방구·걸어 둔 산길·설정은 기기 안(localStorage)에만 남습니다. 여섯 등급(산책 새내기부터 산수 명인까지), 열한 가지 기록, 합성으로 만든 부드러운 소리, 진동, 움직임 줄이기, 한국어·영어 원터치 전환이 들어 있어요.</p>
+    <p class="quote">“안개 너머 풍경을 한 걸음씩.”<small>산수첩 — 수묵 산길 탐험</small></p>
+  </section>
+
+  <section>
+    <div class="en">
+      <h3>Sansucheop — Ink Mountain Walk</h3>
+      <p>A quiet ink mountain walk across a hanging scroll. A tiny cream-coloured mountain spirit, Mukmuk, steps across misty five-by-seven squares of a Korean ink-wash landscape: tap a neighbouring square to take a step and lift a little more fog. A trail gives a little ink, a pine or rock gives more, a clear spring gives the most, and a pavilion flags the nearest scenic spot still hidden in the mist. Every mountain hides three scenic spots — walk onto all three to stamp a full-page ink landscape into your book of twelve. Spend ink in the stationery shop on the brush (+2 steps per outing), the inkstone (+10% ink), the scroll (distance to the nearest spot, then revealing ground around you and planting a flag) and the seal (+2 ink per spot); the first outing each day earns double, and all three spots in one outing add a bonus. When the whole scroll is stamped, walk any old path again for half ink. Fully offline, no account, Korean and English, soft synthesized sounds, haptics and reduce motion.</p>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">산수첩 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>산수첩 (Sansucheop) ・ com.astrabit.sansucheop ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>

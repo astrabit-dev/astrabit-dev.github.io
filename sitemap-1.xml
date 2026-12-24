@@ -1395,4 +1395,24 @@
     <lastmod>2026-12-24</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sansucheop/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sansucheop/privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sansucheop/terms.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/sansucheop/licences.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
