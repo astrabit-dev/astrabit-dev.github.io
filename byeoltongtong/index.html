@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>별통통 — 별 깨는 레트로 우주 · Byeoltongtong</title>
+<meta name="description" content="별빛 공을 튕겨 행성 타일을 깨고 열두 별자리 엽서를 모으는 1950년대 우주 포스터풍 벽돌깨기 아케이드.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="별통통 — 별 깨는 레트로 우주">
+<meta property="og:description" content="별빛 공을 튕겨 행성 타일을 깨고 열두 별자리 엽서를 모으는 1950년대 우주 포스터풍 벽돌깨기 아케이드.">
+<meta property="og:image" content="https://astrabit-dev.github.io/byeoltongtong/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F7EEDA;--bg2:#EADFC6;--card:#FFFBF1;--card2:#F1E7D2;--ink:#22303A;--ink2:#3E4E58;--ink3:#5A6870;--coral:#C4442C;--coralDeep:#8E2C1C;--coralSoft:#F8D9CF;--mustard:#A67409;--mustardDeep:#734F07;--mustardSoft:#F6E3B4;--teal:#1B706E;--tealDeep:#0F4C4A;--tealSoft:#CDE8E3;--sky:#3876A6;--skyDeep:#1F5175;--skySoft:#D6E7F4;--line:#7E7E6C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(34,48,58,.10) 1.3px,transparent 1.4px),radial-gradient(rgba(196,68,44,.08) 1.1px,transparent 1.2px);background-size:26px 26px,26px 26px;background-position:0 0,13px 13px}
+a{color:var(--coralDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,112px);line-height:1.05;color:var(--ink);letter-spacing:.02em}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--card)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral);display:inline-block}
+.hero img.cover{width:100%;border:3px solid var(--ink);border-radius:24px;display:block;box-shadow:8px 8px 0 rgba(166,116,9,.22)}
+section{padding:38px 0;border-top:2px dashed var(--line)}
+h2{font-size:clamp(24px,4vw,34px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(34,48,58,.12)}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coral);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:3px solid var(--ink);border-radius:22px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(34,48,58,.14)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:18px;box-shadow:0 4px 0 rgba(34,48,58,.12)}
+.step b{display:block;font-size:15px;margin-bottom:2px}
+.step span{font-size:14px;color:var(--ink2)}
+.friends{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.friends li{border:2px solid var(--ink);border-radius:999px;background:var(--card);padding:5px 13px;font-size:13.5px;font-weight:700}
+.friends li b{color:var(--mustardDeep);margin-right:6px}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink)}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--ink);border-radius:12px;display:block;background:var(--card)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+footer{border-top:2px solid var(--ink);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:2px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(26px,5vw,38px);margin-bottom:6px}
+.doc h2{font-size:18px;margin:30px 0 8px;border-top:2px dashed var(--line);padding-top:15px}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <span class="chip"><span class="dot"></span>무료 · 세로 한 손 · 오프라인</span>
+      <h1>별통통</h1>
+      <p class="lead">톡톡 튕겨 별을 깨고 열두 별자리를 모아요. 고양이 조종사 '루루'의 접시로 별빛 공을 받아 올려 1950년대 원자시대 우주 포스터 속 행성 타일을 깨는 레트로 벽돌깨기.</p>
+    </div>
+    <img class="cover" src="hero.jpg" alt="크림색 고양이 조종사 루루가 코랄빛 접시를 타고 별이 빛나는 레트로 우주를 떠다니는 홈 장면">
+  </header>
+
+  <section>
+    <h2>접시를 끌어 공을 받고, 별 공을 쏘아 올려요</h2>
+    <p>여섯 칸 너비, 일곱 칸 높이의 행성 타일 격자에 별빛 공을 튕겨 넣습니다. 산호·청록·겨자 타일은 한 번에, 수정과 황금 해 타일은 두 번에 걸쳐 깨지고, 폭탄 타일은 둘레 여덟 타일을 한꺼번에 날려요. 공이 접시에 닿기 전에 연달아 깨면 콤보가 최대 다섯 배까지 올라갑니다. 한 섹터를 다 깨면 그 뒤에 숨은 별자리 엽서가 열려요.</p>
+    <div class="grid">
+      <div class="card"><span class="n">01</span><h3>벽돌깨기 한 판</h3><p>접시는 손가락을 그대로 따라오고, 화면 아무 곳이나 누르거나 [발사!]로 별 공을 올려요. 떨어지는 캡슐을 접시로 받으면 별 셋(공 +2), 넓은 접시(12초), 느린 별(10초), 하트 회복 중 하나가 열려요.</p></div>
+      <div class="card"><span class="n">02</span><h3>천문대 네 가지</h3><p>타일을 깰 때마다 별가루가 쌓입니다. 접시 날개(접시 +8/단계), 중력 닻(공 속도 −4%/단계), 별가루 체(별가루 +10%/단계), 보물 탐지기(캡슐 확률 +2%·낙하 −6%/단계)를 키워요. 그날 첫 섹터 클리어는 보너스 두 배.</p></div>
+      <div class="card"><span class="n">03</span><h3>열두 별자리 엽서</h3><p>고래별, 등불별, 사슴별, 조각배별, 연별, 물고기별, 부엉이별, 장미별, 북별, 주전자별, 열쇠별, 왕관별. 섹터를 깨면 그 섹터의 1950년대 우주 포스터 엽서가 별자리첩에 차곡차곡 들어와요. 왕관별 뒤에는 은하가 한 바퀴 돌아 다시 시작해요.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>실제 화면</h2>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="섹터 1 고래별 첫 화면: 여섯 곱하기 일곱 행성 타일 격자, 아래 코랄 접시 위 루루, 점선 발사선">
+      <img src="shot-2.jpg" alt="공이 타일을 깨는 순간: 금이 간 수정 타일, 떠오르는 +20 ×2, 내려오는 캡슐">
+      <img src="shot-3.jpg" alt="섹터 클리어 슬립: 연별 별자리 엽서와 새 별자리 엽서 배지, 다음 섹터 버튼">
+      <img src="shot-4.jpg" alt="별자리첩: 발견한 별자리 엽서와 잠긴 카드">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 별자리, 열두 장의 우주 포스터</h2>
+    <p>모든 그림은 크림 종이 위 실크스크린 잉크와 먹청 외곽선으로 그렸습니다. 코랄·딥틸·겨자·하늘이 한 팔레트예요. 엽서 한 장은 섹터 하나를 깰 때마다 별자리첩에 들어옵니다.</p>
+    <div class="cards-strip">
+      <figure><img src="card-whale.jpg" alt="고래별 엽서"><figcaption>고래별</figcaption></figure>
+      <figure><img src="card-lantern.jpg" alt="등불별 엽서"><figcaption>등불별</figcaption></figure>
+      <figure><img src="card-deer.jpg" alt="사슴별 엽서"><figcaption>사슴별</figcaption></figure>
+      <figure><img src="card-boat.jpg" alt="조각배별 엽서"><figcaption>조각배별</figcaption></figure>
+      <figure><img src="card-kite.jpg" alt="연별 엽서"><figcaption>연별</figcaption></figure>
+      <figure><img src="card-fish.jpg" alt="물고기별 엽서"><figcaption>물고기별</figcaption></figure>
+      <figure><img src="card-owl.jpg" alt="부엉이별 엽서"><figcaption>부엉이별</figcaption></figure>
+      <figure><img src="card-rose.jpg" alt="장미별 엽서"><figcaption>장미별</figcaption></figure>
+      <figure><img src="card-drum.jpg" alt="북별 엽서"><figcaption>북별</figcaption></figure>
+      <figure><img src="card-teapot.jpg" alt="주전자별 엽서"><figcaption>주전자별</figcaption></figure>
+      <figure><img src="card-key.jpg" alt="열쇠별 엽서"><figcaption>열쇠별</figcaption></figure>
+      <figure><img src="card-crown.jpg" alt="왕관별 엽서"><figcaption>왕관별</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>오늘의 별똥별 · 되살리기 · 기록</h2>
+    <div class="steps">
+      <div class="step"><b>오늘의 첫 클리어는 보너스 두 배</b><span>그날 처음 섹터를 깨면 클리어 보너스(20 + 남은 하트 × 5)가 두 배가 돼요. 홈의 '오늘의 별똥별' 카드에 기다리는 보너스가 보여요.</span></div>
+      <div class="step"><b>하트를 모두 잃으면 한 번은 되살아나요</b><span>짧은 보상형 광고를 끝까지 보면 하트 하나로 그 자리에서 이어서 튕길 수 있어요(도전당 한 번). 원하지 않으면 [다시 나서기]로 이 섹터를 처음부터 다시 시작해요.</span></div>
+      <div class="step"><b>광고는 기다리지 않아도 돼요</b><span>전면 광고는 섹터를 세 번 깰 때마다 가끔(세션 60초 뒤, 90초 간격, 세션 최대 3회) 나오고, 배너는 플레이 화면 밖에서만 보여요. 플레이 중에는 광고가 없어요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>광고와 개인정보</h2>
+    <p>서버도 로그인도 없습니다. 비행기 모드에서도 그대로 튕길 수 있고, 별가루·별자리첩·천문대·진행 중인 섹터·설정은 기기 안(localStorage)에만 남습니다. 여섯 등급(별지기 새내기부터 별자리 명장까지), 열네 가지 기록, 합성으로 만든 레트로 사운드, 진동, 움직임 줄이기, 한국어·영어 원터치 전환이 들어 있어요.</p>
+    <p class="quote">“톡톡 튕겨 별을 깨고, 열두 별자리를 모아요.”<small>별통통 — 별 깨는 레트로 우주</small></p>
+  </section>
+
+  <section>
+    <div class="en">
+      <h3>Byeoltongtong — Star Bounce</h3>
+      <p>A bright retro brick breaker painted as a 1950s atomic-age space poster. A cream cat pilot, Lulu, hovers in a coral saucer and you slide it with one thumb to bounce a glowing star ball into rows of planet tiles; clear a sector and its hidden constellation appears as a collectible postcard. Coral, teal and mustard tiles break in one hit, crystal and golden sun tiles in two, a bomb tile takes its eight neighbours with it, and star tiles always drop a capsule — triple star, wide saucer for twelve seconds, slow star for ten, or a heart back. Break tiles in a row before the ball touches the saucer to build a combo up to five times. Twelve constellations (Whale, Lantern, Deer, Paper Boat, Kite, Fish, Owl, Rose, Drum, Teapot, Key, Crown) fill the star card album, and stardust grows four Observatory upgrades: saucer wings, gravity anchor, dust sieve and treasure radar. The first clear of each day is doubled as the star of the day; losing all hearts lets you revive once with a short video, or restart the sector. Fully offline, no account, Korean and English, synthesized sounds, haptics and reduce motion.</p>
+    </div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="./">별통통 홈</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="terms.html">이용약관</a>
+    <a href="licences.html">라이선스</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>별통통 (Byeoltongtong) ・ com.astrabit.byeoltongtong ・ © 2026 Astrabit ・ 문의: astrabit.dev@gmail.com</p>
+</div></footer>
+</body>
+</html>

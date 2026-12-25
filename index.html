@@ -615,6 +615,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#sansucheop"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 81,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#byeoltongtong"
+     }
     }
    ]
   },
@@ -2628,6 +2635,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#byeoltongtong",
+   "name": "Byeoltongtong: Star Bounce",
+   "alternateName": "별통통 — 별 깨는 레트로 우주",
+   "url": "https://astrabit-dev.github.io/byeoltongtong/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Arcade",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A bright 1950s atomic-age space poster brick breaker: slide cat pilot Lulu's coral saucer to bounce a glowing star ball into a six-by-seven planet tile grid, catch capsules (triple star, wide saucer, slow star, heart), clear twelve sectors to stamp twelve constellation postcards and spend stardust on four Observatory upgrades. First clear each day is doubled; one revive per run. Fully offline, no account, Korean and English.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2852,6 +2883,7 @@
   .card[data-game="jjaekkaktap"] { --glow: rgba(176, 122, 30, .24); --edge: rgba(154, 47, 42, .55); }
   .card[data-game="baneulgom"] { --glow: rgba(179, 122, 18, .24); --edge: rgba(189, 79, 58, .55); }
   .card[data-game="sansucheop"] { --glow: rgba(63, 91, 122, .22); --edge: rgba(180, 64, 47, .55); }
+  .card[data-game="byeoltongtong"] { --glow: rgba(166, 116, 9, .22); --edge: rgba(196, 68, 44, .55); }
 
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -2975,11 +3007,51 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 열여덟 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Sixty-two are on Google Play today; eighteen more are on the way.</p>
+        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Sixty-two are on Google Play today; nineteen more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="byeoltongtong">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#CDE8E3"/>
+              <circle cx="36" cy="14" r="6" fill="#F6E3B4" stroke="#22303A" stroke-width="1.5"/>
+              <path d="M6 36c6-5 12-4 18-1 6-3 12-5 18-1v10H6z" fill="#1B706E"/>
+              <ellipse cx="24" cy="30" rx="14" ry="5.6" fill="#C4442C" stroke="#22303A" stroke-width="1.8"/>
+              <path d="M14 29c1-8 5-13 10-13s9 5 10 13z" fill="#D6E7F4" stroke="#22303A" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M20 25c0-3 2-5 4-5s4 2 4 5c0 2.5-2 4-4 4s-4-1.5-4-4z" fill="#FFFBF1" stroke="#22303A" stroke-width="1.4"/>
+              <path d="M21 21l1.6-2.4 1.4 1.8 1.4-1.8L27 21" fill="#FFFBF1" stroke="#22303A" stroke-width="1.3" stroke-linejoin="round"/>
+              <circle cx="22.4" cy="24.6" r="1" fill="#22303A"/><circle cx="25.6" cy="24.6" r="1" fill="#22303A"/>
+              <path d="M24 8.6l1.4 2.4 2.6.3-2 1.7.6 2.6-2.6-1.4-2.6 1.4.6-2.6-2-1.7 2.6-.3z" fill="#F6E3B4" stroke="#22303A" stroke-width="1.2" stroke-linejoin="round"/>
+              <path d="M24 6v2.4" stroke="#22303A" stroke-width="1.6" stroke-linecap="round"/>
+              <circle cx="14" cy="30.4" r="1.3" fill="#F6E3B4"/><circle cx="34" cy="30.4" r="1.3" fill="#F6E3B4"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">별통통 — 별 깨는 레트로 우주</span><span class="en" lang="en">Byeoltongtong: Star Bounce</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">1950년대 원자시대 우주 포스터 속 벽돌깨기. 고양이 조종사 루루의 접시로 별빛 공을 튕겨 행성 타일을 깨고, 열두 섹터의 별자리 엽서를 모아 천문대를 키워요.</p>
+          <p class="tagline en" lang="en">A bright retro brick breaker painted as a 1950s space poster: slide Lulu's saucer, bounce the star ball into planet tiles and stamp twelve constellation postcards into your album.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">아케이드 · 벽돌깨기</li>
+            <li class="en" lang="en">Arcade brick breaker</li>
+            <li class="ko" lang="ko">열두 별자리 · 엽서 12장 · 6등급</li>
+            <li class="en" lang="en">12 constellations · 12 cards · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="byeoltongtong/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="byeoltongtong/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="byeoltongtong/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.byeoltongtong</p>
+        </article>
         <article class="card" data-game="sansucheop">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
