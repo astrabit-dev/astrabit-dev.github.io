@@ -1435,4 +1435,24 @@
     <lastmod>2026-12-26</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/daseotal/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/daseotal/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/daseotal/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/daseotal/licences.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
