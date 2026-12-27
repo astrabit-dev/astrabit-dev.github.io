@@ -1455,4 +1455,24 @@
     <lastmod>2026-12-27</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/malkkori/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/malkkori/privacy.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/malkkori/terms.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/malkkori/licences.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

@@ -629,6 +629,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#daseotal"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 83,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#malkkori"
+     }
     }
    ]
   },
@@ -2690,6 +2697,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#malkkori",
+   "name": "Slip Sleuth: One-Lie Cases",
+   "alternateName": "말꼬리 탐정 — 한 줄의 거짓말",
+   "url": "https://astrabit-dev.github.io/malkkori/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "Puzzle",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A short testimony-contradiction detective puzzle: every case gives four clues and three statements from the alley of Neuti, and exactly one suspect is lying. Play Hoodoo the raccoon detective, pick the suspect and the decisive clue, earn stars and renown across twelve ink-printed cases, and stamp your case file. Fully offline, no account, Korean and English.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -2915,7 +2946,7 @@
   .card[data-game="baneulgom"] { --glow: rgba(179, 122, 18, .24); --edge: rgba(189, 79, 58, .55); }
   .card[data-game="sansucheop"] { --glow: rgba(63, 91, 122, .22); --edge: rgba(180, 64, 47, .55); }
   .card[data-game="byeoltongtong"] { --glow: rgba(166, 116, 9, .22); --edge: rgba(196, 68, 44, .55); }
-  .card[data-game="daseotal"] { --glow: rgba(226, 188, 108, .22); --edge: rgba(196, 71, 47, .6); }\n
+  .card[data-game="malkkori"] { --glow: rgba(178, 53, 34, .22); --edge: rgba(28, 26, 24, .6); }\n  .card[data-game="daseotal"] { --glow: rgba(226, 188, 108, .22); --edge: rgba(196, 71, 47, .6); }\n
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
     width: 52px; height: 52px; flex: none;
@@ -3038,11 +3069,47 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 스무 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Sixty-two are on Google Play today; twenty more are on the way.</p>
+        <p class="ko" lang="ko">예순두 편을 Google Play에서 내려받을 수 있고, 스물한 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Sixty-two are on Google Play today; twenty-one more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="malkkori">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#F1EAD9"/>
+              <rect x="7" y="7" width="34" height="34" rx="9" fill="none" stroke="#1C1A18" stroke-width="1.8"/>
+              <circle cx="22" cy="22" r="9.5" fill="#FBF6E8" stroke="#1C1A18" stroke-width="2.2"/>
+              <circle cx="22" cy="22" r="4.6" fill="#B23522"/>
+              <circle cx="19.5" cy="19.5" r="1.6" fill="#FFFBF0"/>
+              <path d="M29.5 29.5L39 39" stroke="#1C1A18" stroke-width="3" stroke-linecap="round"/>
+              <path d="M12 13c2.2-1.6 5-1.2 6 0.6-2.2 0.8-4.4 0.4-6-0.6z" fill="#1C1A18"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">말꼬리 탐정 — 한 줄의 거짓말</span><span class="en" lang="en">Slip Sleuth: One-Lie Cases</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">네 개의 단서, 세 개의 진술 — 거짓말 하나를 잡아내는 추리. 너구리 탐정 호두와 함께 느티나무길 골목의 사건 열둘을 풀어요.</p>
+          <p class="tagline en" lang="en">A short detective logic puzzle: four clues and three statements per case, and only one is a lie. Play Hoodoo the raccoon detective through twelve ink-printed mysteries.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">추리 · 진술 모순</li>
+            <li class="en" lang="en">Mystery · testimony puzzle</li>
+            <li class="ko" lang="ko">사건 12 · 골목 사람 12 · 6등급</li>
+            <li class="en" lang="en">12 cases · 12 neighbors · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="malkkori/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="malkkori/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="malkkori/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.malkkori</p>
+        </article>
         <article class="card" data-game="daseotal">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
