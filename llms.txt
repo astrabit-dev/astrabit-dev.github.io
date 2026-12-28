@@ -320,7 +320,7 @@
 - Package: com.astrabit.almadang
 - One line: the old game of five stones for one thumb — toss a stone, pick the ones on the ground before it lands, and catch it in the palm.
 - Details: twelve yards and twelve stone sets, from one stone four times up to four stones three times; three misses end a yard, a clean catch in the palm of the hand earns the third star, and an optional rewarded video clears one miss; fully offline, no account.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.almadang
 - Page: https://astrabit-dev.github.io/almadang/
 
 ### Dupseok: Honest Claw Machine
@@ -362,7 +362,7 @@
 - Package: com.astrabit.aseuljul
 - One line: a one-thumb tightrope arcade — drag left or right to keep a long balancing pole level on a festive wire, read the bunting for incoming gusts, and step across to the far platform.
 - Details: twelve ropes with their own length and wind, twelve poles unlocked by stars, three stars for a steady average balance; a net catches every fall and explains why in one line; offline with no account.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.aseuljul
 - Page: https://astrabit-dev.github.io/aseuljul/
 
 ### Kkotsullae: Freeze and Go
