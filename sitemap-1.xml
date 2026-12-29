@@ -1475,4 +1475,24 @@
     <lastmod>2026-12-28</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanip/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanip/privacy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanip/terms.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/hanip/licences.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한입 호랑이 — 쓱 베어 한입! (Tiger Slice)</title>
+<meta name="description" content="쓱— 그어 썰어 주문을 채우는 조선 민화 과일 썰기 아케이드. 열두 잔치, 과일 도감, 완전 오프라인.">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="한입 호랑이">
+<meta property="og:description" content="쓱— 그어 썰어 주문을 채우는 조선 민화 과일 썰기 아케이드. 열두 잔치, 과일 도감, 완전 오프라인.">
+<meta property="og:image" content="https://astrabit-dev.github.io/hanip/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F3E4C4;--bg2:#E8D3A8;--card:#FFF8E8;--card2:#F7EBCF;--ink:#2B2118;--ink2:#4A3A2A;--ink3:#67523D;--red:#B8331F;--redDeep:#8A2416;--redSoft:#F7DCCF;--blue:#2F5E8E;--blueSoft:#D8E4EE;--gold:#D9972C;--goldDeep:#7A4E10;--goldFill:#A66C12;--goldSoft:#F8E7BF;--line:#9C8663}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(43,33,24,.06) 1.1px,transparent 1.2px),radial-gradient(rgba(43,33,24,.04) 1px,transparent 1.1px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
+a{color:var(--redDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em;font-family:'Do Hyeon','Apple SD Gothic Neo',Georgia,serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,11vw,112px);line-height:1.02;color:var(--ink)}
+.hero .kicker{color:var(--redDeep);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin:0 0 8px}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;background:var(--card);color:var(--ink);box-shadow:2px 2px 0 rgba(43,33,24,.8)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--red);display:inline-block}
+.hero img.cover{width:100%;border:2px solid var(--ink);border-radius:24px;display:block;box-shadow:6px 6px 0 rgba(43,33,24,.85)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(26px,4.4vw,38px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,33,24,.85)}
+.card h3{font-size:19px;margin-bottom:4px;color:var(--redDeep)}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--goldFill);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:2px solid var(--ink);border-radius:20px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,33,24,.85)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,33,24,.85)}
+.step b{display:block;font-size:16px;margin-bottom:2px;color:var(--redDeep);font-family:'Do Hyeon',sans-serif;font-weight:400}
+.step span{font-size:14px;color:var(--ink2)}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:contain;border:2px solid var(--ink);border-radius:14px;display:block;background:radial-gradient(circle at 50% 40%,#FFF8E8,#F3E4C4)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+.quote{font-size:clamp(20px,3vw,27px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-family:'Do Hyeon','Apple SD Gothic Neo',sans-serif;font-weight:400}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-family:system-ui,sans-serif}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(28px,5vw,40px);margin-bottom:6px}
+.doc h2{font-size:19px;margin:30px 0 8px;border-top:1px dashed var(--line);padding-top:15px;color:var(--redDeep)}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card);box-shadow:2px 2px 0 rgba(43,33,24,.85)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="">
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <p class="kicker">조선 민화 과일 도마 아케이드</p>
+      <h1>한입 호랑이</h1>
+      <p class="lead">쓱— 베어 한입, 신명 나는 도마! 조선 민화 마당의 호랑이 요리사 범이와 함께 과일을 썰고, 열두 잔치의 주문을 채워 보세요.</p>
+      <p style="margin-top:18px"><span class="chip"><span class="dot"></span>완전 오프라인</span>
+        <span class="chip" style="margin-left:6px">한국어 · English</span>
+        <span class="chip" style="margin-left:6px">출시 준비 중</span></p>
+      <p style="margin-top:18px"><a class="back" href="privacy.html">개인정보처리방침</a> <a class="back" href="terms.html" style="margin-left:8px">이용약관</a></p>
+    </div>
+    <img class="cover" src="hero-home.jpg" alt="조선 민화 마당의 도마 앞에 선 호랑이 요리사 범이" width="756" height="1344">
+  </header>
+
+  <section>
+    <h2>쓱— 그어 한입, 신명 나는 과일 썰기</h2>
+    <p>하늘로 휙 던져진 과일을 손가락으로 그어 반으로 썰어요. 주문을 다 채우면 별, 콤보를 이으면 신명!</p>
+    <div class="steps">
+      <div class="step"><b>① 주문서대로 썰기</b><span>60초 동안 주문서에 적힌 과일을 모아요. 수박 4개, 복숭아 3개처럼요. 한 번의 그으기로 둘 이상 썰면 한 칼 보너스!</span></div>
+      <div class="step"><b>② 콤보와 신명</b><span>놓치지 않고 이어 가면 콤보 점수가 붙어요. 신명 게이지를 채우면 8초 동안 점수가 두 배! 돌멩이만 조심하세요.</span></div>
+      <div class="step"><b>③ 열두 잔치, 별 서른여섯</b><span>마을 어귀 잔치부터 도마 명인의 밤까지 열두 잔치. 별을 모아 견습 칼잡이에서 팔도 최고 칼솜씨까지 여섯 등급에 도전해요.</span></div>
+    </div>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="한입 호랑이 플레이 화면" width="1080" height="1920" loading="lazy">
+      <img src="shot-2.jpg" alt="주문 칩을 채우는 화면" width="1080" height="1920" loading="lazy">
+      <img src="shot-3.jpg" alt="한 칼 보너스 연출" width="1080" height="1920" loading="lazy">
+      <img src="shot-4.jpg" alt="신명 시간 화면" width="1080" height="1920" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>도마 위의 과일 열둘</h2>
+    <p>수박·참외·복숭아·감·배·딸기·석류·무·사과·포도, 50점짜리 황금 복숭아, 그리고 베면 안 되는 시무룩한 돌멩이까지. 썰어 본 과일은 도감에 차곡차곡 기록돼요.</p>
+    <div class="cards-strip">
+      <figure><img src="item-watermelon.png" alt="수박" width="232" height="231" loading="lazy"><figcaption>수박</figcaption></figure>
+      <figure><img src="item-chamoe.png" alt="참외" width="232" height="231" loading="lazy"><figcaption>참외</figcaption></figure>
+      <figure><img src="item-peach.png" alt="복숭아" width="232" height="231" loading="lazy"><figcaption>복숭아</figcaption></figure>
+      <figure><img src="item-persimmon.png" alt="감" width="232" height="231" loading="lazy"><figcaption>감</figcaption></figure>
+      <figure><img src="item-pear.png" alt="배" width="232" height="231" loading="lazy"><figcaption>배</figcaption></figure>
+      <figure><img src="item-strawberry.png" alt="딸기" width="232" height="231" loading="lazy"><figcaption>딸기</figcaption></figure>
+      <figure><img src="item-pomegranate.png" alt="석류" width="232" height="231" loading="lazy"><figcaption>석류</figcaption></figure>
+      <figure><img src="item-radish.png" alt="무" width="232" height="231" loading="lazy"><figcaption>무</figcaption></figure>
+      <figure><img src="item-apple.png" alt="사과" width="232" height="231" loading="lazy"><figcaption>사과</figcaption></figure>
+      <figure><img src="item-grape.png" alt="포도" width="232" height="231" loading="lazy"><figcaption>포도</figcaption></figure>
+      <figure><img src="item-golden.png" alt="황금 복숭아" width="232" height="231" loading="lazy"><figcaption>황금 복숭아</figcaption></figure>
+      <figure><img src="item-pebble.png" alt="돌멩이" width="232" height="231" loading="lazy"><figcaption>돌멩이</figcaption></figure>
+    </div>
+    <p class="quote">“쓱— 베어 한입, 신명 나는 도마!”<small>— 호랑이 요리사 범이</small></p>
+  </section>
+
+  <section>
+    <h2>이런 분께 좋아요</h2>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>1분이면 신명 나는 한 판</h3><p>손가락 하나로 끝나는 직관적인 과일 썰기. 잔치 한 판은 60초.</p></div>
+      <div class="card"><div class="n">02</div><h3>열두 잔치와 과일 도감</h3><p>별 1~3개, 여섯 등급, 과일 도감 12칸, 기록 10판, 끝없는 도마까지.</p></div>
+      <div class="card"><div class="n">03</div><h3>조선 민화 마당</h3><p>한지와 광물 안료, 먹 붓선으로 그린 마당. 범이의 여덟 포즈가 국면마다 반응해요.</p></div>
+    </div>
+    <div class="en"><b>Tiger Slice — swipe, slice, and savor.</b> A one-swipe fruit slicing arcade set in a Joseon folk-painting (minhwa) yard. Tiger chef Beom-i tosses fruit into the air; trace a finger to split it, fill each sixty-second feast order, chain combos, trigger Fever, and collect up to thirty-six stars across twelve feasts. Ten Korean fruits plus a Golden Peach and one grumpy pebble fill the Fruit Dex. Offline, no account, Korean and English in one tap. Coming to Google Play soon.</div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="privacy.html">개인정보처리방침</a><a href="privacy.html#en">Privacy Policy</a>
+    <a href="terms.html">이용약관</a><a href="terms.html#en">Terms</a>
+    <a href="licences.html">라이선스</a><a href="licences.html#en">Licences</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>문의 astrabit.dev@gmail.com · © 2026 Astrabit</p>
+</div></footer>
+</body>
+</html>
