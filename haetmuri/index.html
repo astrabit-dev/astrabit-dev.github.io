@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>햇무리 — 새벽을 부르는 방치형 RPG (Haetmuri)</title>
+<meta name="description" content="등불지기 해온이 빛붓 하나로 밤그늘을 쫓아 첫 해를 부르는 겹겹 절취 종이 방치형 성장 RPG — 완전 오프라인, 한국어·English">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="햇무리 — 새벽을 부르는 방치형 RPG">
+<meta property="og:description" content="등불지기 해온이 빛붓 하나로 밤그늘을 쫓아 첫 해를 부르는 겹겹 절취 종이 방치형 성장 RPG — 완전 오프라인, 한국어·English">
+<meta property="og:image" content="https://astrabit-dev.github.io/haetmuri/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#FBEFD9;--bg2:#F3DCBE;--card:#FFF9EC;--card2:#F6E7CC;--ink:#2B1B3D;--ink2:#46325C;--ink3:#5E4B72;--plum:#4B2E6B;--plumDeep:#33204D;--plumSoft:#E9DFF2;--teal:#1F5F5A;--tealDeep:#174743;--tealSoft:#D9EAE4;--coral:#C4472F;--coralDeep:#9B2F1C;--coralSoft:#FBE1D6;--gold:#A1700F;--goldDeep:#7C5608;--goldSoft:#FBEBC4;--line:#8A6E52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(43,27,61,.06) 1.1px,transparent 1.2px),radial-gradient(rgba(43,27,61,.04) 1px,transparent 1.1px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
+a{color:var(--coralDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em;font-family:'Jua','Apple SD Gothic Neo',Georgia,serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,8.5vw,100px);line-height:1.0;color:var(--ink);white-space:nowrap}
+.hero .kicker{color:var(--coralDeep);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin:0 0 8px}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;background:var(--card);color:var(--ink);box-shadow:2px 2px 0 rgba(43,27,61,.8)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral);display:inline-block}
+.hero img.cover{width:100%;border:2px solid var(--ink);border-radius:24px;display:block;box-shadow:6px 6px 0 rgba(43,27,61,.85)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(28px,4.6vw,42px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,27,61,.85)}
+.card h3{font-size:22px;margin-bottom:4px;color:var(--plumDeep)}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coralDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:2px solid var(--ink);border-radius:20px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,27,61,.85)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,27,61,.85)}
+.step b{display:block;font-size:21px;margin-bottom:2px;color:var(--plumDeep);font-family:'Jua',sans-serif;font-weight:400}
+.step span{font-size:14px;color:var(--ink2)}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:contain;border:2px solid var(--ink);border-radius:14px;display:block;background:radial-gradient(circle at 50% 45%,#FFF9EC,#E9DFF2)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+.quote{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-family:'Jua','Apple SD Gothic Neo',sans-serif;font-weight:400}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-family:system-ui,sans-serif}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(32px,5vw,46px);margin-bottom:6px}
+.doc h2{font-size:21px;margin:30px 0 8px;border-top:1px dashed var(--line);padding-top:15px;color:var(--plumDeep)}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card);box-shadow:2px 2px 0 rgba(43,27,61,.85)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="">
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <p class="kicker">한 해의 마지막 새벽, 언덕 정자</p>
+      <h1>햇무리</h1>
+      <p class="lead">긴 밤을 지나 첫 해를 부르는 작은 불빛! 등불지기 아이 해온이 빛붓 하나로 밤그늘을 쫓고, 열두 새벽 마루를 지나며 첫 해를 불러요.</p>
+      <p style="margin-top:18px"><span class="chip"><span class="dot"></span>완전 오프라인</span>
+        <span class="chip" style="margin-left:6px">한국어 · English</span>
+        <span class="chip" style="margin-left:6px">출시 준비 중</span></p>
+      <p style="margin-top:18px"><a class="back" href="privacy.html">개인정보처리방침</a> <a class="back" href="terms.html" style="margin-left:8px">이용약관</a></p>
+    </div>
+    <img class="cover" src="hero-home.jpg" alt="새벽 언덕 정자 앞에서 빛붓을 든 등불지기 아이 해온" width="756" height="1344">
+  </header>
+
+  <section>
+    <h2>해온이 알아서, 당신은 한 번 더.</h2>
+    <p>마루에 올라서면 해온이 빛붓으로 그늘을 알아서 쫓아요. 화면을 누르면 빛붓이 한 번 더 번지고 해오름 게이지가 차올라요. 게이지가 가득 차면 큰 불꽃이 터져 우두머리도 단숨에 밀어내요.</p>
+    <div class="steps">
+      <div class="step"><b>01 · 지켜요</b><span>해온이 자동으로 싸우고, 탭 한 번으로 빛붓이 한 번 더 번져요. 등불이 꺼지면 3초 뒤 같은 물결에서 다시 켜져요.</span></div>
+      <div class="step"><b>02 · 키워요</b><span>빛조각으로 빛붓·등불·망토·햇무리를 키워요. 무엇을 먼저 올리느냐가 다음 마루를 가늠해요.</span></div>
+      <div class="step"><b>03 · 지나요</b><span>열두 새벽 마루와 열두 그늘, 도감 12칸과 등급 여섯. 열두 마루를 다 지키면 새벽 순환이 열려요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>겹겹 절취 종이로 빚은 새벽</h2>
+    <p>배경·해온 8포즈·그늘 12종·아이콘과 이 페이지가 모두 같은 색종이 조각, 같은 드롭섀도, 같은 종이 결을 써요. 겨울 새벽 언덕 정자와 오른쪽 지평선의 첫 해 빛.</p>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="햇무리 플레이 화면 — 해온과 돌그늘" width="1080" height="1920" loading="lazy">
+      <img src="shot-2.jpg" alt="햇무리 해오름 큰 불꽃" width="1080" height="1920" loading="lazy">
+      <img src="shot-3.jpg" alt="햇무리 우두머리 그늘" width="1080" height="1920" loading="lazy">
+      <img src="shot-4.jpg" alt="햇무리 마루 정복 슬립" width="1080" height="1920" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 그늘과 열두 새벽 마루</h2>
+    <p>콩밭 마루의 콩그늘부터 밤끝 마루의 밤그늘까지. 한 번이라도 쫓아낸 그늘은 그늘 도감에 기록돼요.</p>
+    <div class="cards-strip">
+      <figure><img src="mon-bean.png" alt="콩그늘" width="232" height="231" loading="lazy"><figcaption>콩그늘</figcaption></figure>
+      <figure><img src="mon-cotton.png" alt="솜그늘" width="232" height="231" loading="lazy"><figcaption>솜그늘</figcaption></figure>
+      <figure><img src="mon-moss.png" alt="이끼그늘" width="232" height="231" loading="lazy"><figcaption>이끼그늘</figcaption></figure>
+      <figure><img src="mon-owl.png" alt="부엉이그늘" width="232" height="231" loading="lazy"><figcaption>부엉이그늘</figcaption></figure>
+      <figure><img src="mon-wave.png" alt="물결그늘" width="232" height="231" loading="lazy"><figcaption>물결그늘</figcaption></figure>
+      <figure><img src="mon-stone.png" alt="돌그늘" width="232" height="231" loading="lazy"><figcaption>돌그늘</figcaption></figure>
+      <figure><img src="mon-thorn.png" alt="가시그늘" width="232" height="231" loading="lazy"><figcaption>가시그늘</figcaption></figure>
+      <figure><img src="mon-blizzard.png" alt="눈바람그늘" width="232" height="231" loading="lazy"><figcaption>눈바람그늘</figcaption></figure>
+      <figure><img src="mon-ember.png" alt="불씨그늘" width="232" height="231" loading="lazy"><figcaption>불씨그늘</figcaption></figure>
+      <figure><img src="mon-thunder.png" alt="천둥그늘" width="232" height="231" loading="lazy"><figcaption>천둥그늘</figcaption></figure>
+      <figure><img src="mon-moon.png" alt="달그늘" width="232" height="231" loading="lazy"><figcaption>달그늘</figcaption></figure>
+      <figure><img src="mon-night.png" alt="밤그늘" width="232" height="231" loading="lazy"><figcaption>밤그늘</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>자리를 비운 사이에도 등불은 켜져 있어요</h2>
+    <p>앱을 꺼 둔 동안에도 등불이 대신 마루를 지켜요. 돌아오면 모아 둔 빛조각을 받아요(최대 두 시간). 계정도 로그인도 인터넷도 필요 없어요 — 진행은 기기에만 저장돼요.</p>
+    <p class="quote">“긴 밤을 지나 첫 해를 부르는 작은 불빛”<small>— 등불지기 해온</small></p>
+  </section>
+
+  <section>
+    <h2>세 가지 원칙</h2>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>한 손으로, 잠깐씩</h3><p>자동 전투와 탭 한 번. 30초만 열어도 빛조각이 쌓이고 다음 살림이 보여요.</p></div>
+      <div class="card"><div class="n">02</div><h3>광고는 원할 때만</h3><p>배너는 마당 밖에서만, 전면은 마루 세 번 정복마다 한 번씩만. 보상형 [가호 (광고)]는 눌렀을 때만 켜져요.</p></div>
+      <div class="card"><div class="n">03</div><h3>계정 없는 오프라인</h3><p>서버도 회원가입도 없어요. 비행기 모드에서도 그대로 즐길 수 있어요.</p></div>
+    </div>
+    <div class="en"><b>Haetmuri — a calm idle RPG at the last dawn of the year.</b> Ha-eun, a small lamp keeper on a hilltop pavilion, holds one little light against the night shades and calls the first sun. She swings her light brush on her own; tap the screen to add one more brush strike and fill the halo gauge, then let a great flame burst push even a boss shade back. Spend shards on four dawn tendings — Light Brush, Lantern, Cloak and Sun Halo — and climb twelve dawn terraces, from Beanpatch Terrace to Night's End, meeting twelve shades for the shade dex and six dawn ranks. The lamp keeps watch while the app is closed (shards gather for up to two hours). The whole scene is layered cut paper: dawn pavilion, eight linked hero poses, twelve shades, one warm palette. Fully offline, no account, Korean and English in one tap. Coming to Google Play soon.</div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="privacy.html">개인정보처리방침</a><a href="privacy.html#en">Privacy Policy</a>
+    <a href="terms.html">이용약관</a><a href="terms.html#en">Terms</a>
+    <a href="licences.html">라이선스</a><a href="licences.html#en">Licences</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>문의 astrabit.dev@gmail.com · © 2027 Astrabit</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라이선스 — 햇무리</title>
+<meta name="description" content="햇무리 라이선스">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="라이선스 — 햇무리">
+<meta property="og:description" content="햇무리 라이선스">
+<meta property="og:image" content="https://astrabit-dev.github.io/haetmuri/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#FBEFD9;--bg2:#F3DCBE;--card:#FFF9EC;--card2:#F6E7CC;--ink:#2B1B3D;--ink2:#46325C;--ink3:#5E4B72;--plum:#4B2E6B;--plumDeep:#33204D;--plumSoft:#E9DFF2;--teal:#1F5F5A;--tealDeep:#174743;--tealSoft:#D9EAE4;--coral:#C4472F;--coralDeep:#9B2F1C;--coralSoft:#FBE1D6;--gold:#A1700F;--goldDeep:#7C5608;--goldSoft:#FBEBC4;--line:#8A6E52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(43,27,61,.06) 1.1px,transparent 1.2px),radial-gradient(rgba(43,27,61,.04) 1px,transparent 1.1px);background-size:24px 24px,24px 24px;background-position:0 0,12px 12px}
+a{color:var(--coralDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em;font-family:'Jua','Apple SD Gothic Neo',Georgia,serif;font-weight:400}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(56px,8.5vw,100px);line-height:1.0;color:var(--ink);white-space:nowrap}
+.hero .kicker{color:var(--coralDeep);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin:0 0 8px}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;background:var(--card);color:var(--ink);box-shadow:2px 2px 0 rgba(43,27,61,.8)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--coral);display:inline-block}
+.hero img.cover{width:100%;border:2px solid var(--ink);border-radius:24px;display:block;box-shadow:6px 6px 0 rgba(43,27,61,.85)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(28px,4.6vw,42px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,27,61,.85)}
+.card h3{font-size:22px;margin-bottom:4px;color:var(--plumDeep)}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--coralDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:2px solid var(--ink);border-radius:20px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(43,27,61,.85)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(43,27,61,.85)}
+.step b{display:block;font-size:21px;margin-bottom:2px;color:var(--plumDeep);font-family:'Jua',sans-serif;font-weight:400}
+.step span{font-size:14px;color:var(--ink2)}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:contain;border:2px solid var(--ink);border-radius:14px;display:block;background:radial-gradient(circle at 50% 45%,#FFF9EC,#E9DFF2)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+.quote{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-family:'Jua','Apple SD Gothic Neo',sans-serif;font-weight:400}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-family:system-ui,sans-serif}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(32px,5vw,46px);margin-bottom:6px}
+.doc h2{font-size:21px;margin:30px 0 8px;border-top:1px dashed var(--line);padding-top:15px;color:var(--plumDeep)}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card);box-shadow:2px 2px 0 rgba(43,27,61,.85)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="doc">
+
+<div class="wrap">
+  <a class="back" href="./">← 햇무리</a>
+  <h1>라이선스</h1>
+  <p>게임에 쓰인 글꼴과 도구입니다.</p>
+  <table>
+    <tr><th>이름</th><th>용도</th><th>라이선스</th></tr>
+    <tr><td>Jua (주아)</td><td>워드마크·제목·버튼·캔버스 이름</td><td>SIL Open Font License 1.1</td></tr>
+    <tr><td>Gowun Dodum (고운돋움)</td><td>본문·설명·힌트</td><td>SIL Open Font License 1.1</td></tr>
+    <tr><td>Nunito</td><td>숫자·라틴·영문 워드마크</td><td>SIL Open Font License 1.1</td></tr>
+  </table>
+  <p class="small">글꼴은 Google Fonts / 눈누(noonnu.cc) 배포본을 사용했으며, 앱에는 필요한 글자만 서브셋해 넣었습니다.</p>
+  <h2>이미지·소리</h2>
+  <p>게임의 배경·캐릭터·그늘·아이콘·스토어 그래픽은 이 작업에서 새로 제작한 창작물입니다. 모든 소리는 브라우저 WebAudio로 합성했으며 별도의 음원 파일을 쓰지 않습니다.</p>
+  <h2>오픈소스</h2>
+  <p>AndroidX (Apache License 2.0) · Google Mobile Ads SDK / User Messaging Platform (Google APIs Terms) · Kotlin (Apache License 2.0).</p>
+  <h2 id="en">Licences (English)</h2>
+  <p>Fonts: Jua, Gowun Dodum and Nunito under the SIL Open Font License 1.1 (via Google Fonts / noonnu.cc), subset and embedded. All artwork is original work created for this game. All sounds are synthesised with WebAudio; no audio files are shipped. Open source: AndroidX and Kotlin (Apache License 2.0), Google Mobile Ads SDK and User Messaging Platform (Google APIs Terms).</p>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="privacy.html">개인정보처리방침</a><a href="privacy.html#en">Privacy Policy</a>
+    <a href="terms.html">이용약관</a><a href="terms.html#en">Terms</a>
+    <a href="licences.html">라이선스</a><a href="licences.html#en">Licences</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>문의 astrabit.dev@gmail.com · © 2027 Astrabit</p>
+</div></footer>
+</body>
+</html>
