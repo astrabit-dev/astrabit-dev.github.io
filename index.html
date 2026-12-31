@@ -657,6 +657,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#jjiullim"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 87,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#haetmuri"
+     }
     }
    ]
   },
@@ -2824,6 +2831,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#haetmuri",
+   "name": "Haetmuri: Dawn Idle RPG",
+   "alternateName": "햇무리 — 새벽을 부르는 방치형 RPG",
+   "url": "https://astrabit-dev.github.io/haetmuri/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "RolePlayingGame",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A gentle idle growth RPG on the last dawn of the year. Ha-eun, a small lamp keeper on a hilltop pavilion, swings her light brush at the night shades by herself; tap to add a brush strike, fill the halo gauge for a great flame, and spend shards on four dawn tendings to climb twelve cut-paper dawn terraces from Beanpatch to Night's End. Twelve shades, a shade dex, six dawn ranks, offline shards while away, fully offline, no account, Korean and English.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -3052,6 +3083,7 @@
   .card[data-game="hanip"] { --glow: rgba(184, 51, 31, .22); --edge: rgba(217, 151, 44, .7); }
   .card[data-game="dalsabal"] { --glow: rgba(31, 85, 163, .22); --edge: rgba(184, 83, 26, .7); }
   .card[data-game="jjiullim"] { --glow: rgba(31, 118, 130, .22); --edge: rgba(196, 71, 47, .7); }
+  .card[data-game="haetmuri"] { --glow: rgba(196, 71, 47, .22); --edge: rgba(75, 46, 107, .7); }
   .card[data-game="malkkori"] { --glow: rgba(178, 53, 34, .22); --edge: rgba(28, 26, 24, .6); }\n  .card[data-game="daseotal"] { --glow: rgba(226, 188, 108, .22); --edge: rgba(196, 71, 47, .6); }\n
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -3175,11 +3207,47 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">예순일곱 편을 Google Play에서 내려받을 수 있고, 열아홉 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Sixty-seven are on Google Play today; nineteen more are on the way.</p>
+        <p class="ko" lang="ko">예순일곱 편을 Google Play에서 내려받을 수 있고, 스무 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Sixty-seven are on Google Play today; twenty more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="haetmuri">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#2B1B3D"/>
+              <circle cx="24" cy="22" r="13" fill="#F2A93B"/>
+              <circle cx="24" cy="22" r="8.4" fill="#FFE2A8"/>
+              <path d="M12 33c5-3 8-1 12 1s7 4 12 1" fill="none" stroke="#FBEFD9" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M24 20.6c1.8 0 3.2 1.9 3.2 4.2 0 2.4-1.4 4.2-3.2 4.2s-3.2-1.8-3.2-4.2c0-2.3 1.4-4.2 3.2-4.2z" fill="#C4472F"/>
+              <circle cx="17.6" cy="14" r="1.2" fill="#FBEFD9"/><circle cx="31" cy="12.6" r="1" fill="#FBEFD9"/>
+              <circle cx="35.6" cy="17.4" r="0.9" fill="#FBEFD9"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">햇무리 — 새벽을 부르는 방치형 RPG</span><span class="en" lang="en">Haetmuri: Dawn Idle RPG</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">긴 밤을 지나 첫 해를 부르는 작은 불빛. 등불지기 해온이 빛붓으로 밤그늘을 쫓고, 열두 새벽 마루를 지나며 첫 해를 불러요.</p>
+          <p class="tagline en" lang="en">A gentle idle RPG on the last dawn of the year: Ha-eun swings her light brush at the night shades and climbs twelve cut-paper dawn terraces.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">방치형 · 성장 RPG</li>
+            <li class="en" lang="en">Idle · growth RPG</li>
+            <li class="ko" lang="ko">그늘 12 · 새벽 마루 12 · 등급 6</li>
+            <li class="en" lang="en">12 shades · 12 terraces · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="haetmuri/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="haetmuri/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="haetmuri/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.haetmuri</p>
+        </article>
         <article class="card" data-game="jjiullim">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">

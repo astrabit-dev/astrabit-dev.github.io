@@ -1535,4 +1535,24 @@
     <lastmod>2026-12-31</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/haetmuri/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/haetmuri/privacy.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/haetmuri/terms.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/haetmuri/licences.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
