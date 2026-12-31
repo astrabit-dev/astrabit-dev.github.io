@@ -19,7 +19,7 @@
 - Package: com.astrabit.haetkan
 - One line: a turn-based dungeon where every step you take gives the tower one step back — stand in sunlight to refill the brass bell, and the things of the shade cannot step onto a sunlit tile.
 - Details: twelve floors of the noon shrine plus three bell keepers on floors four, eight and twelve; six creature types, every one showing its next move before it happens; one relic chosen from three on each floor (twelve relics), two revives at the floor entrance and about six minutes a climb; one hand, no account, fully offline; a banner at the entrance, an interstitial after a run and one opt-in rewarded video, never during play.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.haetkan
 - Page: https://astrabit-dev.github.io/haetkan/
 
 ### Bip: The Field of Lost Things
@@ -390,7 +390,7 @@
 - Package: com.astrabit.gyeonyang
 - One line: a one-hand carom billiards game — pull back to aim the cue and release to roll the cue ball; touch both red balls in a single shot to score, and the next layout starts from where the cue ball stopped.
 - Details: a miss ends the run, so where you leave the cue ball is the skill; follow and draw change the cue ball's path after contact, the aiming line previews the first cushion bounce and the touch point, and points unlock a longer aim line, a cushion preview and new cues; eight daily shots in the "one point a day" mode all start from the same layout; banners on the home and result screens, an interstitial after a run and one opt-in rewarded video, never during play; fully offline, no account, Korean and English.
-- Status: in preparation for release on Google Play. No store link yet.
+- Play: https://play.google.com/store/apps/details?id=com.astrabit.gyeonyang
 - Page: https://astrabit-dev.github.io/gyeonyang/
 
 ### Poly Grid: Region Logic

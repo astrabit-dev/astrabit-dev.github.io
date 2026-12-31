@@ -10,8 +10,40 @@
 <meta property="og:description" content="내가 한 칸 디디면 탑도 한 칸. 햇빛 칸에서 종을 채우고 열두 층을 오릅니다.">
 <meta property="og:image" content="https://astrabit-dev.github.io/haetkan/feature.jpg">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://astrabit-dev.github.io/haetkan/">
+<link rel="canonical" href="https://astrabit-dev.github.io/haetkan/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Haetkan","alternateName":"햇칸","applicationCategory":"Game","genre":"Turn-based dungeon crawler","operatingSystem":"Android","gamePlatform":"Android","publisher":{"@type":"Organization","name":"Astrabit","url":"https://astrabit-dev.github.io/"},"inLanguage":["ko","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"A turn-based dungeon lit by noon: refill the bell in sunlight, read every foe's next move, climb twelve floors offline."}
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Haetkan: Sunlit Dungeon RPG",
+  "alternateName": "햇칸 — 햇빛 한 칸 턴제 던전",
+  "url": "https://astrabit-dev.github.io/haetkan/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.astrabit.haetkan",
+  "image": "https://astrabit-dev.github.io/haetkan/icon.png",
+  "screenshot": "https://astrabit-dev.github.io/haetkan/shot-1.jpg",
+  "applicationCategory": "GameApplication",
+  "gamePlatform": "Android",
+  "operatingSystem": "Android",
+  "genre": "Turn-based dungeon crawler",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "playMode": "SinglePlayer",
+  "description": "A turn-based dungeon where every step you take gives the tower one step back: stand in sunlight to refill the brass bell, and the things of the shade cannot step onto a sunlit tile. Twelve floors of the noon shrine, three bell keepers, six creature types that show their next move, twelve relics. Fully offline, no account.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Astrabit",
+    "url": "https://astrabit-dev.github.io/"
+  }
+}
 </script>
 <style>
 :root{--paper:#F7EFDD;--paper2:#E8DCC2;--stone:#DCCBA8;--ink:#2B2622;--ink2:#4E4738;--jade:#2B6757;--jade-deep:#215247;--clay:#A6412B;--line:#8F7B55;--sun:#F6D883}
@@ -30,6 +62,8 @@ h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
 .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:12px 18px;font-weight:700;text-decoration:none;border:2px solid var(--jade-deep);background:var(--jade);color:#F7F1E2}
 .btn.soon{background:var(--paper2);color:var(--ink2);border-color:var(--line)}
+.playcta{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:11px 20px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none;box-shadow:4px 4px 0 rgba(43,38,34,.14)}
+.playcta:hover{background:var(--paper2)}
 section{padding:40px 0;border-top:1px dashed var(--line)}
 h2{font-size:clamp(26px,4.4vw,36px)}
 h2+p{color:var(--ink2);margin-top:6px}
@@ -65,8 +99,8 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--lin
       <span class="chip"><i class="dot"></i>턴제 던전 · 오프라인 · 한 손</span>
       <h1>햇칸</h1>
       <p class="lead">내가 한 칸 디디면 탑도 한 칸. 햇빛 칸에 서면 종이 차오르고, 그늘의 것들은 발을 들이지 못합니다. 정오의 사당 열두 층을 한 손으로 오릅니다.</p>
+      <a class="playcta" href="https://play.google.com/store/apps/details?id=com.astrabit.haetkan&amp;referrer=utm_source%3Dastrabit-site%26utm_medium%3Dlanding%26utm_campaign%3Dhaetkan" target="_blank" rel="noopener">Google Play에서 내려받기 · Get it on Google Play</a>
       <div class="btnrow">
-        <span class="btn soon">Google Play — 출시 준비 중</span>
         <a class="btn" href="#how">어떻게 노는지</a>
       </div>
       <p style="font-size:13px;color:var(--ink2);margin-top:12px">Android · 인터넷 없이 · 계정 없음 · 한국어 / English</p>
