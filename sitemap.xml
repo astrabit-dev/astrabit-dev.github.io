@@ -1555,4 +1555,24 @@
     <lastmod>2027-01-01</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/golmokshoot/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/golmokshoot/privacy.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/golmokshoot/terms.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://astrabit-dev.github.io/golmokshoot/licences.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

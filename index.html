@@ -664,6 +664,13 @@
      "item": {
       "@id": "https://astrabit-dev.github.io/#haetmuri"
      }
+    },
+    {
+     "@type": "ListItem",
+     "position": 88,
+     "item": {
+      "@id": "https://astrabit-dev.github.io/#golmokshoot"
+     }
     }
    ]
   },
@@ -2855,6 +2862,30 @@
    "publisher": {
     "@id": "https://astrabit-dev.github.io/#organization"
    }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://astrabit-dev.github.io/#golmokshoot",
+   "name": "Golmok Shoot: Alley Hoops",
+   "alternateName": "골목슛 — 밀어서 던지는 한 손 농구",
+   "url": "https://astrabit-dev.github.io/golmokshoot/",
+   "applicationCategory": "GameApplication",
+   "applicationSubCategory": "SportsGame",
+   "operatingSystem": "Android",
+   "inLanguage": [
+    "en",
+    "ko"
+   ],
+   "description": "A one-thumb alley basketball arcade on a sunlit midsummer court. Flick the ball upward and let go to arc it toward the rim beside Kong-i the squirrel across ten-shot rounds; swishes, three-point hoops and Flame Shot streaks stack up to six points a shot. Stars open twelve courts, acorns buy four gear upgrades, and twelve collectible balls fill the Ball Bag. Today's Court reseeds every day, fully offline, no account, Korean and English.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/PreOrder"
+   },
+   "publisher": {
+    "@id": "https://astrabit-dev.github.io/#organization"
+   }
   }
  ]
 }
@@ -3084,6 +3115,7 @@
   .card[data-game="dalsabal"] { --glow: rgba(31, 85, 163, .22); --edge: rgba(184, 83, 26, .7); }
   .card[data-game="jjiullim"] { --glow: rgba(31, 118, 130, .22); --edge: rgba(196, 71, 47, .7); }
   .card[data-game="haetmuri"] { --glow: rgba(196, 71, 47, .22); --edge: rgba(75, 46, 107, .7); }
+  .card[data-game="golmokshoot"] { --glow: rgba(204, 67, 13, .22); --edge: rgba(12, 124, 121, .7); }
   .card[data-game="malkkori"] { --glow: rgba(178, 53, 34, .22); --edge: rgba(28, 26, 24, .6); }\n  .card[data-game="daseotal"] { --glow: rgba(226, 188, 108, .22); --edge: rgba(196, 71, 47, .6); }\n
   .card-head { display: flex; align-items: center; gap: 13px; }
   .glyph {
@@ -3207,11 +3239,47 @@
     <div class="wrap">
       <div class="sec-head">
         <h2><span class="ko" lang="ko">게임</span><span class="en" lang="en">Games</span></h2>
-        <p class="ko" lang="ko">예순일곱 편을 Google Play에서 내려받을 수 있고, 스무 편은 출시를 준비하고 있습니다.</p>
-        <p class="en" lang="en">Sixty-seven are on Google Play today; twenty more are on the way.</p>
+        <p class="ko" lang="ko">예순일곱 편을 Google Play에서 내려받을 수 있고, 스물한 편은 출시를 준비하고 있습니다.</p>
+        <p class="en" lang="en">Sixty-seven are on Google Play today; twenty-one more are on the way.</p>
       </div>
 
       <div class="cards">
+        <article class="card" data-game="golmokshoot">
+          <div class="card-head">
+            <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="4" y="4" width="40" height="40" rx="11" fill="#1E2340"/>
+              <rect x="14" y="9" width="20" height="15" rx="2.2" fill="#FFFBF0" stroke="#FFFBF0" stroke-width="0"/>
+              <rect x="21" y="13" width="6" height="5" fill="none" stroke="#CC430D" stroke-width="1.6"/>
+              <ellipse cx="24" cy="24.6" rx="10.4" ry="2.6" fill="none" stroke="#E8581A" stroke-width="2.2"/>
+              <path d="M16 27l2.4 7M21 27.6l1.6 7.6M27 27.6l-1.6 7.6M32 27l-2.4 7" stroke="#FFF8E8" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="24" cy="39.4" r="5.2" fill="#F26B1D" stroke="#1E2340" stroke-width="1.4"/>
+              <path d="M19.4 38.4h9.2M24 34.4v10M21 35.2c1.8 2.4 1.8 6 0 8.4M27 35.2c-1.8 2.4-1.8 6 0 8.4" fill="none" stroke="#1E2340" stroke-width="1.1"/>
+            </svg>
+            <h3>
+              <span class="ko" lang="ko">골목슛 — 밀어서 던지는 한 손 농구</span><span class="en" lang="en">Golmok Shoot: Alley Hoops</span>
+            </h3>
+          </div>
+          <p class="tagline ko" lang="ko">한여름 오후 골목 농구장에서 다람쥐 콩이와 함께. 공을 위로 쓱 밀었다 놓으면 점선 궤적을 따라 골대로 날아가요.</p>
+          <p class="tagline en" lang="en">One-thumb alley hoops on a sunlit summer court: flick the ball upward and let go — it arcs toward the rim beside Kong-i the squirrel.</p>
+          <ul class="facts">
+            <li class="ko" lang="ko">스포츠 · 한 손 슛 아케이드</li>
+            <li class="en" lang="en">Sports · flick-shot arcade</li>
+            <li class="ko" lang="ko">코트 12 · 공 12 · 등급 6</li>
+            <li class="en" lang="en">12 courts · 12 balls · 6 ranks</li>
+            <li class="ko" lang="ko">완전 오프라인</li>
+            <li class="en" lang="en">Fully offline</li>
+            <li class="ko" lang="ko">출시 준비 중</li>
+            <li class="en" lang="en">Coming soon</li>
+          </ul>
+          <div class="card-foot">
+            <a class="browse" href="golmokshoot/"><span class="ko" lang="ko">게임 소개</span><span class="en" lang="en">Game page</span></a>
+            <div class="privacy-links">
+              <a href="golmokshoot/privacy.html" lang="ko">개인정보처리방침</a>
+              <a href="golmokshoot/privacy.html" lang="en">Privacy Policy</a>
+            </div>
+          </div>
+          <p class="pkg">com.astrabit.golmokshoot</p>
+        </article>
         <article class="card" data-game="haetmuri">
           <div class="card-head">
             <svg class="glyph" viewBox="0 0 48 48" aria-hidden="true">

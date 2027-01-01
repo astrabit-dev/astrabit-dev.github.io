@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>골목슛 — 밀어서 던지는 한 손 농구 (Golmok Shoot: Alley Hoops)</title>
+<meta name="description" content="한여름 오후 골목 농구장에서 즐기는 한 손 스와이프 농구 슛 아케이드 — 열두 코트, 열두 공, 도토리 장비, 완전 오프라인, 한국어·English">
+<link rel="icon" href="icon.png">
+<link rel="sitemap" type="application/xml" href="https://astrabit-dev.github.io/sitemap.xml">
+<meta property="og:title" content="골목슛 — 밀어서 던지는 한 손 농구">
+<meta property="og:description" content="한여름 오후 골목 농구장에서 즐기는 한 손 스와이프 농구 슛 아케이드 — 열두 코트, 열두 공, 도토리 장비, 완전 오프라인, 한국어·English">
+<meta property="og:image" content="https://astrabit-dev.github.io/golmokshoot/feature.jpg">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#F5EAD7;--bg2:#EAD9BC;--card:#FFFBF0;--card2:#F6E8CF;--ink:#1E2340;--ink2:#3E4460;--ink3:#565B76;--orange:#CC430D;--orangeDeep:#95310A;--orangeSoft:#FFE2C6;--teal:#0C7C79;--tealDeep:#075855;--tealSoft:#CDEDEA;--lemon:#8A6800;--lemonDeep:#6F5200;--lemonSoft:#FFF0BD;--coral:#C22B62;--coralDeep:#8A1744;--coralSoft:#FFD8E4;--line:#8C8272}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(30,35,64,.06) 1.1px,transparent 1.2px);background-size:22px 22px}
+a{color:var(--orangeDeep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em;font-family:system-ui,'Apple SD Gothic Neo',sans-serif;font-weight:900}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
+.hero h1{font-size:clamp(64px,10vw,120px);line-height:1.0;color:var(--ink);letter-spacing:-.02em}
+.hero .kicker{color:var(--orangeDeep);font-weight:800;letter-spacing:.12em;font-size:13px;margin:0 0 8px}
+.hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;background:var(--card);color:var(--ink);box-shadow:2px 2px 0 rgba(30,35,64,.8)}
+.dot{width:9px;height:9px;border-radius:999px;background:var(--teal);display:inline-block}
+.hero img.cover{width:100%;border:2px solid var(--ink);border-radius:24px;display:block;box-shadow:6px 6px 0 rgba(30,35,64,.85)}
+section{padding:38px 0;border-top:1px dashed var(--line)}
+h2{font-size:clamp(28px,4.6vw,42px)}
+h2+p{color:var(--ink2);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(30,35,64,.85)}
+.card h3{font-size:21px;margin-bottom:4px;color:var(--orangeDeep)}
+.card p{margin:0;font-size:14px;color:var(--ink2)}
+.card .n{font-size:12px;color:var(--tealDeep);font-weight:800;letter-spacing:.12em}
+.gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
+.gallery img{height:520px;border:2px solid var(--ink);border-radius:20px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(30,35,64,.85)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(30,35,64,.85)}
+.step b{display:block;font-size:20px;margin-bottom:2px;color:var(--orangeDeep);font-weight:900}
+.step span{font-size:14px;color:var(--ink2)}
+.cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.cards-strip figure{margin:0}
+.cards-strip img{width:100%;aspect-ratio:1/1;object-fit:contain;border:2px solid var(--ink);border-radius:14px;display:block;background:radial-gradient(circle at 50% 45%,#FFFBF0,#FFE2C6)}
+.cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
+.quote{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-weight:900}
+.quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-weight:400}
+footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--line)}
+.en{margin-top:30px;padding-top:16px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink2)}
+.doc .wrap{max-width:760px;padding:44px 20px 70px}
+.doc h1{font-size:clamp(32px,5vw,46px);margin-bottom:6px}
+.doc h2{font-size:21px;margin:30px 0 8px;border-top:1px dashed var(--line);padding-top:15px;color:var(--orangeDeep)}
+.doc p,.doc li{color:var(--ink2)}
+.doc .small{font-size:13px}
+.doc table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px}
+.doc th,.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;color:var(--ink2)}
+.doc th{background:var(--card);color:var(--ink)}
+.doc .back{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;background:var(--card);box-shadow:2px 2px 0 rgba(30,35,64,.85)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.grid,.steps{grid-template-columns:1fr}.gallery img{height:420px}.cards-strip{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="">
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <p class="kicker">한여름 오후, 동네 골목 농구장</p>
+      <h1>골목슛</h1>
+      <p class="lead">밀어서 던지는 한 손 농구! 다람쥐 콩이와 함께 공을 위로 쓱 밀었다 놓으면 그 방향과 세기대로 포물선을 그려 골대로 날아가요. 10구를 다 던져 별을 모으고 열두 코트를 열어요.</p>
+      <p style="margin-top:18px"><span class="chip"><span class="dot"></span>완전 오프라인</span>
+        <span class="chip" style="margin-left:6px">한국어 · English</span>
+        <span class="chip" style="margin-left:6px">출시 준비 중</span></p>
+      <p style="margin-top:18px"><a class="back" href="privacy.html">개인정보처리방침</a> <a class="back" href="terms.html" style="margin-left:8px">이용약관</a></p>
+    </div>
+    <img class="cover" src="hero-home.jpg" alt="여름 오후 골목 농구장에서 농구공을 든 다람쥐 콩이" width="756" height="1344">
+  </header>
+
+  <section>
+    <h2>밀어서 슛, 놓으면 그대로 날아가요.</h2>
+    <p>점선 궤적을 보며 방향과 세기를 맞추고 손을 떼면 공이 골대를 향해 포물선을 그려요. 링을 맞히지 않고 깨끗하게 들어가면 스위시 +1, 높은 골대는 3점 슛, 연속 골이면 불꽃슛 +2! 한 골에 최대 6점까지 올라가요.</p>
+    <div class="steps">
+      <div class="step"><b>01 · 밀어서 슛</b><span>공을 위로 쓸어 밀었다 놓으면 그 방향·세기대로 슛. 움직이는 점선 궤적이 골대까지 이어져요.</span></div>
+      <div class="step"><b>02 · 별을 모아요</b><span>한 판 10구를 던지면 점수에 따라 별 1~3개. 별을 모아 열두 코트를 차례로 열어요. 시간 제한도 실패도 없어요.</span></div>
+      <div class="step"><b>03 · 도토리로 키워요</b><span>골을 넣으면 도토리가 쌓여요. 농구화·손목 붕대·응원 방석·도토리 주머니 네 장비를 올리고 공 열두 종을 모아요.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>스프레이 그라피티 스트리트 팝</h2>
+    <p>굵은 먹빛 인디고 외곽선, 스프레이 페인트처럼 번지는 오렌지·청록·레몬·산호, 하프톤 도트. 콘크리트 벽과 아스팔트 코트, 그리고 콩이의 여덟 동작(조준·슛·스위시·불꽃·아쉬움·집중·휴식)이 모두 같은 화풍과 팔레트로 그려졌어요.</p>
+    <div class="gallery">
+      <img src="shot-1.jpg" alt="골목슛 플레이 — 바람 부는 코트에서 날아가는 공" width="1080" height="1920" loading="lazy">
+      <img src="shot-2.jpg" alt="골목슛 불꽃 슛 — +5점 팝과 스위시" width="1080" height="1920" loading="lazy">
+      <img src="shot-3.jpg" alt="골목슛 3점 슛 조준 — 점선 궤적과 바람" width="1080" height="1920" loading="lazy">
+      <img src="shot-4.jpg" alt="골목슛 결과 슬립 — 별 세 개와 도토리" width="1080" height="1920" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>열두 코트와 열두 공</h2>
+    <p>골목 입구부터 한여름 결승까지 열두 코트. 뒤로 갈수록 골대가 멀고 높아지며 바람이 불어요. 골을 넣을수록 주황 농구공부터 젤리공까지 열두 공이 공 주머니에 모여요.</p>
+    <div class="cards-strip">
+      <figure><img src="ball-basketball.png" alt="주황 농구공" width="232" height="231" loading="lazy"><figcaption>주황 농구공</figcaption></figure>
+      <figure><img src="ball-soccer.png" alt="축구공" width="232" height="231" loading="lazy"><figcaption>축구공</figcaption></figure>
+      <figure><img src="ball-volleyball.png" alt="배구공" width="232" height="231" loading="lazy"><figcaption>배구공</figcaption></figure>
+      <figure><img src="ball-beach.png" alt="해변공" width="232" height="231" loading="lazy"><figcaption>해변공</figcaption></figure>
+      <figure><img src="ball-watermelon.png" alt="수박공" width="232" height="231" loading="lazy"><figcaption>수박공</figcaption></figure>
+      <figure><img src="ball-peach.png" alt="복숭아공" width="232" height="231" loading="lazy"><figcaption>복숭아공</figcaption></figure>
+      <figure><img src="ball-orange.png" alt="오렌지공" width="232" height="231" loading="lazy"><figcaption>오렌지공</figcaption></figure>
+      <figure><img src="ball-moon.png" alt="달공" width="232" height="231" loading="lazy"><figcaption>달공</figcaption></figure>
+      <figure><img src="ball-star.png" alt="별공" width="232" height="231" loading="lazy"><figcaption>별공</figcaption></figure>
+      <figure><img src="ball-meteor.png" alt="유성공" width="232" height="231" loading="lazy"><figcaption>유성공</figcaption></figure>
+      <figure><img src="ball-acorn.png" alt="도토리공" width="232" height="231" loading="lazy"><figcaption>도토리공</figcaption></figure>
+      <figure><img src="ball-jelly.png" alt="젤리공" width="232" height="231" loading="lazy"><figcaption>젤리공</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>매일 바뀌는 오늘의 코트</h2>
+    <p>날짜마다 골대 자리와 바람이 새로 정해지는 오늘의 코트에 도전해요. 그날 첫 완주는 도토리 보너스 두 배, 그날 처음 끝내는 한 판은 완료 보너스가 두 배예요. 결과 화면의 ‘한 번 더 슛’ 보상형 광고는 원할 때만 눌러요 — 별이 3개가 아닐 때 한 번, 3구를 더 던질 수 있어요.</p>
+    <p class="quote">“밀어서 슛! 골목의 주인공은 너야”<small>— 콩이</small></p>
+  </section>
+
+  <section>
+    <h2>세 가지 원칙</h2>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>한 손으로, 한 판에 10구</h3><p>한 손가락으로 밀었다 놓으면 끝. 30초면 한 판을 끝내고 별을 받아요.</p></div>
+      <div class="card"><div class="n">02</div><h3>광고는 원할 때만</h3><p>배너는 코트 화면 밖에서만, 전면은 세 판마다 한 번씩만(60초 후, 90초 간격, 최대 3회). 보상형 ‘한 번 더 슛’은 눌렀을 때만 켜져요.</p></div>
+      <div class="card"><div class="n">03</div><h3>계정 없는 오프라인</h3><p>서버도 회원가입도 없어요. 비행기 모드에서도 그대로 즐길 수 있어요.</p></div>
+    </div>
+    <div class="en"><b>Golmok Shoot: Alley Hoops — one-thumb basketball on a sunlit alley court.</b> Flick the ball upward and let go: it flies in that direction and power along a dotted arc toward the hoop on the spray-painted wall, next to Kong-i, a squirrel with a big jump shot. A round is ten shots — baskets are worth 2, high hoops count as three-pointers, clean swishes add one, and scoring in a row lights a Flame Shot bonus. Your score earns one to three stars, and stars open twelve courts from Alley Mouth to the Midsummer Final, where the rim climbs higher and the wind pushes the ball. Every basket earns acorns for four gear upgrades — Sneakers, Wrist Wrap, Cheer Cushion and Acorn Jar — and fills a Ball Bag of twelve collectible balls, from Classic Basketball to Jelly Ball. Today's Court reshuffles its hoop spots and wind every day, paying double on your first clear. The whole scene is bold ink-outline spray-pop street art on concrete cream. Fully offline, no account, Korean and English in one tap. Coming to Google Play soon.</div>
+  </section>
+</div>
+<footer><div class="wrap">
+  <div class="row">
+    <a href="privacy.html">개인정보처리방침</a><a href="privacy.html#en">Privacy Policy</a>
+    <a href="terms.html">이용약관</a><a href="terms.html#en">Terms</a>
+    <a href="licences.html">라이선스</a><a href="licences.html#en">Licences</a>
+    <a href="https://astrabit-dev.github.io/">Astrabit</a>
+  </div>
+  <p>문의 astrabit.dev@gmail.com · © 2027 Astrabit</p>
+</div></footer>
+</body>
+</html>
