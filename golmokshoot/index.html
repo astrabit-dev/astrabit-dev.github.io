@@ -12,16 +12,20 @@
 <meta property="og:image" content="https://astrabit-dev.github.io/golmokshoot/feature.jpg">
 <meta property="og:type" content="website">
 <style>
+@font-face{font-family:'Gasoek One';src:url('fonts/GasoekOne-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Sans KR';src:url('fonts/IBMPlexSansKR-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Sans KR';src:url('fonts/IBMPlexSansKR-Bold.woff2') format('woff2');font-weight:700;font-display:swap}
 :root{--bg:#F5EAD7;--bg2:#EAD9BC;--card:#FFFBF0;--card2:#F6E8CF;--ink:#1E2340;--ink2:#3E4460;--ink3:#565B76;--orange:#CC430D;--orangeDeep:#95310A;--orangeSoft:#FFE2C6;--teal:#0C7C79;--tealDeep:#075855;--tealSoft:#CDEDEA;--lemon:#8A6800;--lemonDeep:#6F5200;--lemonSoft:#FFF0BD;--coral:#C22B62;--coralDeep:#8A1744;--coralSoft:#FFD8E4;--line:#8C8272}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background-image:radial-gradient(rgba(30,35,64,.06) 1.1px,transparent 1.2px);background-size:22px 22px}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.75;font-family:'IBM Plex Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-weight:400;word-break:keep-all;background-image:radial-gradient(rgba(30,35,64,.06) 1.1px,transparent 1.2px);background-size:22px 22px}
 a{color:var(--orangeDeep)}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.01em;font-family:system-ui,'Apple SD Gothic Neo',sans-serif;font-weight:900}
+h1,h2,h3{line-height:1.2;margin:0;letter-spacing:.01em;font-family:'Gasoek One','IBM Plex Sans KR',sans-serif;font-weight:400;word-break:keep-all}
+h3{font-family:'IBM Plex Sans KR',sans-serif;font-weight:700}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:52px 0 34px}
-.hero h1{font-size:clamp(64px,10vw,120px);line-height:1.0;color:var(--ink);letter-spacing:-.02em}
-.hero .kicker{color:var(--orangeDeep);font-weight:800;letter-spacing:.12em;font-size:13px;margin:0 0 8px}
+.hero h1{font-size:clamp(72px,11vw,128px);line-height:1.02;color:var(--ink);letter-spacing:.02em}
+.hero .kicker{color:var(--orangeDeep);font-weight:700;letter-spacing:.12em;font-size:13px;margin:0 0 8px}
 .hero .lead{font-size:18px;color:var(--ink2);margin:16px 0 0}
 .chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;background:var(--card);color:var(--ink);box-shadow:2px 2px 0 rgba(30,35,64,.8)}
 .dot{width:9px;height:9px;border-radius:999px;background:var(--teal);display:inline-block}
@@ -31,20 +35,20 @@ h2{font-size:clamp(28px,4.6vw,42px)}
 h2+p{color:var(--ink2);margin-top:6px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
 .card{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(30,35,64,.85)}
-.card h3{font-size:21px;margin-bottom:4px;color:var(--orangeDeep)}
+.card h3{font-size:19px;margin-bottom:4px;color:var(--orangeDeep);font-weight:700}
 .card p{margin:0;font-size:14px;color:var(--ink2)}
 .card .n{font-size:12px;color:var(--tealDeep);font-weight:800;letter-spacing:.12em}
 .gallery{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 10px;scroll-snap-type:x mandatory}
 .gallery img{height:520px;border:2px solid var(--ink);border-radius:20px;scroll-snap-align:center;box-shadow:5px 5px 0 rgba(30,35,64,.85)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
 .step{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:4px 4px 0 rgba(30,35,64,.85)}
-.step b{display:block;font-size:20px;margin-bottom:2px;color:var(--orangeDeep);font-weight:900}
+.step b{display:block;font-family:'Gasoek One',sans-serif;font-weight:400;font-size:23px;letter-spacing:.02em;margin-bottom:2px;color:var(--orangeDeep)}
 .step span{font-size:14px;color:var(--ink2)}
 .cards-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
 .cards-strip figure{margin:0}
 .cards-strip img{width:100%;aspect-ratio:1/1;object-fit:contain;border:2px solid var(--ink);border-radius:14px;display:block;background:radial-gradient(circle at 50% 45%,#FFFBF0,#FFE2C6)}
 .cards-strip figcaption{font-size:12px;color:var(--ink2);text-align:center;margin-top:4px}
-.quote{font-size:clamp(22px,3vw,30px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-weight:900}
+.quote{font-size:clamp(24px,3vw,32px);line-height:1.5;margin:24px 0 0;color:var(--ink);font-family:'Gasoek One',sans-serif;font-weight:400}
 .quote small{display:block;font-size:13px;color:var(--ink2);margin-top:8px;font-weight:400}
 footer{border-top:2px solid var(--line);margin-top:20px;padding:24px 0 64px;font-size:13px;color:var(--ink2)}
 footer .row{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
